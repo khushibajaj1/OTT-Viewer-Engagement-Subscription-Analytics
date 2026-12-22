@@ -1,0 +1,5 @@
+SYNTHETIC DATA NOTICE
+viewers, subscriptions, viewing_activity and ratings are SIMULATED by python/data_generator.py (seed 42).
+They are not real Netflix or real-platform usage. Only the title catalogue (content, genres) comes from the public Kaggle Netflix dataset.
+TV episode lengths are an assumption (25-60 min). Prices are assumed USD values.
+Simulated period: 2025-01-01 to 2026-11-30.

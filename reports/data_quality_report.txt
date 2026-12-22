@@ -1,0 +1,90 @@
+STREAMSCOPE DATA QUALITY REPORT (viewer-side data is SIMULATED)
+============================================================
+
+1. ROW COUNTS
+   content: 1200 rows, 10 columns
+   genres: 30 rows, 2 columns
+   content_genres: 2648 rows, 3 columns
+   viewers: 2500 rows, 5 columns
+   subscriptions: 2719 rows, 7 columns
+   viewing_activity: 98201 rows, 10 columns
+   ratings: 15484 rows, 5 columns
+
+2. DATE PARSING
+[OK  ] viewers.registration_date unparseable dates: 0 problem rows
+[OK  ] subscriptions.subscription_start_date unparseable dates: 0 problem rows
+[OK  ] subscriptions.subscription_end_date unparseable dates: 0 problem rows
+[OK  ] viewing_activity.watch_date unparseable dates: 0 problem rows
+[OK  ] ratings.rating_date unparseable dates: 0 problem rows
+
+3. MISSING VALUES
+   content.duration_minutes: 391 blanks (expected by design)
+   content.seasons: 809 blanks (expected by design)
+   subscriptions.subscription_end_date: 1524 blanks (expected by design)
+
+4. DUPLICATE KEYS
+[OK  ] content duplicate primary key ['content_id']: 0 problem rows
+[OK  ] genres duplicate primary key ['genre_id']: 0 problem rows
+[OK  ] content_genres duplicate primary key ['content_id', 'genre_id']: 0 problem rows
+[OK  ] viewers duplicate primary key ['viewer_id']: 0 problem rows
+[OK  ] subscriptions duplicate primary key ['subscription_id']: 0 problem rows
+[OK  ] viewing_activity duplicate primary key ['viewing_id']: 0 problem rows
+[OK  ] ratings duplicate primary key ['rating_id']: 0 problem rows
+[OK  ] ratings: same viewer rating same title twice: 0 problem rows
+[OK  ] exact duplicate rows in any table: 0 problem rows
+
+5. FOREIGN KEYS
+[OK  ] content.genre_id -> genres: 0 problem rows
+[OK  ] content_genres.content_id -> content: 0 problem rows
+[OK  ] content_genres.genre_id -> genres: 0 problem rows
+[OK  ] subscriptions.viewer_id -> viewers: 0 problem rows
+[OK  ] viewing_activity.viewer_id -> viewers: 0 problem rows
+[OK  ] viewing_activity.content_id -> content: 0 problem rows
+[OK  ] ratings.viewer_id -> viewers: 0 problem rows
+[OK  ] ratings.content_id -> content: 0 problem rows
+
+6. CONTENT RULES
+[OK  ] content_type not Movie/TV Show: 0 problem rows
+[OK  ] movies without duration_minutes: 0 problem rows
+[OK  ] TV shows without seasons: 0 problem rows
+[OK  ] movies with seasons filled: 0 problem rows
+[OK  ] TV shows with duration_minutes filled: 0 problem rows
+[OK  ] release_year outside 1900-2026: 0 problem rows
+
+7. VIEWER AND SUBSCRIPTION RULES
+[OK  ] viewers: unknown age_group: 0 problem rows
+[OK  ] viewers: registration outside simulated period: 0 problem rows
+[OK  ] subscriptions: unknown plan_type: 0 problem rows
+[OK  ] subscriptions: price does not match plan: 0 problem rows
+[OK  ] subscriptions: unknown status: 0 problem rows
+[OK  ] subscriptions: end date before start date: 0 problem rows
+[OK  ] subscriptions: end date after simulated period: 0 problem rows
+[OK  ] subscriptions: Active but has an end date: 0 problem rows
+[OK  ] subscriptions: Cancelled/Switched but no end date: 0 problem rows
+[OK  ] viewers with more than one Active subscription: 0 problem rows
+[OK  ] viewers.subscription_plan differs from latest subscription: 0 problem rows
+
+8. VIEWING RULES
+[OK  ] watch duration <= 0: 0 problem rows
+[OK  ] watch duration > content duration: 0 problem rows
+[OK  ] completion_percentage outside 0-100: 0 problem rows
+[OK  ] completion_percentage does not match watch/content: 0 problem rows
+[OK  ] watch_hour outside 0-23: 0 problem rows
+[OK  ] unknown device_type: 0 problem rows
+[OK  ] watch_date outside simulated period: 0 problem rows
+[OK  ] viewing records outside any subscription period: 0 problem rows
+[OK  ] viewing records matching MORE than one subscription (join inflation): 0 problem rows
+[OK  ] Mobile plan used on a Smart TV or Laptop: 0 problem rows
+
+9. RATING RULES
+[OK  ] rating outside 1-5: 0 problem rows
+[OK  ] rating_date outside simulated period: 0 problem rows
+[OK  ] ratings without a matching >=50% viewing: 0 problem rows
+
+10. OUTLIERS (IQR method; reported only)
+   watch_duration_minutes: upper fence 88.3 min, 8881 rows above it (9.0%), max 229. Kept: values are valid (long titles), not errors.
+   content_duration_minutes: upper fence 90.0 min, 15274 rows above it (15.6%), max 233. Kept: values are valid (long titles), not errors.
+
+============================================================
+TOTAL DATA QUALITY ISSUES FOUND: 0
+Final files saved in data/processed/: content.csv, genres.csv, content_genres.csv, viewers.csv, subscriptions.csv, viewing_activity.csv, ratings.csv

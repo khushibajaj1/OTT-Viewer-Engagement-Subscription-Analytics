@@ -1,0 +1,2501 @@
+viewer_id,age_group,viewer_country,registration_date,current_plan,sessions_per_active_month,segment,final_status,segment_order,cohort_month
+1,18-24,United States,2025-12-13,Premium,1.83,Casual,Active,1,2025-12-01
+2,35-44,India,2026-05-30,Premium,3.5,Regular,Active,2,2026-05-01
+3,18-24,United States,2026-05-27,Mobile,1.0,Casual,Active,1,2026-05-01
+4,25-34,Japan,2025-09-28,Basic,5.07,Regular,Active,2,2025-09-01
+5,25-34,Canada,2026-11-09,Basic,5.0,Regular,Active,2,2026-11-01
+6,18-24,India,2026-04-25,Basic,1.33,Casual,Cancelled,1,2026-04-01
+7,18-24,Brazil,2026-11-13,Basic,,No viewing,Active,4,2026-11-01
+8,25-34,Brazil,2026-04-24,Standard,,No viewing,Cancelled,4,2026-04-01
+9,55+,India,2026-10-14,Standard,3.5,Regular,Active,2,2026-10-01
+10,35-44,United Kingdom,2026-10-23,Basic,,No viewing,Active,4,2026-10-01
+11,25-34,United Kingdom,2026-06-15,Basic,2.33,Casual,Active,1,2026-06-01
+12,18-24,Japan,2026-11-12,Basic,4.0,Regular,Active,2,2026-11-01
+13,35-44,India,2026-05-21,Standard,3.29,Regular,Active,2,2026-05-01
+14,18-24,India,2026-02-08,Basic,1.4,Casual,Active,1,2026-02-01
+15,25-34,United States,2026-06-19,Premium,6.17,Binge,Active,3,2026-06-01
+16,35-44,India,2026-06-06,Standard,6.17,Binge,Cancelled,3,2026-06-01
+17,25-34,United States,2025-12-05,Standard,3.18,Regular,Active,2,2025-12-01
+18,25-34,Germany,2025-07-10,Premium,1.0,Casual,Cancelled,1,2025-07-01
+19,18-24,India,2026-08-17,Standard,1.75,Casual,Active,1,2026-08-01
+20,18-24,United States,2026-06-08,Standard,1.33,Casual,Cancelled,1,2026-06-01
+21,25-34,Mexico,2026-10-25,Standard,2.0,Casual,Active,1,2026-10-01
+22,45-54,United States,2025-09-20,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+23,25-34,United States,2026-03-27,Mobile,3.12,Regular,Active,2,2026-03-01
+24,35-44,United Kingdom,2026-04-05,Mobile,2.6,Regular,Cancelled,2,2026-04-01
+25,35-44,India,2026-11-12,Standard,3.0,Regular,Active,2,2026-11-01
+26,18-24,India,2025-08-26,Mobile,4.67,Regular,Active,2,2025-08-01
+27,18-24,Canada,2025-05-19,Basic,1.67,Casual,Cancelled,1,2025-05-01
+28,25-34,United States,2025-10-20,Basic,1.2,Casual,Cancelled,1,2025-10-01
+29,35-44,India,2026-10-25,Basic,,No viewing,Active,4,2026-10-01
+30,25-34,India,2025-09-05,Mobile,2.5,Regular,Cancelled,2,2025-09-01
+31,35-44,Japan,2025-07-24,Premium,2.0,Casual,Cancelled,1,2025-07-01
+32,45-54,India,2025-01-05,Standard,2.79,Regular,Cancelled,2,2025-01-01
+33,35-44,Brazil,2026-09-23,Standard,1.0,Casual,Active,1,2026-09-01
+34,55+,United States,2026-06-21,Standard,1.33,Casual,Active,1,2026-06-01
+35,35-44,United Kingdom,2025-09-04,Mobile,2.85,Regular,Active,2,2025-09-01
+36,45-54,India,2026-04-23,Basic,4.38,Regular,Active,2,2026-04-01
+37,45-54,India,2025-09-25,Premium,2.29,Casual,Active,1,2025-09-01
+38,35-44,United States,2026-02-08,Mobile,1.33,Casual,Cancelled,1,2026-02-01
+39,45-54,Canada,2025-10-02,Mobile,1.2,Casual,Cancelled,1,2025-10-01
+40,55+,India,2026-01-06,Basic,2.8,Regular,Active,2,2026-01-01
+41,25-34,United States,2025-07-10,Premium,1.62,Casual,Cancelled,1,2025-07-01
+42,35-44,United States,2025-04-07,Basic,2.72,Regular,Active,2,2025-04-01
+43,25-34,India,2025-01-26,Premium,2.88,Regular,Cancelled,2,2025-01-01
+44,45-54,United Kingdom,2026-01-14,Basic,3.27,Regular,Active,2,2026-01-01
+45,25-34,India,2025-04-29,Basic,1.5,Casual,Cancelled,1,2025-04-01
+46,45-54,United States,2025-12-22,Basic,4.64,Regular,Active,2,2025-12-01
+47,45-54,India,2026-06-30,Basic,2.75,Regular,Active,2,2026-06-01
+48,55+,United States,2026-05-14,Premium,2.0,Casual,Active,1,2026-05-01
+49,25-34,United States,2025-09-06,Standard,1.75,Casual,Active,1,2025-09-01
+50,35-44,United States,2025-09-15,Premium,1.12,Casual,Cancelled,1,2025-09-01
+51,35-44,United States,2026-04-29,Mobile,2.0,Casual,Cancelled,1,2026-04-01
+52,55+,France,2026-07-21,Basic,4.0,Regular,Active,2,2026-07-01
+53,45-54,United States,2026-01-30,Basic,3.11,Regular,Active,2,2026-01-01
+54,35-44,Japan,2025-06-02,Mobile,1.56,Casual,Cancelled,1,2025-06-01
+55,35-44,India,2026-01-02,Premium,2.86,Regular,Cancelled,2,2026-01-01
+56,18-24,United States,2025-09-10,Basic,5.6,Binge,Active,3,2025-09-01
+57,55+,India,2025-10-09,Premium,1.45,Casual,Active,1,2025-10-01
+58,25-34,United States,2026-05-26,Basic,4.0,Regular,Cancelled,2,2026-05-01
+59,35-44,Canada,2025-02-22,Basic,4.0,Regular,Active,2,2025-02-01
+60,45-54,Japan,2025-02-27,Mobile,2.61,Regular,Active,2,2025-02-01
+61,25-34,United Kingdom,2026-09-05,Mobile,3.67,Regular,Active,2,2026-09-01
+62,18-24,Canada,2026-03-28,Standard,6.0,Binge,Active,3,2026-03-01
+63,18-24,India,2026-10-08,Mobile,2.5,Regular,Active,2,2026-10-01
+64,45-54,India,2026-04-15,Basic,2.0,Casual,Active,1,2026-04-01
+65,25-34,Germany,2025-11-05,Premium,1.8,Casual,Active,1,2025-11-01
+66,18-24,India,2026-03-01,Mobile,5.0,Regular,Cancelled,2,2026-03-01
+67,35-44,India,2025-12-27,Standard,1.5,Casual,Active,1,2025-12-01
+68,25-34,France,2025-07-14,Basic,1.0,Casual,Active,1,2025-07-01
+69,45-54,Mexico,2026-06-16,Basic,1.0,Casual,Cancelled,1,2026-06-01
+70,25-34,United Kingdom,2026-01-17,Standard,4.91,Regular,Active,2,2026-01-01
+71,18-24,United States,2026-06-20,Standard,2.67,Regular,Active,2,2026-06-01
+72,18-24,Japan,2025-12-06,Mobile,1.4,Casual,Cancelled,1,2025-12-01
+73,25-34,India,2026-10-21,Basic,1.0,Casual,Active,1,2026-10-01
+74,25-34,United States,2025-05-03,Mobile,,No viewing,Cancelled,4,2025-05-01
+75,35-44,United States,2025-08-31,Standard,1.0,Casual,Cancelled,1,2025-08-01
+76,25-34,France,2026-05-12,Mobile,2.0,Casual,Cancelled,1,2026-05-01
+77,25-34,France,2026-04-26,Basic,,No viewing,Cancelled,4,2026-04-01
+78,25-34,Canada,2025-07-29,Basic,5.29,Regular,Active,2,2025-07-01
+79,25-34,India,2026-07-30,Basic,,No viewing,Active,4,2026-07-01
+80,55+,United States,2026-09-13,Basic,1.0,Casual,Cancelled,1,2026-09-01
+81,18-24,India,2026-06-13,Standard,5.67,Binge,Active,3,2026-06-01
+82,55+,Australia,2026-10-30,Basic,4.0,Regular,Active,2,2026-10-01
+83,25-34,India,2025-12-26,Standard,,No viewing,Cancelled,4,2025-12-01
+84,18-24,India,2025-08-30,Standard,1.12,Casual,Cancelled,1,2025-08-01
+85,25-34,Brazil,2026-09-01,Premium,3.0,Regular,Active,2,2026-09-01
+86,18-24,United States,2025-12-24,Premium,3.27,Regular,Active,2,2025-12-01
+87,45-54,Japan,2025-06-19,Standard,2.88,Regular,Active,2,2025-06-01
+88,25-34,India,2026-02-08,Standard,4.25,Regular,Cancelled,2,2026-02-01
+89,25-34,Germany,2025-04-20,Basic,5.0,Regular,Active,2,2025-04-01
+90,35-44,India,2025-11-06,Premium,2.62,Regular,Active,2,2025-11-01
+91,35-44,India,2026-04-20,Mobile,3.0,Regular,Cancelled,2,2026-04-01
+92,55+,United States,2025-01-17,Standard,2.95,Regular,Active,2,2025-01-01
+93,55+,India,2025-08-20,Standard,2.0,Casual,Active,1,2025-08-01
+94,35-44,United Kingdom,2025-08-01,Premium,2.67,Regular,Active,2,2025-08-01
+95,45-54,India,2025-03-09,Standard,2.9,Regular,Cancelled,2,2025-03-01
+96,45-54,India,2026-09-29,Basic,1.5,Casual,Active,1,2026-09-01
+97,25-34,Brazil,2025-03-19,Mobile,2.6,Regular,Active,2,2025-03-01
+98,35-44,India,2025-08-10,Mobile,1.7,Casual,Active,1,2025-08-01
+99,18-24,Canada,2026-01-25,Premium,,No viewing,Cancelled,4,2026-01-01
+100,35-44,Brazil,2025-01-15,Mobile,1.0,Casual,Cancelled,1,2025-01-01
+101,55+,India,2025-12-02,Premium,1.86,Casual,Active,1,2025-12-01
+102,18-24,Germany,2026-02-02,Mobile,1.75,Casual,Active,1,2026-02-01
+103,45-54,India,2026-01-27,Premium,1.0,Casual,Active,1,2026-01-01
+104,55+,United States,2026-08-11,Premium,1.5,Casual,Active,1,2026-08-01
+105,25-34,India,2026-11-14,Basic,1.0,Casual,Active,1,2026-11-01
+106,25-34,Japan,2026-09-08,Premium,2.0,Casual,Active,1,2026-09-01
+107,55+,United Kingdom,2026-09-14,Standard,1.5,Casual,Cancelled,1,2026-09-01
+108,55+,United States,2026-03-03,Premium,5.89,Binge,Active,3,2026-03-01
+109,18-24,Mexico,2025-08-11,Standard,5.25,Regular,Active,2,2025-08-01
+110,25-34,United States,2026-07-06,Basic,1.0,Casual,Cancelled,1,2026-07-01
+111,35-44,Australia,2025-05-27,Basic,2.0,Casual,Cancelled,1,2025-05-01
+112,25-34,Brazil,2026-03-10,Premium,2.75,Regular,Active,2,2026-03-01
+113,25-34,France,2026-11-03,Basic,,No viewing,Active,4,2026-11-01
+114,18-24,France,2025-02-04,Standard,2.1,Casual,Active,1,2025-02-01
+115,18-24,Mexico,2025-08-11,Premium,3.29,Regular,Active,2,2025-08-01
+116,35-44,India,2025-04-12,Premium,2.62,Regular,Active,2,2025-04-01
+117,35-44,Germany,2025-07-28,Basic,,No viewing,Cancelled,4,2025-07-01
+118,35-44,Germany,2025-09-29,Basic,3.08,Regular,Active,2,2025-09-01
+119,45-54,Canada,2026-05-09,Premium,1.25,Casual,Active,1,2026-05-01
+120,25-34,India,2026-04-25,Standard,5.25,Regular,Active,2,2026-04-01
+121,25-34,Mexico,2025-01-11,Standard,4.45,Regular,Active,2,2025-01-01
+122,18-24,India,2026-06-19,Standard,1.25,Casual,Active,1,2026-06-01
+123,18-24,United States,2026-08-25,Standard,6.25,Binge,Active,3,2026-08-01
+124,25-34,United States,2025-12-28,Basic,5.67,Binge,Cancelled,3,2025-12-01
+125,18-24,India,2025-07-15,Basic,2.53,Regular,Cancelled,2,2025-07-01
+126,18-24,Brazil,2025-04-07,Basic,1.5,Casual,Cancelled,1,2025-04-01
+127,18-24,India,2025-10-16,Premium,5.29,Regular,Active,2,2025-10-01
+128,35-44,Canada,2026-04-14,Mobile,1.33,Casual,Active,1,2026-04-01
+129,35-44,Japan,2026-07-11,Basic,1.8,Casual,Active,1,2026-07-01
+130,55+,United States,2026-07-13,Mobile,4.0,Regular,Active,2,2026-07-01
+131,45-54,Brazil,2026-10-25,Mobile,1.0,Casual,Active,1,2026-10-01
+132,35-44,India,2026-10-16,Basic,2.0,Casual,Active,1,2026-10-01
+133,18-24,Japan,2025-11-09,Standard,4.85,Regular,Active,2,2025-11-01
+134,35-44,Mexico,2025-08-01,Basic,1.0,Casual,Cancelled,1,2025-08-01
+135,18-24,India,2026-02-07,Basic,4.43,Regular,Active,2,2026-02-01
+136,25-34,Canada,2026-07-17,Basic,4.0,Regular,Active,2,2026-07-01
+137,25-34,United States,2026-04-07,Mobile,1.8,Casual,Active,1,2026-04-01
+138,25-34,United States,2025-07-19,Standard,3.17,Regular,Cancelled,2,2025-07-01
+139,25-34,Brazil,2026-08-22,Basic,2.5,Regular,Active,2,2026-08-01
+140,35-44,United States,2026-06-09,Standard,3.6,Regular,Active,2,2026-06-01
+141,45-54,United Kingdom,2025-10-18,Standard,1.29,Casual,Cancelled,1,2025-10-01
+142,35-44,India,2025-03-03,Premium,4.1,Regular,Active,2,2025-03-01
+143,35-44,United States,2025-06-12,Standard,5.0,Regular,Active,2,2025-06-01
+144,25-34,Australia,2025-04-12,Basic,1.75,Casual,Cancelled,1,2025-04-01
+145,18-24,India,2025-01-22,Basic,2.93,Regular,Cancelled,2,2025-01-01
+146,35-44,United Kingdom,2026-10-28,Premium,4.0,Regular,Active,2,2026-10-01
+147,25-34,India,2025-12-01,Mobile,4.75,Regular,Active,2,2025-12-01
+148,25-34,Japan,2026-10-14,Standard,5.5,Binge,Active,3,2026-10-01
+149,25-34,United Kingdom,2025-07-29,Mobile,1.5,Casual,Cancelled,1,2025-07-01
+150,55+,United States,2025-05-22,Basic,2.67,Regular,Active,2,2025-05-01
+151,35-44,India,2026-03-17,Standard,1.0,Casual,Cancelled,1,2026-03-01
+152,25-34,United States,2026-04-28,Basic,,No viewing,Cancelled,4,2026-04-01
+153,35-44,Mexico,2025-06-03,Standard,1.75,Casual,Cancelled,1,2025-06-01
+154,25-34,United States,2025-05-17,Standard,1.0,Casual,Cancelled,1,2025-05-01
+155,25-34,United States,2026-02-24,Premium,3.6,Regular,Active,2,2026-02-01
+156,25-34,Brazil,2026-07-14,Standard,3.6,Regular,Active,2,2026-07-01
+157,25-34,United States,2025-04-27,Premium,2.17,Casual,Cancelled,1,2025-04-01
+158,35-44,United States,2026-10-17,Standard,4.5,Regular,Active,2,2026-10-01
+159,18-24,United States,2026-09-29,Mobile,1.0,Casual,Active,1,2026-09-01
+160,45-54,India,2025-10-01,Basic,2.0,Casual,Cancelled,1,2025-10-01
+161,25-34,Brazil,2025-10-31,Standard,2.92,Regular,Active,2,2025-10-01
+162,35-44,Australia,2026-06-08,Standard,1.8,Casual,Active,1,2026-06-01
+163,35-44,France,2026-10-05,Premium,2.0,Casual,Active,1,2026-10-01
+164,35-44,Australia,2026-05-18,Standard,2.17,Casual,Cancelled,1,2026-05-01
+165,35-44,United States,2025-02-05,Basic,2.0,Casual,Cancelled,1,2025-02-01
+166,55+,India,2025-02-19,Basic,2.15,Casual,Active,1,2025-02-01
+167,25-34,United Kingdom,2026-02-16,Standard,3.75,Regular,Cancelled,2,2026-02-01
+168,35-44,Mexico,2026-03-11,Basic,2.33,Casual,Active,1,2026-03-01
+169,35-44,Brazil,2026-09-29,Premium,1.0,Casual,Active,1,2026-09-01
+170,25-34,United States,2026-02-08,Standard,2.2,Casual,Active,1,2026-02-01
+171,25-34,Canada,2025-04-28,Premium,3.0,Regular,Cancelled,2,2025-04-01
+172,25-34,Germany,2025-10-31,Premium,1.17,Casual,Active,1,2025-10-01
+173,25-34,France,2025-12-27,Mobile,2.25,Casual,Cancelled,1,2025-12-01
+174,25-34,Germany,2026-09-25,Basic,1.0,Casual,Cancelled,1,2026-09-01
+175,25-34,United States,2025-06-30,Basic,2.5,Regular,Cancelled,2,2025-06-01
+176,35-44,India,2026-02-18,Basic,1.67,Casual,Cancelled,1,2026-02-01
+177,18-24,United States,2025-02-02,Basic,2.5,Regular,Active,2,2025-02-01
+178,45-54,United States,2025-04-04,Mobile,1.88,Casual,Cancelled,1,2025-04-01
+179,25-34,France,2025-10-29,Basic,2.57,Regular,Active,2,2025-10-01
+180,35-44,United States,2026-08-03,Basic,4.25,Regular,Active,2,2026-08-01
+181,18-24,United States,2025-10-23,Standard,2.3,Casual,Cancelled,1,2025-10-01
+182,25-34,United States,2026-03-10,Standard,2.0,Casual,Cancelled,1,2026-03-01
+183,18-24,United Kingdom,2026-10-10,Basic,2.5,Regular,Active,2,2026-10-01
+184,35-44,United States,2026-09-18,Mobile,1.0,Casual,Active,1,2026-09-01
+185,25-34,India,2025-11-08,Mobile,2.75,Regular,Cancelled,2,2025-11-01
+186,55+,Australia,2026-08-14,Basic,1.5,Casual,Cancelled,1,2026-08-01
+187,25-34,United States,2026-07-19,Standard,1.5,Casual,Active,1,2026-07-01
+188,35-44,United States,2025-08-22,Basic,2.75,Regular,Cancelled,2,2025-08-01
+189,25-34,India,2026-08-14,Premium,2.5,Regular,Active,2,2026-08-01
+190,35-44,United Kingdom,2025-12-03,Basic,2.4,Casual,Active,1,2025-12-01
+191,25-34,Brazil,2025-06-11,Standard,1.0,Casual,Cancelled,1,2025-06-01
+192,25-34,Australia,2026-07-31,Basic,2.0,Casual,Cancelled,1,2026-07-01
+193,18-24,India,2026-01-11,Basic,1.9,Casual,Active,1,2026-01-01
+194,18-24,Mexico,2026-09-18,Standard,3.0,Regular,Active,2,2026-09-01
+195,18-24,Brazil,2025-06-22,Basic,1.75,Casual,Cancelled,1,2025-06-01
+196,55+,India,2025-02-19,Standard,2.84,Regular,Active,2,2025-02-01
+197,25-34,India,2025-12-27,Basic,3.12,Regular,Cancelled,2,2025-12-01
+198,18-24,India,2025-05-11,Premium,4.63,Regular,Active,2,2025-05-01
+199,55+,Australia,2026-05-11,Basic,1.67,Casual,Active,1,2026-05-01
+200,18-24,India,2026-07-26,Standard,4.75,Regular,Active,2,2026-07-01
+201,25-34,United States,2026-02-20,Standard,5.86,Binge,Cancelled,3,2026-02-01
+202,35-44,Brazil,2026-01-04,Standard,1.6,Casual,Cancelled,1,2026-01-01
+203,55+,Australia,2025-03-10,Premium,1.25,Casual,Cancelled,1,2025-03-01
+204,35-44,Canada,2025-05-30,Basic,2.27,Casual,Cancelled,1,2025-05-01
+205,25-34,Brazil,2026-02-26,Premium,2.83,Regular,Cancelled,2,2026-02-01
+206,55+,India,2026-06-23,Basic,1.67,Casual,Active,1,2026-06-01
+207,18-24,Australia,2026-06-08,Basic,5.67,Binge,Active,3,2026-06-01
+208,55+,India,2025-09-11,Basic,2.0,Casual,Cancelled,1,2025-09-01
+209,45-54,India,2026-04-24,Standard,4.88,Regular,Active,2,2026-04-01
+210,55+,Mexico,2026-09-30,Premium,3.0,Regular,Active,2,2026-09-01
+211,25-34,India,2025-11-27,Standard,4.85,Regular,Active,2,2025-11-01
+212,18-24,India,2025-07-14,Basic,3.38,Regular,Cancelled,2,2025-07-01
+213,35-44,United Kingdom,2025-01-26,Mobile,2.83,Regular,Cancelled,2,2025-01-01
+214,25-34,United States,2025-12-05,Standard,3.5,Regular,Active,2,2025-12-01
+215,25-34,India,2026-04-17,Standard,1.0,Casual,Cancelled,1,2026-04-01
+216,55+,United Kingdom,2026-02-13,Basic,1.33,Casual,Cancelled,1,2026-02-01
+217,35-44,Brazil,2026-10-11,Basic,2.0,Casual,Active,1,2026-10-01
+218,25-34,Germany,2025-07-10,Basic,1.18,Casual,Cancelled,1,2025-07-01
+219,25-34,India,2025-02-05,Standard,4.45,Regular,Active,2,2025-02-01
+220,18-24,United Kingdom,2025-01-24,Basic,2.59,Regular,Active,2,2025-01-01
+221,18-24,Japan,2026-02-09,Basic,2.57,Regular,Active,2,2026-02-01
+222,18-24,India,2026-08-16,Mobile,1.0,Casual,Active,1,2026-08-01
+223,45-54,India,2025-08-19,Mobile,1.5,Casual,Cancelled,1,2025-08-01
+224,35-44,India,2025-09-01,Basic,2.0,Casual,Cancelled,1,2025-09-01
+225,25-34,United States,2026-03-26,Premium,3.0,Regular,Active,2,2026-03-01
+226,25-34,India,2025-11-06,Mobile,3.33,Regular,Cancelled,2,2025-11-01
+227,35-44,Brazil,2026-04-28,Premium,1.86,Casual,Active,1,2026-04-01
+228,45-54,Mexico,2026-08-22,Premium,2.0,Casual,Active,1,2026-08-01
+229,45-54,India,2025-10-03,Mobile,1.45,Casual,Active,1,2025-10-01
+230,25-34,Canada,2026-08-06,Basic,2.5,Regular,Active,2,2026-08-01
+231,45-54,India,2026-09-19,Standard,2.0,Casual,Active,1,2026-09-01
+232,25-34,India,2025-01-21,Standard,4.73,Regular,Active,2,2025-01-01
+233,25-34,Brazil,2026-03-23,Mobile,2.75,Regular,Active,2,2026-03-01
+234,45-54,United States,2026-06-30,Standard,1.0,Casual,Cancelled,1,2026-06-01
+235,25-34,France,2026-04-03,Standard,1.33,Casual,Cancelled,1,2026-04-01
+236,25-34,United States,2025-04-25,Standard,5.4,Regular,Active,2,2025-04-01
+237,25-34,India,2025-11-17,Mobile,4.11,Regular,Cancelled,2,2025-11-01
+238,25-34,United States,2025-08-09,Standard,1.56,Casual,Active,1,2025-08-01
+239,25-34,India,2025-04-26,Basic,3.08,Regular,Cancelled,2,2025-04-01
+240,35-44,Australia,2025-07-01,Standard,1.0,Casual,Cancelled,1,2025-07-01
+241,25-34,Canada,2025-09-25,Standard,1.5,Casual,Active,1,2025-09-01
+242,18-24,United States,2026-05-23,Basic,6.71,Binge,Active,3,2026-05-01
+243,45-54,United States,2026-08-08,Premium,4.75,Regular,Active,2,2026-08-01
+244,25-34,Canada,2025-03-22,Premium,4.52,Regular,Active,2,2025-03-01
+245,55+,Germany,2025-06-03,Standard,1.62,Casual,Cancelled,1,2025-06-01
+246,18-24,India,2026-06-06,Premium,2.67,Regular,Cancelled,2,2026-06-01
+247,35-44,India,2025-07-27,Mobile,5.06,Regular,Active,2,2025-07-01
+248,25-34,India,2025-03-09,Basic,2.75,Regular,Cancelled,2,2025-03-01
+249,45-54,United States,2025-12-20,Premium,1.71,Casual,Active,1,2025-12-01
+250,18-24,United States,2025-08-24,Premium,3.0,Regular,Cancelled,2,2025-08-01
+251,45-54,India,2026-08-16,Standard,1.0,Casual,Active,1,2026-08-01
+252,25-34,United States,2025-09-21,Basic,3.0,Regular,Cancelled,2,2025-09-01
+253,35-44,United States,2026-11-07,Premium,1.0,Casual,Active,1,2026-11-01
+254,25-34,India,2025-05-04,Standard,,No viewing,Cancelled,4,2025-05-01
+255,18-24,France,2026-09-18,Basic,1.0,Casual,Cancelled,1,2026-09-01
+256,25-34,United Kingdom,2025-07-03,Basic,3.5,Regular,Cancelled,2,2025-07-01
+257,25-34,United States,2026-03-02,Standard,3.33,Regular,Active,2,2026-03-01
+258,25-34,United States,2026-06-25,Standard,1.5,Casual,Active,1,2026-06-01
+259,35-44,United States,2025-09-06,Standard,1.89,Casual,Active,1,2025-09-01
+260,25-34,Japan,2025-09-11,Mobile,2.92,Regular,Active,2,2025-09-01
+261,18-24,United Kingdom,2026-05-28,Basic,2.0,Casual,Active,1,2026-05-01
+262,18-24,United States,2026-01-26,Premium,1.8,Casual,Active,1,2026-01-01
+263,18-24,France,2026-09-05,Premium,2.33,Casual,Active,1,2026-09-01
+264,18-24,Japan,2026-03-04,Basic,3.25,Regular,Active,2,2026-03-01
+265,35-44,Japan,2026-08-15,Basic,2.75,Regular,Active,2,2026-08-01
+266,18-24,India,2026-07-12,Premium,2.6,Regular,Active,2,2026-07-01
+267,45-54,India,2026-09-07,Premium,4.0,Regular,Active,2,2026-09-01
+268,18-24,Canada,2025-12-08,Standard,2.55,Regular,Active,2,2025-12-01
+269,18-24,United States,2026-09-03,Standard,4.0,Regular,Active,2,2026-09-01
+270,45-54,Canada,2026-02-10,Standard,,No viewing,Cancelled,4,2026-02-01
+271,25-34,Germany,2026-05-09,Mobile,3.14,Regular,Active,2,2026-05-01
+272,25-34,India,2026-10-02,Mobile,4.5,Regular,Active,2,2026-10-01
+273,55+,India,2025-12-28,Standard,1.5,Casual,Cancelled,1,2025-12-01
+274,55+,United States,2025-03-15,Standard,1.0,Casual,Cancelled,1,2025-03-01
+275,35-44,India,2025-09-10,Basic,3.0,Regular,Active,2,2025-09-01
+276,18-24,Canada,2025-10-01,Mobile,1.56,Casual,Cancelled,1,2025-10-01
+277,35-44,Brazil,2025-02-28,Mobile,5.43,Regular,Cancelled,2,2025-02-01
+278,55+,United States,2026-03-14,Premium,2.5,Regular,Cancelled,2,2026-03-01
+279,55+,Brazil,2025-06-24,Standard,,No viewing,Cancelled,4,2025-06-01
+280,18-24,United States,2025-08-28,Basic,2.62,Regular,Active,2,2025-08-01
+281,25-34,Brazil,2025-06-30,Premium,1.2,Casual,Cancelled,1,2025-06-01
+282,25-34,India,2025-09-27,Standard,6.43,Binge,Active,3,2025-09-01
+283,18-24,Brazil,2025-09-22,Basic,4.73,Regular,Cancelled,2,2025-09-01
+284,35-44,Brazil,2026-09-19,Standard,2.33,Casual,Active,1,2026-09-01
+285,25-34,India,2025-07-05,Basic,2.87,Regular,Active,2,2025-07-01
+286,25-34,United Kingdom,2026-09-24,Basic,7.67,Binge,Active,3,2026-09-01
+287,18-24,Japan,2025-12-09,Mobile,2.42,Casual,Active,1,2025-12-01
+288,25-34,India,2026-11-04,Standard,11.0,Binge,Active,3,2026-11-01
+289,18-24,Brazil,2025-04-10,Premium,1.6,Casual,Active,1,2025-04-01
+290,25-34,Mexico,2026-07-02,Premium,5.25,Regular,Cancelled,2,2026-07-01
+291,18-24,Australia,2025-01-17,Standard,2.5,Regular,Cancelled,2,2025-01-01
+292,55+,United States,2026-06-30,Standard,2.0,Casual,Cancelled,1,2026-06-01
+293,18-24,United Kingdom,2026-07-10,Basic,4.0,Regular,Active,2,2026-07-01
+294,25-34,Mexico,2025-07-08,Mobile,3.67,Regular,Cancelled,2,2025-07-01
+295,18-24,United Kingdom,2025-08-31,Basic,5.12,Regular,Active,2,2025-08-01
+296,18-24,India,2025-02-21,Standard,2.0,Casual,Cancelled,1,2025-02-01
+297,18-24,India,2026-07-28,Basic,2.25,Casual,Active,1,2026-07-01
+298,18-24,Germany,2026-04-12,Basic,3.17,Regular,Cancelled,2,2026-04-01
+299,18-24,United States,2026-03-05,Standard,1.67,Casual,Cancelled,1,2026-03-01
+300,25-34,India,2026-08-09,Basic,3.67,Regular,Active,2,2026-08-01
+301,35-44,United States,2025-09-10,Basic,2.29,Casual,Active,1,2025-09-01
+302,18-24,Brazil,2026-09-21,Mobile,1.0,Casual,Active,1,2026-09-01
+303,25-34,United States,2026-07-16,Standard,3.6,Regular,Active,2,2026-07-01
+304,35-44,Australia,2025-08-30,Standard,2.25,Casual,Cancelled,1,2025-08-01
+305,25-34,Brazil,2025-05-17,Basic,6.4,Binge,Cancelled,3,2025-05-01
+306,25-34,Mexico,2025-02-05,Premium,7.0,Binge,Cancelled,3,2025-02-01
+307,18-24,Australia,2025-02-05,Premium,4.0,Regular,Cancelled,2,2025-02-01
+308,25-34,India,2025-10-16,Mobile,2.92,Regular,Active,2,2025-10-01
+309,25-34,Canada,2026-10-20,Basic,3.0,Regular,Active,2,2026-10-01
+310,55+,India,2025-05-09,Mobile,1.0,Casual,Cancelled,1,2025-05-01
+311,55+,Mexico,2026-05-26,Premium,2.83,Regular,Active,2,2026-05-01
+312,55+,India,2026-03-31,Premium,1.5,Casual,Active,1,2026-03-01
+313,25-34,Canada,2025-01-19,Mobile,2.67,Regular,Cancelled,2,2025-01-01
+314,18-24,Japan,2025-03-29,Standard,1.25,Casual,Cancelled,1,2025-03-01
+315,25-34,India,2026-08-06,Premium,3.33,Regular,Active,2,2026-08-01
+316,25-34,Japan,2025-10-16,Basic,4.83,Regular,Cancelled,2,2025-10-01
+317,18-24,India,2025-05-11,Standard,1.12,Casual,Cancelled,1,2025-05-01
+318,18-24,United States,2025-07-21,Mobile,1.6,Casual,Active,1,2025-07-01
+319,25-34,United States,2026-08-07,Mobile,1.67,Casual,Active,1,2026-08-01
+320,25-34,United States,2025-04-15,Basic,1.0,Casual,Cancelled,1,2025-04-01
+321,18-24,United Kingdom,2025-11-24,Standard,2.5,Regular,Cancelled,2,2025-11-01
+322,35-44,France,2026-07-14,Standard,1.0,Casual,Cancelled,1,2026-07-01
+323,25-34,United States,2025-08-07,Premium,2.43,Casual,Active,1,2025-08-01
+324,45-54,United Kingdom,2026-11-12,Standard,1.0,Casual,Active,1,2026-11-01
+325,25-34,Australia,2026-10-25,Basic,3.0,Regular,Active,2,2026-10-01
+326,25-34,Germany,2025-11-10,Mobile,3.0,Regular,Cancelled,2,2025-11-01
+327,18-24,India,2025-01-27,Premium,2.85,Regular,Active,2,2025-01-01
+328,25-34,France,2025-08-24,Mobile,1.3,Casual,Active,1,2025-08-01
+329,18-24,India,2026-10-05,Basic,4.5,Regular,Active,2,2026-10-01
+330,18-24,United Kingdom,2026-03-27,Basic,2.0,Casual,Active,1,2026-03-01
+331,35-44,United Kingdom,2025-12-25,Mobile,1.0,Casual,Cancelled,1,2025-12-01
+332,25-34,Germany,2025-08-30,Standard,5.75,Binge,Active,3,2025-08-01
+333,18-24,India,2026-11-06,Standard,6.0,Binge,Active,3,2026-11-01
+334,55+,India,2025-08-03,Premium,1.33,Casual,Cancelled,1,2025-08-01
+335,18-24,Brazil,2025-10-05,Basic,1.0,Casual,Cancelled,1,2025-10-01
+336,35-44,India,2026-08-24,Premium,5.75,Binge,Active,3,2026-08-01
+337,25-34,United States,2026-05-24,Mobile,2.71,Regular,Active,2,2026-05-01
+338,25-34,Brazil,2026-02-15,Basic,1.0,Casual,Cancelled,1,2026-02-01
+339,25-34,Canada,2025-05-16,Basic,2.33,Casual,Active,1,2025-05-01
+340,18-24,India,2026-09-20,Mobile,,No viewing,Cancelled,4,2026-09-01
+341,35-44,United States,2026-02-08,Standard,2.78,Regular,Active,2,2026-02-01
+342,25-34,Mexico,2026-05-15,Standard,6.14,Binge,Active,3,2026-05-01
+343,18-24,United States,2025-04-17,Premium,3.0,Regular,Cancelled,2,2025-04-01
+344,25-34,India,2025-09-26,Standard,2.75,Regular,Cancelled,2,2025-09-01
+345,45-54,India,2025-08-10,Premium,5.19,Regular,Active,2,2025-08-01
+346,45-54,United States,2025-05-10,Mobile,2.71,Regular,Active,2,2025-05-01
+347,55+,Mexico,2025-04-18,Basic,1.4,Casual,Active,1,2025-04-01
+348,35-44,United States,2025-12-01,Standard,2.92,Regular,Active,2,2025-12-01
+349,35-44,India,2026-03-25,Basic,,No viewing,Cancelled,4,2026-03-01
+350,25-34,United States,2026-01-23,Standard,1.4,Casual,Active,1,2026-01-01
+351,45-54,India,2026-07-09,Premium,2.4,Casual,Active,1,2026-07-01
+352,25-34,India,2026-07-15,Premium,1.33,Casual,Active,1,2026-07-01
+353,25-34,Mexico,2026-02-22,Premium,1.38,Casual,Active,1,2026-02-01
+354,35-44,Brazil,2026-08-24,Standard,6.0,Binge,Active,3,2026-08-01
+355,25-34,India,2026-07-12,Basic,1.25,Casual,Active,1,2026-07-01
+356,18-24,United States,2025-07-04,Basic,3.1,Regular,Cancelled,2,2025-07-01
+357,25-34,India,2026-08-16,Premium,1.67,Casual,Active,1,2026-08-01
+358,25-34,India,2025-10-05,Basic,3.5,Regular,Cancelled,2,2025-10-01
+359,45-54,United Kingdom,2026-05-13,Premium,5.0,Regular,Active,2,2026-05-01
+360,25-34,United States,2026-11-11,Standard,,No viewing,Active,4,2026-11-01
+361,45-54,Brazil,2025-09-11,Premium,3.36,Regular,Active,2,2025-09-01
+362,25-34,Australia,2025-09-23,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+363,35-44,India,2026-04-24,Standard,2.33,Casual,Active,1,2026-04-01
+364,18-24,France,2026-10-09,Standard,,No viewing,Cancelled,4,2026-10-01
+365,55+,United States,2026-06-22,Basic,1.0,Casual,Active,1,2026-06-01
+366,25-34,India,2026-02-10,Mobile,1.0,Casual,Cancelled,1,2026-02-01
+367,25-34,Japan,2026-11-02,Mobile,5.0,Regular,Active,2,2026-11-01
+368,25-34,India,2025-04-18,Mobile,2.83,Regular,Active,2,2025-04-01
+369,25-34,United Kingdom,2025-07-27,Mobile,3.53,Regular,Active,2,2025-07-01
+370,25-34,Brazil,2025-07-27,Premium,5.83,Binge,Cancelled,3,2025-07-01
+371,35-44,India,2026-07-10,Mobile,,No viewing,Cancelled,4,2026-07-01
+372,55+,Australia,2026-08-06,Standard,1.0,Casual,Cancelled,1,2026-08-01
+373,35-44,India,2025-08-31,Basic,1.33,Casual,Cancelled,1,2025-08-01
+374,25-34,Japan,2025-12-04,Mobile,2.56,Regular,Cancelled,2,2025-12-01
+375,25-34,India,2026-09-30,Mobile,9.5,Binge,Active,3,2026-09-01
+376,45-54,India,2025-02-09,Mobile,1.25,Casual,Cancelled,1,2025-02-01
+377,45-54,United States,2026-11-06,Premium,1.0,Casual,Active,1,2026-11-01
+378,25-34,Japan,2026-01-23,Basic,2.9,Regular,Active,2,2026-01-01
+379,55+,India,2026-10-14,Basic,1.0,Casual,Active,1,2026-10-01
+380,25-34,Australia,2026-09-28,Basic,4.0,Regular,Active,2,2026-09-01
+381,45-54,India,2025-08-07,Premium,2.87,Regular,Active,2,2025-08-01
+382,55+,United States,2026-06-14,Premium,2.0,Casual,Active,1,2026-06-01
+383,35-44,United States,2026-01-24,Basic,1.4,Casual,Cancelled,1,2026-01-01
+384,18-24,India,2025-04-18,Mobile,3.33,Regular,Cancelled,2,2025-04-01
+385,35-44,France,2025-02-16,Basic,3.25,Regular,Active,2,2025-02-01
+386,18-24,United States,2025-03-02,Standard,4.33,Regular,Active,2,2025-03-01
+387,45-54,Canada,2026-03-12,Basic,1.0,Casual,Active,1,2026-03-01
+388,25-34,United Kingdom,2026-02-27,Basic,2.0,Casual,Cancelled,1,2026-02-01
+389,35-44,United States,2026-08-19,Standard,1.5,Casual,Active,1,2026-08-01
+390,55+,United Kingdom,2026-01-10,Standard,1.25,Casual,Cancelled,1,2026-01-01
+391,18-24,Australia,2025-05-16,Basic,1.5,Casual,Cancelled,1,2025-05-01
+392,25-34,Canada,2025-04-17,Standard,1.38,Casual,Cancelled,1,2025-04-01
+393,35-44,United States,2026-01-17,Premium,2.8,Regular,Active,2,2026-01-01
+394,25-34,Canada,2026-05-09,Basic,8.0,Binge,Cancelled,3,2026-05-01
+395,18-24,United Kingdom,2026-01-22,Premium,3.12,Regular,Cancelled,2,2026-01-01
+396,18-24,United States,2025-02-14,Mobile,2.6,Regular,Active,2,2025-02-01
+397,25-34,United Kingdom,2026-04-05,Standard,8.0,Binge,Cancelled,3,2026-04-01
+398,35-44,United States,2026-06-16,Premium,5.5,Binge,Active,3,2026-06-01
+399,35-44,Brazil,2026-09-25,Premium,1.0,Casual,Active,1,2026-09-01
+400,18-24,Mexico,2025-10-22,Premium,1.29,Casual,Active,1,2025-10-01
+401,25-34,Mexico,2026-05-22,Mobile,1.0,Casual,Active,1,2026-05-01
+402,25-34,Japan,2025-08-25,Basic,5.53,Binge,Active,3,2025-08-01
+403,25-34,United Kingdom,2026-07-11,Standard,1.67,Casual,Active,1,2026-07-01
+404,35-44,Brazil,2026-03-02,Mobile,2.0,Casual,Active,1,2026-03-01
+405,25-34,India,2025-04-11,Premium,3.12,Regular,Cancelled,2,2025-04-01
+406,25-34,United States,2025-03-08,Standard,3.38,Regular,Active,2,2025-03-01
+407,55+,India,2025-05-27,Mobile,1.67,Casual,Cancelled,1,2025-05-01
+408,25-34,India,2025-02-16,Mobile,3.63,Regular,Active,2,2025-02-01
+409,35-44,Mexico,2025-08-07,Standard,,No viewing,Cancelled,4,2025-08-01
+410,18-24,Australia,2025-09-19,Basic,5.07,Regular,Active,2,2025-09-01
+411,18-24,United States,2026-05-14,Mobile,1.2,Casual,Cancelled,1,2026-05-01
+412,18-24,India,2025-03-20,Basic,5.57,Binge,Active,3,2025-03-01
+413,35-44,Canada,2026-06-04,Standard,1.75,Casual,Cancelled,1,2026-06-01
+414,45-54,United States,2026-05-14,Premium,1.2,Casual,Active,1,2026-05-01
+415,18-24,Germany,2026-09-05,Standard,5.33,Regular,Active,2,2026-09-01
+416,18-24,Mexico,2025-01-16,Standard,4.0,Regular,Active,2,2025-01-01
+417,25-34,United States,2025-09-08,Standard,5.33,Regular,Cancelled,2,2025-09-01
+418,35-44,India,2026-08-05,Standard,6.5,Binge,Active,3,2026-08-01
+419,35-44,India,2026-06-16,Standard,1.5,Casual,Active,1,2026-06-01
+420,35-44,India,2025-10-16,Mobile,1.6,Casual,Cancelled,1,2025-10-01
+421,45-54,United States,2026-02-10,Basic,1.5,Casual,Active,1,2026-02-01
+422,25-34,India,2026-02-01,Mobile,4.9,Regular,Active,2,2026-02-01
+423,35-44,India,2025-05-19,Premium,2.25,Casual,Active,1,2025-05-01
+424,35-44,India,2025-09-12,Mobile,5.2,Regular,Active,2,2025-09-01
+425,25-34,India,2026-10-23,Standard,6.5,Binge,Active,3,2026-10-01
+426,45-54,Brazil,2025-11-27,Standard,2.27,Casual,Active,1,2025-11-01
+427,18-24,India,2025-11-10,Basic,2.67,Regular,Cancelled,2,2025-11-01
+428,35-44,Australia,2026-07-18,Standard,1.5,Casual,Cancelled,1,2026-07-01
+429,35-44,India,2025-06-12,Premium,,No viewing,Cancelled,4,2025-06-01
+430,55+,India,2026-02-08,Premium,3.56,Regular,Active,2,2026-02-01
+431,25-34,India,2026-07-12,Premium,1.0,Casual,Active,1,2026-07-01
+432,25-34,Brazil,2025-06-14,Basic,5.61,Binge,Active,3,2025-06-01
+433,45-54,India,2025-11-05,Basic,2.5,Regular,Cancelled,2,2025-11-01
+434,45-54,United States,2025-11-25,Standard,1.6,Casual,Active,1,2025-11-01
+435,25-34,India,2025-01-28,Basic,5.18,Regular,Active,2,2025-01-01
+436,35-44,Mexico,2025-02-01,Standard,2.75,Regular,Active,2,2025-02-01
+437,25-34,India,2026-03-17,Basic,2.44,Casual,Active,1,2026-03-01
+438,35-44,United States,2025-08-18,Basic,1.5,Casual,Cancelled,1,2025-08-01
+439,45-54,Japan,2025-09-14,Premium,2.67,Regular,Cancelled,2,2025-09-01
+440,25-34,India,2026-10-23,Premium,,No viewing,Active,4,2026-10-01
+441,25-34,India,2025-06-03,Standard,5.0,Regular,Cancelled,2,2025-06-01
+442,55+,Germany,2025-04-20,Premium,2.88,Regular,Cancelled,2,2025-04-01
+443,45-54,India,2026-02-12,Mobile,5.1,Regular,Active,2,2026-02-01
+444,45-54,India,2025-11-23,Basic,5.6,Binge,Cancelled,3,2025-11-01
+445,25-34,United States,2025-09-25,Premium,1.27,Casual,Active,1,2025-09-01
+446,55+,India,2025-08-02,Basic,6.86,Binge,Cancelled,3,2025-08-01
+447,18-24,France,2026-04-28,Standard,1.67,Casual,Active,1,2026-04-01
+448,25-34,Canada,2025-04-17,Premium,1.56,Casual,Active,1,2025-04-01
+449,25-34,United Kingdom,2026-07-13,Basic,2.0,Casual,Active,1,2026-07-01
+450,45-54,India,2025-05-13,Standard,5.26,Regular,Active,2,2025-05-01
+451,45-54,Canada,2025-11-12,Mobile,6.0,Binge,Cancelled,3,2025-11-01
+452,35-44,Canada,2026-03-25,Standard,1.5,Casual,Cancelled,1,2026-03-01
+453,35-44,India,2026-06-05,Basic,1.0,Casual,Active,1,2026-06-01
+454,25-34,Australia,2026-02-27,Premium,1.0,Casual,Cancelled,1,2026-02-01
+455,25-34,United Kingdom,2026-08-08,Standard,2.5,Regular,Cancelled,2,2026-08-01
+456,25-34,Germany,2025-12-20,Premium,3.6,Regular,Active,2,2025-12-01
+457,18-24,India,2025-11-21,Standard,4.0,Regular,Cancelled,2,2025-11-01
+458,25-34,India,2026-06-25,Standard,1.75,Casual,Active,1,2026-06-01
+459,45-54,Brazil,2025-02-24,Mobile,1.3,Casual,Active,1,2025-02-01
+460,35-44,Germany,2026-08-25,Basic,4.25,Regular,Active,2,2026-08-01
+461,45-54,United States,2025-11-24,Standard,2.38,Casual,Active,1,2025-11-01
+462,25-34,India,2026-05-14,Standard,3.14,Regular,Cancelled,2,2026-05-01
+463,25-34,Japan,2026-04-07,Standard,2.12,Casual,Active,1,2026-04-01
+464,18-24,India,2025-05-15,Mobile,3.25,Regular,Cancelled,2,2025-05-01
+465,25-34,United States,2026-06-17,Mobile,3.0,Regular,Cancelled,2,2026-06-01
+466,25-34,United Kingdom,2025-11-01,Basic,1.71,Casual,Active,1,2025-11-01
+467,25-34,India,2025-11-23,Basic,1.57,Casual,Active,1,2025-11-01
+468,18-24,India,2026-11-01,Standard,8.0,Binge,Active,3,2026-11-01
+469,35-44,India,2026-08-24,Standard,4.33,Regular,Active,2,2026-08-01
+470,25-34,France,2026-10-11,Standard,1.0,Casual,Active,1,2026-10-01
+471,25-34,United States,2025-06-17,Basic,1.0,Casual,Cancelled,1,2025-06-01
+472,25-34,Canada,2025-12-24,Standard,3.17,Regular,Active,2,2025-12-01
+473,25-34,Mexico,2026-03-11,Basic,1.0,Casual,Cancelled,1,2026-03-01
+474,25-34,Canada,2026-10-05,Premium,2.0,Casual,Active,1,2026-10-01
+475,25-34,United States,2025-09-07,Basic,6.4,Binge,Active,3,2025-09-01
+476,35-44,United States,2025-05-09,Mobile,2.75,Regular,Cancelled,2,2025-05-01
+477,18-24,United States,2026-05-28,Premium,2.17,Casual,Active,1,2026-05-01
+478,45-54,United Kingdom,2026-10-18,Standard,2.5,Regular,Active,2,2026-10-01
+479,18-24,Mexico,2025-03-07,Premium,2.61,Regular,Cancelled,2,2025-03-01
+480,25-34,Germany,2026-02-17,Mobile,2.67,Regular,Cancelled,2,2026-02-01
+481,18-24,United States,2026-07-26,Mobile,1.33,Casual,Active,1,2026-07-01
+482,25-34,United States,2025-10-07,Mobile,1.43,Casual,Active,1,2025-10-01
+483,25-34,Australia,2026-05-26,Basic,1.33,Casual,Active,1,2026-05-01
+484,45-54,India,2026-08-15,Basic,6.5,Binge,Active,3,2026-08-01
+485,25-34,Japan,2025-01-09,Mobile,3.29,Regular,Cancelled,2,2025-01-01
+486,35-44,India,2026-02-23,Basic,3.78,Regular,Active,2,2026-02-01
+487,25-34,Brazil,2025-12-21,Premium,1.25,Casual,Active,1,2025-12-01
+488,18-24,Germany,2025-07-22,Premium,5.06,Regular,Active,2,2025-07-01
+489,25-34,United States,2026-08-20,Mobile,2.67,Regular,Active,2,2026-08-01
+490,25-34,India,2026-10-26,Standard,3.0,Regular,Active,2,2026-10-01
+491,25-34,Japan,2025-10-29,Basic,1.5,Casual,Cancelled,1,2025-10-01
+492,55+,United States,2025-01-27,Standard,2.0,Casual,Cancelled,1,2025-01-01
+493,35-44,United States,2025-09-30,Basic,1.14,Casual,Active,1,2025-09-01
+494,55+,United States,2026-01-30,Standard,1.4,Casual,Active,1,2026-01-01
+495,25-34,United States,2026-02-19,Basic,2.67,Regular,Cancelled,2,2026-02-01
+496,45-54,Canada,2026-03-15,Basic,1.5,Casual,Active,1,2026-03-01
+497,35-44,India,2026-07-15,Standard,1.67,Casual,Active,1,2026-07-01
+498,35-44,United States,2026-10-24,Standard,3.5,Regular,Active,2,2026-10-01
+499,55+,Australia,2025-05-21,Premium,1.44,Casual,Cancelled,1,2025-05-01
+500,35-44,India,2026-11-11,Standard,2.0,Casual,Active,1,2026-11-01
+501,45-54,United States,2026-01-19,Basic,2.64,Regular,Active,2,2026-01-01
+502,35-44,Canada,2026-03-25,Mobile,3.17,Regular,Cancelled,2,2026-03-01
+503,18-24,Australia,2025-09-20,Premium,,No viewing,Cancelled,4,2025-09-01
+504,35-44,United Kingdom,2025-09-13,Standard,2.69,Regular,Active,2,2025-09-01
+505,25-34,Japan,2025-01-22,Standard,2.64,Regular,Cancelled,2,2025-01-01
+506,55+,India,2026-03-14,Basic,2.17,Casual,Active,1,2026-03-01
+507,45-54,United States,2026-10-12,Premium,3.5,Regular,Active,2,2026-10-01
+508,18-24,France,2025-02-26,Standard,4.55,Regular,Active,2,2025-02-01
+509,18-24,Australia,2025-10-30,Standard,2.67,Regular,Cancelled,2,2025-10-01
+510,18-24,United Kingdom,2025-12-17,Mobile,1.0,Casual,Cancelled,1,2025-12-01
+511,25-34,United States,2025-10-15,Premium,5.33,Regular,Cancelled,2,2025-10-01
+512,18-24,United States,2025-09-18,Standard,3.0,Regular,Active,2,2025-09-01
+513,35-44,India,2026-02-23,Premium,3.5,Regular,Cancelled,2,2026-02-01
+514,35-44,Australia,2025-02-14,Standard,1.5,Casual,Cancelled,1,2025-02-01
+515,45-54,Japan,2025-05-31,Basic,1.25,Casual,Cancelled,1,2025-05-01
+516,25-34,United States,2026-08-21,Basic,2.75,Regular,Active,2,2026-08-01
+517,25-34,India,2026-01-02,Standard,7.4,Binge,Active,3,2026-01-01
+518,18-24,United States,2025-04-30,Mobile,1.2,Casual,Active,1,2025-04-01
+519,45-54,India,2025-08-09,Premium,3.0,Regular,Active,2,2025-08-01
+520,18-24,Brazil,2026-04-08,Standard,2.67,Regular,Active,2,2026-04-01
+521,18-24,United Kingdom,2025-04-20,Standard,1.67,Casual,Cancelled,1,2025-04-01
+522,18-24,India,2026-10-26,Standard,4.0,Regular,Active,2,2026-10-01
+523,45-54,United Kingdom,2026-02-04,Basic,1.33,Casual,Active,1,2026-02-01
+524,18-24,Mexico,2026-09-29,Standard,5.0,Regular,Active,2,2026-09-01
+525,35-44,India,2025-01-24,Premium,1.9,Casual,Cancelled,1,2025-01-01
+526,35-44,United States,2025-05-16,Standard,3.0,Regular,Active,2,2025-05-01
+527,35-44,United States,2026-08-30,Basic,2.0,Casual,Cancelled,1,2026-08-01
+528,18-24,India,2025-04-28,Premium,4.95,Regular,Active,2,2025-04-01
+529,18-24,United States,2025-12-10,Standard,5.42,Regular,Active,2,2025-12-01
+530,25-34,United Kingdom,2025-08-07,Standard,2.88,Regular,Active,2,2025-08-01
+531,18-24,India,2025-08-16,Basic,2.38,Casual,Active,1,2025-08-01
+532,35-44,India,2025-02-05,Premium,5.55,Binge,Active,3,2025-02-01
+533,25-34,Japan,2025-11-10,Standard,1.5,Casual,Cancelled,1,2025-11-01
+534,25-34,United States,2025-07-14,Basic,4.82,Regular,Active,2,2025-07-01
+535,18-24,United Kingdom,2025-05-26,Premium,3.55,Regular,Cancelled,2,2025-05-01
+536,35-44,United Kingdom,2025-05-10,Mobile,5.26,Regular,Active,2,2025-05-01
+537,18-24,Japan,2026-09-02,Mobile,,No viewing,Cancelled,4,2026-09-01
+538,35-44,Brazil,2025-05-21,Standard,1.5,Casual,Cancelled,1,2025-05-01
+539,18-24,Japan,2025-01-11,Basic,1.0,Casual,Cancelled,1,2025-01-01
+540,55+,United Kingdom,2025-08-31,Standard,1.5,Casual,Cancelled,1,2025-08-01
+541,35-44,United States,2026-11-07,Standard,,No viewing,Active,4,2026-11-01
+542,18-24,United States,2025-08-01,Basic,4.94,Regular,Active,2,2025-08-01
+543,18-24,United States,2025-04-04,Standard,1.3,Casual,Active,1,2025-04-01
+544,25-34,United States,2026-03-18,Mobile,1.0,Casual,Cancelled,1,2026-03-01
+545,18-24,India,2026-01-31,Mobile,4.0,Regular,Cancelled,2,2026-01-01
+546,18-24,United States,2025-06-21,Standard,1.5,Casual,Cancelled,1,2025-06-01
+547,45-54,United States,2025-12-16,Mobile,1.5,Casual,Cancelled,1,2025-12-01
+548,35-44,India,2026-06-19,Mobile,1.25,Casual,Active,1,2026-06-01
+549,18-24,India,2026-10-27,Basic,4.5,Regular,Active,2,2026-10-01
+550,35-44,Brazil,2025-07-26,Basic,2.38,Casual,Active,1,2025-07-01
+551,25-34,United Kingdom,2025-10-25,Premium,1.62,Casual,Active,1,2025-10-01
+552,55+,Germany,2025-05-14,Basic,2.17,Casual,Active,1,2025-05-01
+553,18-24,United States,2025-06-01,Mobile,3.12,Regular,Cancelled,2,2025-06-01
+554,35-44,Japan,2026-08-10,Basic,1.0,Casual,Cancelled,1,2026-08-01
+555,45-54,Germany,2026-03-27,Standard,4.67,Regular,Active,2,2026-03-01
+556,18-24,India,2026-04-26,Basic,5.25,Regular,Active,2,2026-04-01
+557,18-24,Mexico,2026-10-06,Standard,5.0,Regular,Active,2,2026-10-01
+558,25-34,India,2025-04-07,Premium,2.58,Regular,Active,2,2025-04-01
+559,45-54,United Kingdom,2026-09-08,Basic,1.0,Casual,Cancelled,1,2026-09-01
+560,25-34,Germany,2025-12-23,Premium,2.6,Regular,Cancelled,2,2025-12-01
+561,35-44,United States,2025-09-27,Mobile,3.38,Regular,Active,2,2025-09-01
+562,45-54,United Kingdom,2026-06-30,Basic,1.0,Casual,Active,1,2026-06-01
+563,45-54,United States,2026-02-12,Mobile,6.5,Binge,Active,3,2026-02-01
+564,25-34,India,2025-04-22,Mobile,2.08,Casual,Cancelled,1,2025-04-01
+565,25-34,India,2026-06-06,Standard,1.0,Casual,Active,1,2026-06-01
+566,35-44,India,2025-01-20,Basic,5.56,Binge,Cancelled,3,2025-01-01
+567,25-34,India,2025-12-31,Premium,4.2,Regular,Active,2,2025-12-01
+568,45-54,United Kingdom,2026-04-30,Standard,1.67,Casual,Active,1,2026-04-01
+569,18-24,United States,2026-07-07,Standard,3.2,Regular,Active,2,2026-07-01
+570,18-24,United States,2025-02-24,Premium,3.85,Regular,Active,2,2025-02-01
+571,45-54,Canada,2026-04-24,Basic,4.62,Regular,Active,2,2026-04-01
+572,25-34,India,2026-04-07,Premium,1.5,Casual,Active,1,2026-04-01
+573,18-24,India,2026-08-28,Premium,2.0,Casual,Active,1,2026-08-01
+574,18-24,Germany,2025-01-15,Basic,5.52,Binge,Active,3,2025-01-01
+575,25-34,France,2025-12-23,Basic,4.55,Regular,Active,2,2025-12-01
+576,45-54,United States,2026-07-18,Standard,1.0,Casual,Active,1,2026-07-01
+577,18-24,India,2025-12-02,Basic,3.0,Regular,Cancelled,2,2025-12-01
+578,18-24,Germany,2025-12-17,Basic,5.0,Regular,Active,2,2025-12-01
+579,25-34,Australia,2025-08-19,Premium,2.17,Casual,Cancelled,1,2025-08-01
+580,55+,United States,2026-06-09,Basic,1.5,Casual,Active,1,2026-06-01
+581,25-34,India,2026-02-20,Standard,3.0,Regular,Active,2,2026-02-01
+582,55+,India,2025-08-19,Standard,1.45,Casual,Active,1,2025-08-01
+583,45-54,United Kingdom,2026-10-24,Standard,2.0,Casual,Active,1,2026-10-01
+584,25-34,France,2025-04-26,Premium,1.5,Casual,Cancelled,1,2025-04-01
+585,45-54,Canada,2026-08-21,Standard,2.25,Casual,Active,1,2026-08-01
+586,35-44,United States,2026-04-08,Standard,2.5,Regular,Cancelled,2,2026-04-01
+587,25-34,Canada,2025-10-24,Standard,5.29,Regular,Active,2,2025-10-01
+588,25-34,Japan,2025-08-16,Basic,3.25,Regular,Cancelled,2,2025-08-01
+589,45-54,United States,2026-06-14,Standard,1.25,Casual,Active,1,2026-06-01
+590,45-54,Japan,2026-08-13,Basic,7.0,Binge,Active,3,2026-08-01
+591,35-44,United States,2026-09-17,Basic,3.33,Regular,Active,2,2026-09-01
+592,55+,United States,2026-10-05,Basic,3.0,Regular,Active,2,2026-10-01
+593,25-34,United Kingdom,2026-08-26,Premium,1.5,Casual,Active,1,2026-08-01
+594,45-54,United States,2025-12-18,Basic,3.09,Regular,Active,2,2025-12-01
+595,45-54,Mexico,2025-06-05,Standard,5.94,Binge,Active,3,2025-06-01
+596,18-24,United States,2025-04-07,Mobile,1.43,Casual,Cancelled,1,2025-04-01
+597,18-24,United States,2025-12-28,Mobile,5.64,Binge,Active,3,2025-12-01
+598,25-34,United States,2025-07-07,Basic,1.38,Casual,Cancelled,1,2025-07-01
+599,45-54,United States,2025-04-18,Premium,2.0,Casual,Cancelled,1,2025-04-01
+600,25-34,United States,2025-12-07,Standard,1.57,Casual,Active,1,2025-12-01
+601,35-44,Brazil,2025-06-12,Mobile,1.5,Casual,Cancelled,1,2025-06-01
+602,18-24,United States,2026-09-20,Basic,5.33,Regular,Active,2,2026-09-01
+603,25-34,United States,2026-06-30,Standard,1.0,Casual,Cancelled,1,2026-06-01
+604,35-44,United Kingdom,2025-07-25,Premium,3.82,Regular,Active,2,2025-07-01
+605,18-24,India,2026-08-28,Mobile,1.0,Casual,Active,1,2026-08-01
+606,45-54,Canada,2025-07-01,Standard,1.75,Casual,Cancelled,1,2025-07-01
+607,18-24,United States,2025-11-04,Mobile,3.92,Regular,Active,2,2025-11-01
+608,45-54,United States,2025-09-08,Premium,2.5,Regular,Cancelled,2,2025-09-01
+609,18-24,Brazil,2026-02-20,Premium,1.8,Casual,Active,1,2026-02-01
+610,55+,Brazil,2025-06-20,Basic,1.33,Casual,Cancelled,1,2025-06-01
+611,35-44,Japan,2026-09-29,Standard,1.0,Casual,Cancelled,1,2026-09-01
+612,18-24,United States,2025-07-23,Basic,4.12,Regular,Active,2,2025-07-01
+613,18-24,United States,2025-11-19,Basic,1.22,Casual,Active,1,2025-11-01
+614,18-24,Brazil,2025-10-13,Basic,2.56,Regular,Cancelled,2,2025-10-01
+615,35-44,United Kingdom,2026-04-28,Mobile,1.67,Casual,Active,1,2026-04-01
+616,45-54,United Kingdom,2025-05-10,Basic,2.53,Regular,Active,2,2025-05-01
+617,25-34,United Kingdom,2025-10-08,Mobile,4.57,Regular,Active,2,2025-10-01
+618,25-34,Germany,2025-08-31,Standard,4.0,Regular,Cancelled,2,2025-08-01
+619,35-44,India,2025-08-27,Premium,1.43,Casual,Cancelled,1,2025-08-01
+620,25-34,United Kingdom,2025-06-17,Basic,2.36,Casual,Active,1,2025-06-01
+621,35-44,India,2025-11-06,Basic,1.75,Casual,Cancelled,1,2025-11-01
+622,25-34,United States,2026-05-14,Standard,3.0,Regular,Cancelled,2,2026-05-01
+623,35-44,Canada,2026-08-10,Basic,1.33,Casual,Active,1,2026-08-01
+624,55+,United States,2025-04-29,Premium,2.12,Casual,Active,1,2025-04-01
+625,25-34,United States,2025-12-09,Basic,,No viewing,Cancelled,4,2025-12-01
+626,18-24,Australia,2026-05-28,Basic,5.29,Regular,Active,2,2026-05-01
+627,18-24,Germany,2025-12-06,Standard,2.33,Casual,Active,1,2025-12-01
+628,35-44,United States,2026-09-22,Mobile,2.0,Casual,Active,1,2026-09-01
+629,25-34,Mexico,2025-04-11,Basic,5.11,Regular,Active,2,2025-04-01
+630,55+,United States,2025-04-08,Basic,5.0,Regular,Cancelled,2,2025-04-01
+631,35-44,Germany,2026-07-11,Standard,,No viewing,Cancelled,4,2026-07-01
+632,25-34,India,2025-08-12,Premium,2.88,Regular,Active,2,2025-08-01
+633,45-54,India,2026-04-18,Standard,3.0,Regular,Cancelled,2,2026-04-01
+634,25-34,United States,2025-11-04,Premium,2.67,Regular,Cancelled,2,2025-11-01
+635,45-54,India,2026-01-26,Basic,1.0,Casual,Cancelled,1,2026-01-01
+636,18-24,United States,2025-12-18,Basic,2.57,Regular,Cancelled,2,2025-12-01
+637,35-44,India,2025-06-23,Standard,2.5,Regular,Cancelled,2,2025-06-01
+638,55+,United Kingdom,2026-01-11,Premium,2.0,Casual,Cancelled,1,2026-01-01
+639,45-54,India,2026-05-23,Mobile,2.0,Casual,Active,1,2026-05-01
+640,45-54,India,2025-06-22,Standard,1.5,Casual,Cancelled,1,2025-06-01
+641,25-34,Mexico,2026-02-03,Standard,1.0,Casual,Cancelled,1,2026-02-01
+642,45-54,Canada,2025-11-11,Basic,2.88,Regular,Cancelled,2,2025-11-01
+643,35-44,France,2026-03-07,Basic,3.25,Regular,Active,2,2026-03-01
+644,35-44,United States,2026-08-29,Basic,2.0,Casual,Active,1,2026-08-01
+645,18-24,India,2025-09-22,Basic,1.57,Casual,Cancelled,1,2025-09-01
+646,18-24,United Kingdom,2026-06-10,Standard,1.5,Casual,Cancelled,1,2026-06-01
+647,35-44,United Kingdom,2025-11-16,Mobile,1.29,Casual,Active,1,2025-11-01
+648,18-24,India,2025-12-05,Standard,2.44,Casual,Active,1,2025-12-01
+649,35-44,Australia,2025-09-21,Standard,1.67,Casual,Cancelled,1,2025-09-01
+650,45-54,United Kingdom,2026-11-06,Basic,2.0,Casual,Active,1,2026-11-01
+651,55+,Brazil,2026-03-15,Mobile,1.33,Casual,Active,1,2026-03-01
+652,18-24,United States,2026-09-22,Standard,2.33,Casual,Active,1,2026-09-01
+653,55+,United Kingdom,2026-06-06,Basic,2.0,Casual,Cancelled,1,2026-06-01
+654,18-24,India,2025-06-16,Mobile,5.11,Regular,Active,2,2025-06-01
+655,25-34,Mexico,2026-09-26,Mobile,2.5,Regular,Active,2,2026-09-01
+656,45-54,United States,2025-08-11,Mobile,2.36,Casual,Cancelled,1,2025-08-01
+657,18-24,India,2026-08-17,Basic,1.33,Casual,Active,1,2026-08-01
+658,18-24,India,2025-05-17,Standard,,No viewing,Cancelled,4,2025-05-01
+659,18-24,United Kingdom,2025-05-06,Mobile,5.11,Regular,Active,2,2025-05-01
+660,25-34,Mexico,2025-09-14,Mobile,1.6,Casual,Cancelled,1,2025-09-01
+661,45-54,Australia,2025-04-06,Standard,1.22,Casual,Active,1,2025-04-01
+662,18-24,Brazil,2025-08-24,Basic,2.43,Casual,Active,1,2025-08-01
+663,18-24,Mexico,2026-04-01,Standard,3.5,Regular,Active,2,2026-04-01
+664,35-44,Brazil,2026-07-03,Mobile,,No viewing,Cancelled,4,2026-07-01
+665,25-34,United States,2026-01-31,Standard,2.0,Casual,Cancelled,1,2026-01-01
+666,35-44,United Kingdom,2025-03-13,Basic,1.0,Casual,Cancelled,1,2025-03-01
+667,55+,India,2026-07-25,Basic,2.2,Casual,Active,1,2026-07-01
+668,35-44,India,2026-10-23,Premium,3.0,Regular,Active,2,2026-10-01
+669,45-54,United States,2025-06-25,Premium,2.0,Casual,Cancelled,1,2025-06-01
+670,25-34,India,2025-08-12,Standard,1.14,Casual,Active,1,2025-08-01
+671,45-54,Mexico,2025-03-21,Basic,4.8,Regular,Active,2,2025-03-01
+672,18-24,Mexico,2026-07-12,Mobile,7.0,Binge,Active,3,2026-07-01
+673,18-24,United States,2026-10-23,Basic,1.0,Casual,Active,1,2026-10-01
+674,35-44,Brazil,2026-03-08,Basic,1.5,Casual,Cancelled,1,2026-03-01
+675,18-24,United States,2025-12-11,Mobile,1.57,Casual,Active,1,2025-12-01
+676,45-54,India,2025-08-03,Basic,1.38,Casual,Active,1,2025-08-01
+677,35-44,United States,2025-11-17,Mobile,4.92,Regular,Active,2,2025-11-01
+678,55+,India,2026-04-14,Standard,2.25,Casual,Active,1,2026-04-01
+679,25-34,United States,2026-08-20,Basic,2.0,Casual,Active,1,2026-08-01
+680,25-34,India,2026-03-04,Standard,7.78,Binge,Active,3,2026-03-01
+681,35-44,India,2025-03-01,Standard,2.33,Casual,Cancelled,1,2025-03-01
+682,25-34,India,2025-08-25,Premium,2.53,Regular,Active,2,2025-08-01
+683,25-34,France,2026-05-05,Standard,2.4,Casual,Cancelled,1,2026-05-01
+684,35-44,India,2025-10-22,Standard,3.09,Regular,Active,2,2025-10-01
+685,55+,United States,2025-04-23,Basic,4.25,Regular,Active,2,2025-04-01
+686,35-44,United States,2025-02-20,Premium,1.33,Casual,Cancelled,1,2025-02-01
+687,18-24,United States,2026-09-27,Standard,4.5,Regular,Active,2,2026-09-01
+688,25-34,United States,2026-06-15,Basic,1.0,Casual,Active,1,2026-06-01
+689,35-44,India,2026-10-16,Premium,2.0,Casual,Active,1,2026-10-01
+690,18-24,Canada,2025-02-22,Basic,1.0,Casual,Cancelled,1,2025-02-01
+691,25-34,United Kingdom,2025-07-15,Basic,3.0,Regular,Cancelled,2,2025-07-01
+692,25-34,Canada,2026-05-19,Mobile,2.71,Regular,Active,2,2026-05-01
+693,18-24,United Kingdom,2025-07-07,Mobile,2.0,Casual,Cancelled,1,2025-07-01
+694,25-34,United States,2026-04-08,Standard,1.2,Casual,Active,1,2026-04-01
+695,18-24,United States,2025-07-24,Standard,1.33,Casual,Cancelled,1,2025-07-01
+696,35-44,India,2025-06-21,Basic,2.41,Casual,Active,1,2025-06-01
+697,18-24,United States,2026-08-04,Standard,1.67,Casual,Active,1,2026-08-01
+698,35-44,India,2025-09-06,Standard,1.88,Casual,Cancelled,1,2025-09-01
+699,18-24,United States,2026-08-11,Basic,2.0,Casual,Active,1,2026-08-01
+700,45-54,Canada,2026-03-15,Basic,5.0,Regular,Active,2,2026-03-01
+701,18-24,India,2026-05-25,Basic,4.71,Regular,Active,2,2026-05-01
+702,25-34,India,2025-02-27,Mobile,1.33,Casual,Cancelled,1,2025-02-01
+703,25-34,Canada,2025-09-29,Mobile,4.57,Regular,Active,2,2025-09-01
+704,25-34,United States,2026-04-04,Mobile,5.12,Regular,Active,2,2026-04-01
+705,25-34,Germany,2025-01-28,Mobile,2.0,Casual,Active,1,2025-01-01
+706,45-54,France,2025-12-30,Standard,1.0,Casual,Cancelled,1,2025-12-01
+707,55+,Mexico,2026-07-05,Mobile,1.0,Casual,Cancelled,1,2026-07-01
+708,25-34,United States,2025-10-05,Basic,3.46,Regular,Active,2,2025-10-01
+709,18-24,India,2026-07-28,Standard,3.75,Regular,Active,2,2026-07-01
+710,35-44,United Kingdom,2025-06-24,Standard,1.56,Casual,Active,1,2025-06-01
+711,35-44,United Kingdom,2025-10-20,Basic,1.44,Casual,Cancelled,1,2025-10-01
+712,18-24,United Kingdom,2026-02-27,Basic,1.33,Casual,Active,1,2026-02-01
+713,35-44,United States,2026-06-30,Standard,2.6,Regular,Active,2,2026-06-01
+714,25-34,India,2026-03-01,Mobile,1.0,Casual,Active,1,2026-03-01
+715,35-44,India,2026-02-23,Mobile,2.5,Regular,Cancelled,2,2026-02-01
+716,25-34,India,2026-10-06,Basic,6.5,Binge,Active,3,2026-10-01
+717,25-34,India,2025-08-02,Basic,1.0,Casual,Cancelled,1,2025-08-01
+718,18-24,France,2026-01-27,Mobile,2.25,Casual,Active,1,2026-01-01
+719,35-44,India,2026-06-09,Premium,2.0,Casual,Active,1,2026-06-01
+720,18-24,United Kingdom,2025-04-10,Basic,3.17,Regular,Cancelled,2,2025-04-01
+721,45-54,France,2026-06-29,Basic,2.8,Regular,Active,2,2026-06-01
+722,45-54,United States,2025-04-22,Mobile,2.5,Regular,Active,2,2025-04-01
+723,35-44,United States,2025-11-04,Mobile,4.85,Regular,Active,2,2025-11-01
+724,18-24,Canada,2026-04-03,Standard,6.0,Binge,Active,3,2026-04-01
+725,25-34,United States,2025-12-14,Mobile,1.0,Casual,Cancelled,1,2025-12-01
+726,25-34,United States,2025-08-11,Premium,2.13,Casual,Active,1,2025-08-01
+727,35-44,Japan,2025-11-30,Mobile,2.2,Casual,Cancelled,1,2025-11-01
+728,55+,Brazil,2026-02-15,Mobile,1.5,Casual,Cancelled,1,2026-02-01
+729,25-34,Germany,2025-07-08,Basic,,No viewing,Cancelled,4,2025-07-01
+730,45-54,Mexico,2026-02-10,Standard,1.67,Casual,Active,1,2026-02-01
+731,18-24,United States,2026-07-10,Premium,2.0,Casual,Active,1,2026-07-01
+732,25-34,Brazil,2026-03-17,Premium,2.56,Regular,Active,2,2026-03-01
+733,18-24,United Kingdom,2025-06-24,Standard,1.0,Casual,Cancelled,1,2025-06-01
+734,35-44,Canada,2025-12-08,Standard,1.71,Casual,Active,1,2025-12-01
+735,18-24,Brazil,2025-03-01,Basic,2.28,Casual,Active,1,2025-03-01
+736,25-34,Brazil,2026-09-20,Standard,2.33,Casual,Active,1,2026-09-01
+737,45-54,Australia,2025-05-05,Premium,2.06,Casual,Active,1,2025-05-01
+738,25-34,United States,2025-05-07,Basic,1.12,Casual,Cancelled,1,2025-05-01
+739,18-24,Canada,2026-08-23,Standard,1.33,Casual,Active,1,2026-08-01
+740,18-24,India,2025-11-08,Premium,4.92,Regular,Active,2,2025-11-01
+741,25-34,United Kingdom,2025-04-05,Premium,2.73,Regular,Cancelled,2,2025-04-01
+742,25-34,Brazil,2025-02-27,Premium,1.75,Casual,Active,1,2025-02-01
+743,18-24,Germany,2026-01-10,Premium,3.6,Regular,Active,2,2026-01-01
+744,35-44,United States,2026-10-17,Basic,1.0,Casual,Active,1,2026-10-01
+745,25-34,United States,2025-08-04,Mobile,2.6,Regular,Active,2,2025-08-01
+746,35-44,United States,2026-03-31,Basic,,No viewing,Cancelled,4,2026-03-01
+747,25-34,India,2025-10-09,Mobile,3.75,Regular,Cancelled,2,2025-10-01
+748,18-24,India,2025-12-07,Standard,4.67,Regular,Active,2,2025-12-01
+749,18-24,France,2025-07-06,Mobile,3.31,Regular,Active,2,2025-07-01
+750,25-34,United States,2025-04-07,Mobile,1.3,Casual,Active,1,2025-04-01
+751,18-24,Mexico,2025-04-04,Mobile,1.38,Casual,Cancelled,1,2025-04-01
+752,25-34,India,2025-01-22,Premium,4.0,Regular,Cancelled,2,2025-01-01
+753,45-54,Brazil,2025-06-13,Basic,5.11,Regular,Active,2,2025-06-01
+754,45-54,United Kingdom,2026-03-06,Standard,6.78,Binge,Active,3,2026-03-01
+755,25-34,Canada,2026-07-28,Standard,1.33,Casual,Cancelled,1,2026-07-01
+756,35-44,Canada,2025-06-13,Basic,5.0,Regular,Active,2,2025-06-01
+757,35-44,Brazil,2025-08-17,Premium,1.25,Casual,Active,1,2025-08-01
+758,45-54,France,2025-05-05,Standard,3.2,Regular,Cancelled,2,2025-05-01
+759,25-34,United Kingdom,2026-01-20,Basic,3.0,Regular,Cancelled,2,2026-01-01
+760,25-34,India,2025-09-25,Standard,1.33,Casual,Cancelled,1,2025-09-01
+761,25-34,India,2026-06-23,Basic,1.67,Casual,Cancelled,1,2026-06-01
+762,18-24,Brazil,2026-07-03,Basic,2.4,Casual,Active,1,2026-07-01
+763,25-34,United States,2026-03-06,Basic,,No viewing,Cancelled,4,2026-03-01
+764,45-54,United States,2026-01-04,Basic,4.73,Regular,Active,2,2026-01-01
+765,55+,United Kingdom,2026-07-31,Standard,1.33,Casual,Active,1,2026-07-01
+766,18-24,United States,2025-06-03,Mobile,1.0,Casual,Cancelled,1,2025-06-01
+767,25-34,Germany,2026-04-17,Standard,5.25,Regular,Active,2,2026-04-01
+768,25-34,Brazil,2025-02-27,Mobile,2.58,Regular,Active,2,2025-02-01
+769,25-34,Brazil,2026-06-07,Premium,1.6,Casual,Active,1,2026-06-01
+770,35-44,Brazil,2026-01-31,Premium,1.8,Casual,Cancelled,1,2026-01-01
+771,18-24,Australia,2026-07-31,Premium,,No viewing,Cancelled,4,2026-07-01
+772,45-54,United Kingdom,2025-12-22,Mobile,1.33,Casual,Cancelled,1,2025-12-01
+773,55+,Mexico,2026-07-16,Standard,1.67,Casual,Active,1,2026-07-01
+774,35-44,India,2026-09-30,Mobile,3.5,Regular,Active,2,2026-09-01
+775,35-44,United Kingdom,2025-03-15,Premium,1.83,Casual,Cancelled,1,2025-03-01
+776,25-34,Brazil,2026-10-27,Standard,5.5,Binge,Active,3,2026-10-01
+777,25-34,United States,2025-07-22,Premium,4.18,Regular,Active,2,2025-07-01
+778,18-24,India,2025-12-22,Premium,1.29,Casual,Active,1,2025-12-01
+779,35-44,United Kingdom,2026-05-19,Mobile,7.29,Binge,Active,3,2026-05-01
+780,18-24,United States,2025-05-04,Mobile,4.33,Regular,Cancelled,2,2025-05-01
+781,45-54,France,2025-08-01,Standard,4.62,Regular,Active,2,2025-08-01
+782,25-34,United States,2025-05-17,Standard,2.53,Regular,Active,2,2025-05-01
+783,25-34,India,2026-10-24,Mobile,2.0,Casual,Active,1,2026-10-01
+784,25-34,United Kingdom,2025-12-31,Basic,2.0,Casual,Active,1,2025-12-01
+785,55+,United States,2025-07-20,Basic,3.2,Regular,Cancelled,2,2025-07-01
+786,18-24,India,2026-02-28,Mobile,3.25,Regular,Active,2,2026-02-01
+787,18-24,United Kingdom,2026-09-13,Basic,4.67,Regular,Active,2,2026-09-01
+788,18-24,United States,2025-10-25,Premium,2.92,Regular,Active,2,2025-10-01
+789,35-44,India,2025-10-09,Standard,2.0,Casual,Cancelled,1,2025-10-01
+790,55+,United Kingdom,2025-05-17,Basic,1.25,Casual,Active,1,2025-05-01
+791,25-34,United Kingdom,2026-05-26,Basic,5.0,Regular,Active,2,2026-05-01
+792,45-54,Germany,2025-08-26,Standard,1.33,Casual,Cancelled,1,2025-08-01
+793,25-34,United States,2026-03-23,Standard,3.22,Regular,Active,2,2026-03-01
+794,35-44,India,2025-10-31,Basic,5.31,Regular,Active,2,2025-10-01
+795,18-24,Mexico,2026-11-05,Mobile,1.0,Casual,Active,1,2026-11-01
+796,25-34,United Kingdom,2026-04-01,Standard,1.0,Casual,Cancelled,1,2026-04-01
+797,35-44,India,2026-03-26,Standard,3.0,Regular,Active,2,2026-03-01
+798,25-34,Japan,2026-09-08,Basic,6.67,Binge,Active,3,2026-09-01
+799,25-34,India,2025-06-07,Premium,3.0,Regular,Cancelled,2,2025-06-01
+800,45-54,Germany,2025-04-17,Basic,,No viewing,Cancelled,4,2025-04-01
+801,55+,Brazil,2025-10-20,Premium,1.2,Casual,Cancelled,1,2025-10-01
+802,25-34,Mexico,2026-09-17,Premium,1.0,Casual,Active,1,2026-09-01
+803,35-44,Mexico,2025-03-16,Standard,1.85,Casual,Active,1,2025-03-01
+804,45-54,India,2026-09-21,Premium,3.0,Regular,Active,2,2026-09-01
+805,25-34,Germany,2026-09-22,Standard,3.5,Regular,Cancelled,2,2026-09-01
+806,45-54,United States,2026-09-28,Basic,1.0,Casual,Active,1,2026-09-01
+807,25-34,United Kingdom,2025-09-25,Standard,5.33,Regular,Active,2,2025-09-01
+808,45-54,United Kingdom,2026-04-16,Premium,4.62,Regular,Active,2,2026-04-01
+809,18-24,India,2025-07-01,Mobile,1.67,Casual,Cancelled,1,2025-07-01
+810,25-34,India,2026-06-22,Premium,4.2,Regular,Active,2,2026-06-01
+811,25-34,India,2026-09-04,Standard,1.67,Casual,Active,1,2026-09-01
+812,25-34,India,2025-01-02,Basic,2.33,Casual,Cancelled,1,2025-01-01
+813,45-54,India,2026-10-04,Basic,1.5,Casual,Active,1,2026-10-01
+814,55+,France,2025-10-25,Premium,1.5,Casual,Cancelled,1,2025-10-01
+815,18-24,United States,2026-01-07,Basic,2.8,Regular,Active,2,2026-01-01
+816,25-34,Germany,2025-09-29,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+817,25-34,Japan,2026-09-18,Basic,1.0,Casual,Active,1,2026-09-01
+818,25-34,Brazil,2026-01-05,Standard,2.0,Casual,Cancelled,1,2026-01-01
+819,25-34,United States,2026-07-19,Standard,3.0,Regular,Active,2,2026-07-01
+820,45-54,Australia,2026-06-16,Basic,1.5,Casual,Active,1,2026-06-01
+821,45-54,Brazil,2026-05-13,Premium,1.5,Casual,Cancelled,1,2026-05-01
+822,18-24,Brazil,2026-03-25,Premium,1.17,Casual,Active,1,2026-03-01
+823,25-34,France,2026-03-27,Premium,2.43,Casual,Active,1,2026-03-01
+824,35-44,United Kingdom,2025-12-27,Standard,3.08,Regular,Active,2,2025-12-01
+825,25-34,United States,2026-06-16,Standard,1.75,Casual,Active,1,2026-06-01
+826,18-24,Australia,2026-01-17,Standard,3.55,Regular,Active,2,2026-01-01
+827,25-34,United States,2026-07-31,Mobile,8.25,Binge,Active,3,2026-07-01
+828,25-34,Japan,2026-09-16,Premium,1.33,Casual,Active,1,2026-09-01
+829,18-24,India,2025-10-25,Basic,3.33,Regular,Active,2,2025-10-01
+830,35-44,India,2025-08-23,Mobile,2.86,Regular,Active,2,2025-08-01
+831,25-34,United States,2026-04-08,Mobile,5.62,Binge,Active,3,2026-04-01
+832,35-44,India,2026-02-15,Basic,5.4,Regular,Active,2,2026-02-01
+833,25-34,Mexico,2025-04-24,Standard,1.0,Casual,Cancelled,1,2025-04-01
+834,45-54,India,2025-02-28,Basic,1.0,Casual,Cancelled,1,2025-02-01
+835,18-24,Brazil,2025-05-09,Standard,1.67,Casual,Cancelled,1,2025-05-01
+836,18-24,India,2026-03-09,Standard,5.11,Regular,Active,2,2026-03-01
+837,25-34,Mexico,2026-04-07,Mobile,2.0,Casual,Cancelled,1,2026-04-01
+838,25-34,United States,2026-02-11,Basic,7.1,Binge,Active,3,2026-02-01
+839,25-34,India,2026-09-20,Mobile,1.67,Casual,Active,1,2026-09-01
+840,35-44,India,2026-10-06,Premium,3.5,Regular,Active,2,2026-10-01
+841,25-34,United Kingdom,2025-07-03,Mobile,1.33,Casual,Cancelled,1,2025-07-01
+842,18-24,Mexico,2026-03-13,Premium,3.0,Regular,Active,2,2026-03-01
+843,25-34,Mexico,2026-05-17,Standard,2.75,Regular,Cancelled,2,2026-05-01
+844,45-54,United States,2025-03-24,Basic,2.67,Regular,Active,2,2025-03-01
+845,45-54,United States,2026-01-28,Premium,1.0,Casual,Cancelled,1,2026-01-01
+846,35-44,India,2026-10-01,Premium,1.0,Casual,Active,1,2026-10-01
+847,35-44,United States,2026-05-28,Mobile,3.2,Regular,Cancelled,2,2026-05-01
+848,35-44,United Kingdom,2026-05-01,Basic,5.0,Regular,Active,2,2026-05-01
+849,35-44,India,2025-06-10,Basic,2.83,Regular,Cancelled,2,2025-06-01
+850,25-34,United Kingdom,2026-05-23,Basic,4.33,Regular,Active,2,2026-05-01
+851,35-44,Australia,2026-07-12,Standard,4.0,Regular,Active,2,2026-07-01
+852,45-54,India,2025-05-02,Standard,4.71,Regular,Cancelled,2,2025-05-01
+853,25-34,India,2025-06-05,Premium,2.57,Regular,Active,2,2025-06-01
+854,35-44,India,2026-04-27,Standard,6.71,Binge,Active,3,2026-04-01
+855,25-34,India,2026-05-22,Basic,5.0,Regular,Active,2,2026-05-01
+856,25-34,India,2026-02-17,Mobile,1.75,Casual,Cancelled,1,2026-02-01
+857,18-24,United Kingdom,2026-07-25,Standard,2.0,Casual,Active,1,2026-07-01
+858,35-44,India,2026-10-25,Standard,3.5,Regular,Active,2,2026-10-01
+859,45-54,Brazil,2026-04-01,Premium,3.25,Regular,Cancelled,2,2026-04-01
+860,18-24,Australia,2025-07-09,Basic,2.38,Casual,Active,1,2025-07-01
+861,25-34,France,2025-12-13,Basic,4.83,Regular,Active,2,2025-12-01
+862,18-24,Canada,2026-08-09,Standard,5.0,Regular,Active,2,2026-08-01
+863,18-24,India,2025-09-05,Mobile,3.0,Regular,Cancelled,2,2025-09-01
+864,55+,India,2026-05-22,Mobile,1.33,Casual,Active,1,2026-05-01
+865,25-34,India,2025-02-09,Standard,1.6,Casual,Cancelled,1,2025-02-01
+866,25-34,Mexico,2025-06-01,Premium,3.19,Regular,Active,2,2025-06-01
+867,25-34,Mexico,2025-02-06,Basic,4.82,Regular,Active,2,2025-02-01
+868,55+,United States,2026-04-13,Premium,1.0,Casual,Cancelled,1,2026-04-01
+869,25-34,United States,2026-07-03,Mobile,4.2,Regular,Active,2,2026-07-01
+870,35-44,United States,2025-05-09,Mobile,2.69,Regular,Active,2,2025-05-01
+871,25-34,India,2025-12-01,Premium,1.17,Casual,Cancelled,1,2025-12-01
+872,18-24,Mexico,2026-05-04,Basic,7.0,Binge,Active,3,2026-05-01
+873,35-44,India,2025-02-03,Basic,3.67,Regular,Cancelled,2,2025-02-01
+874,18-24,United States,2026-05-20,Basic,3.67,Regular,Active,2,2026-05-01
+875,35-44,United States,2026-07-05,Standard,1.0,Casual,Cancelled,1,2026-07-01
+876,25-34,India,2026-09-22,Mobile,1.5,Casual,Active,1,2026-09-01
+877,35-44,United States,2025-11-20,Basic,2.58,Regular,Active,2,2025-11-01
+878,35-44,Japan,2025-08-30,Basic,1.0,Casual,Cancelled,1,2025-08-01
+879,35-44,India,2026-07-04,Mobile,2.0,Casual,Active,1,2026-07-01
+880,18-24,United Kingdom,2025-07-18,Mobile,4.12,Regular,Active,2,2025-07-01
+881,35-44,United States,2026-07-10,Basic,3.0,Regular,Active,2,2026-07-01
+882,55+,India,2026-05-06,Basic,3.57,Regular,Active,2,2026-05-01
+883,25-34,India,2025-11-20,Mobile,5.23,Regular,Active,2,2025-11-01
+884,25-34,India,2025-08-08,Premium,1.25,Casual,Cancelled,1,2025-08-01
+885,45-54,India,2026-09-03,Basic,2.67,Regular,Active,2,2026-09-01
+886,18-24,United States,2026-05-29,Basic,4.0,Regular,Cancelled,2,2026-05-01
+887,35-44,Japan,2025-11-16,Standard,1.5,Casual,Cancelled,1,2025-11-01
+888,35-44,Brazil,2025-09-30,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+889,18-24,France,2026-05-25,Premium,5.86,Binge,Active,3,2026-05-01
+890,35-44,United States,2025-07-11,Basic,1.29,Casual,Cancelled,1,2025-07-01
+891,35-44,Brazil,2025-07-24,Standard,2.27,Casual,Active,1,2025-07-01
+892,25-34,Canada,2026-08-19,Basic,2.25,Casual,Active,1,2026-08-01
+893,45-54,India,2026-02-01,Standard,3.8,Regular,Active,2,2026-02-01
+894,18-24,United States,2026-02-09,Basic,1.43,Casual,Cancelled,1,2026-02-01
+895,25-34,United States,2025-06-13,Mobile,1.6,Casual,Cancelled,1,2025-06-01
+896,45-54,Germany,2026-07-10,Basic,2.4,Casual,Active,1,2026-07-01
+897,18-24,United States,2026-11-03,Standard,8.0,Binge,Active,3,2026-11-01
+898,45-54,India,2025-09-15,Premium,1.22,Casual,Active,1,2025-09-01
+899,18-24,Mexico,2025-06-03,Standard,1.5,Casual,Cancelled,1,2025-06-01
+900,25-34,India,2026-03-17,Basic,2.83,Regular,Cancelled,2,2026-03-01
+901,18-24,Mexico,2026-11-11,Standard,2.0,Casual,Active,1,2026-11-01
+902,35-44,Germany,2026-08-23,Premium,1.0,Casual,Cancelled,1,2026-08-01
+903,45-54,Japan,2026-02-23,Basic,1.75,Casual,Active,1,2026-02-01
+904,45-54,Germany,2026-03-30,Standard,3.0,Regular,Active,2,2026-03-01
+905,55+,India,2026-11-02,Premium,1.0,Casual,Active,1,2026-11-01
+906,35-44,United Kingdom,2026-08-18,Standard,1.0,Casual,Active,1,2026-08-01
+907,35-44,Brazil,2026-03-10,Premium,2.78,Regular,Active,2,2026-03-01
+908,25-34,Brazil,2025-09-28,Basic,2.33,Casual,Cancelled,1,2025-09-01
+909,55+,India,2025-01-31,Mobile,1.5,Casual,Cancelled,1,2025-01-01
+910,35-44,India,2025-04-25,Premium,1.88,Casual,Cancelled,1,2025-04-01
+911,45-54,United States,2026-02-13,Standard,2.8,Regular,Cancelled,2,2026-02-01
+912,25-34,United States,2026-04-26,Premium,1.25,Casual,Active,1,2026-04-01
+913,25-34,United Kingdom,2026-03-27,Standard,1.0,Casual,Cancelled,1,2026-03-01
+914,35-44,Japan,2025-06-02,Standard,3.0,Regular,Cancelled,2,2025-06-01
+915,18-24,Germany,2025-11-20,Standard,2.83,Regular,Active,2,2025-11-01
+916,18-24,Canada,2025-05-22,Mobile,4.63,Regular,Active,2,2025-05-01
+917,55+,India,2026-08-14,Basic,1.33,Casual,Cancelled,1,2026-08-01
+918,25-34,United States,2026-04-20,Premium,1.0,Casual,Active,1,2026-04-01
+919,18-24,United States,2025-11-23,Premium,1.29,Casual,Active,1,2025-11-01
+920,25-34,India,2026-01-18,Mobile,4.33,Regular,Cancelled,2,2026-01-01
+921,25-34,India,2025-10-16,Standard,1.5,Casual,Cancelled,1,2025-10-01
+922,35-44,United States,2026-09-09,Basic,1.0,Casual,Active,1,2026-09-01
+923,55+,India,2025-03-01,Mobile,1.0,Casual,Cancelled,1,2025-03-01
+924,55+,United Kingdom,2026-07-17,Mobile,6.8,Binge,Active,3,2026-07-01
+925,35-44,India,2025-02-04,Standard,1.62,Casual,Cancelled,1,2025-02-01
+926,35-44,India,2025-02-28,Premium,1.5,Casual,Cancelled,1,2025-02-01
+927,25-34,India,2025-03-01,Standard,6.75,Binge,Cancelled,3,2025-03-01
+928,45-54,Canada,2026-07-20,Premium,2.8,Regular,Active,2,2026-07-01
+929,18-24,United Kingdom,2025-10-31,Premium,2.5,Regular,Cancelled,2,2025-10-01
+930,18-24,United States,2025-10-24,Premium,2.6,Regular,Cancelled,2,2025-10-01
+931,55+,India,2026-02-01,Mobile,1.0,Casual,Cancelled,1,2026-02-01
+932,45-54,Mexico,2025-08-28,Basic,1.67,Casual,Active,1,2025-08-01
+933,25-34,United Kingdom,2026-09-18,Premium,1.0,Casual,Active,1,2026-09-01
+934,35-44,Canada,2026-10-20,Standard,3.5,Regular,Active,2,2026-10-01
+935,25-34,United States,2026-02-16,Mobile,1.5,Casual,Cancelled,1,2026-02-01
+936,25-34,Germany,2026-01-25,Standard,1.5,Casual,Cancelled,1,2026-01-01
+937,25-34,Australia,2026-08-16,Mobile,3.75,Regular,Active,2,2026-08-01
+938,18-24,United States,2025-03-14,Standard,1.5,Casual,Cancelled,1,2025-03-01
+939,25-34,Canada,2025-08-28,Premium,,No viewing,Cancelled,4,2025-08-01
+940,25-34,India,2025-02-28,Basic,2.62,Regular,Cancelled,2,2025-02-01
+941,25-34,Canada,2026-05-18,Mobile,2.0,Casual,Cancelled,1,2026-05-01
+942,18-24,United States,2025-02-24,Premium,5.27,Regular,Cancelled,2,2025-02-01
+943,55+,India,2025-03-15,Mobile,2.0,Casual,Cancelled,1,2025-03-01
+944,35-44,Mexico,2025-02-16,Mobile,2.37,Casual,Cancelled,1,2025-02-01
+945,45-54,Australia,2026-07-23,Mobile,2.8,Regular,Active,2,2026-07-01
+946,18-24,India,2026-01-08,Basic,3.0,Regular,Active,2,2026-01-01
+947,35-44,Mexico,2026-02-22,Standard,3.78,Regular,Active,2,2026-02-01
+948,45-54,United States,2026-10-15,Basic,3.5,Regular,Active,2,2026-10-01
+949,25-34,United States,2025-08-10,Standard,2.92,Regular,Cancelled,2,2025-08-01
+950,18-24,Japan,2025-06-28,Basic,2.94,Regular,Active,2,2025-06-01
+951,25-34,United States,2026-05-14,Standard,2.75,Regular,Cancelled,2,2026-05-01
+952,25-34,United States,2025-08-14,Basic,2.8,Regular,Active,2,2025-08-01
+953,25-34,Canada,2026-03-01,Standard,1.5,Casual,Active,1,2026-03-01
+954,25-34,India,2026-01-17,Standard,1.0,Casual,Cancelled,1,2026-01-01
+955,25-34,United States,2026-04-14,Standard,2.43,Casual,Cancelled,1,2026-04-01
+956,35-44,United States,2025-01-22,Basic,4.91,Regular,Active,2,2025-01-01
+957,18-24,Canada,2025-03-31,Premium,1.4,Casual,Cancelled,1,2025-03-01
+958,25-34,India,2025-12-19,Standard,2.64,Regular,Active,2,2025-12-01
+959,35-44,India,2025-05-03,Mobile,1.64,Casual,Active,1,2025-05-01
+960,18-24,Brazil,2025-06-20,Standard,3.33,Regular,Active,2,2025-06-01
+961,25-34,India,2026-04-07,Standard,3.5,Regular,Active,2,2026-04-01
+962,18-24,United States,2026-01-24,Basic,3.09,Regular,Active,2,2026-01-01
+963,18-24,Brazil,2026-04-25,Mobile,2.25,Casual,Active,1,2026-04-01
+964,25-34,Germany,2026-04-21,Basic,2.57,Regular,Active,2,2026-04-01
+965,18-24,India,2025-01-19,Premium,1.5,Casual,Cancelled,1,2025-01-01
+966,25-34,Japan,2025-04-09,Standard,2.4,Casual,Active,1,2025-04-01
+967,55+,Brazil,2025-04-04,Standard,1.67,Casual,Cancelled,1,2025-04-01
+968,55+,United States,2026-02-23,Mobile,5.75,Binge,Cancelled,3,2026-02-01
+969,18-24,Germany,2026-01-26,Mobile,5.45,Regular,Active,2,2026-01-01
+970,25-34,Brazil,2026-05-04,Basic,1.25,Casual,Cancelled,1,2026-05-01
+971,25-34,United Kingdom,2025-03-05,Premium,1.5,Casual,Cancelled,1,2025-03-01
+972,45-54,United Kingdom,2026-09-07,Mobile,2.0,Casual,Active,1,2026-09-01
+973,45-54,Brazil,2025-09-08,Mobile,5.33,Regular,Active,2,2025-09-01
+974,18-24,Mexico,2025-04-25,Premium,1.33,Casual,Cancelled,1,2025-04-01
+975,18-24,United Kingdom,2026-07-04,Standard,2.6,Regular,Active,2,2026-07-01
+976,25-34,Germany,2026-10-16,Basic,1.0,Casual,Cancelled,1,2026-10-01
+977,45-54,Brazil,2025-12-16,Premium,3.0,Regular,Active,2,2025-12-01
+978,45-54,Japan,2026-04-09,Standard,4.0,Regular,Cancelled,2,2026-04-01
+979,18-24,Mexico,2025-03-21,Mobile,1.7,Casual,Cancelled,1,2025-03-01
+980,35-44,India,2025-03-07,Premium,2.65,Regular,Active,2,2025-03-01
+981,18-24,India,2026-08-27,Standard,1.5,Casual,Active,1,2026-08-01
+982,35-44,United Kingdom,2026-07-24,Standard,4.0,Regular,Active,2,2026-07-01
+983,55+,United States,2026-11-07,Basic,1.0,Casual,Active,1,2026-11-01
+984,25-34,United Kingdom,2026-04-16,Premium,3.0,Regular,Active,2,2026-04-01
+985,18-24,Germany,2026-02-25,Basic,1.5,Casual,Active,1,2026-02-01
+986,35-44,France,2025-12-19,Premium,3.33,Regular,Active,2,2025-12-01
+987,25-34,United States,2026-11-07,Standard,,No viewing,Active,4,2026-11-01
+988,45-54,Brazil,2026-01-18,Premium,3.56,Regular,Active,2,2026-01-01
+989,25-34,India,2026-08-23,Basic,1.0,Casual,Active,1,2026-08-01
+990,45-54,United States,2026-02-12,Premium,1.33,Casual,Cancelled,1,2026-02-01
+991,25-34,India,2025-11-04,Premium,5.92,Binge,Active,3,2025-11-01
+992,18-24,United States,2026-02-01,Premium,2.4,Casual,Cancelled,1,2026-02-01
+993,25-34,United States,2026-07-21,Basic,3.4,Regular,Active,2,2026-07-01
+994,18-24,Brazil,2025-07-14,Basic,3.12,Regular,Active,2,2025-07-01
+995,25-34,Canada,2026-03-20,Standard,3.12,Regular,Active,2,2026-03-01
+996,35-44,United States,2025-06-12,Basic,5.44,Regular,Active,2,2025-06-01
+997,18-24,India,2025-03-05,Standard,2.9,Regular,Cancelled,2,2025-03-01
+998,18-24,India,2026-10-28,Premium,8.0,Binge,Active,3,2026-10-01
+999,18-24,Mexico,2026-04-24,Mobile,5.25,Regular,Active,2,2026-04-01
+1000,18-24,France,2026-03-04,Standard,3.38,Regular,Active,2,2026-03-01
+1001,45-54,United States,2025-07-06,Basic,2.2,Casual,Active,1,2025-07-01
+1002,55+,India,2025-07-15,Basic,2.86,Regular,Active,2,2025-07-01
+1003,18-24,United States,2026-03-26,Standard,4.33,Regular,Active,2,2026-03-01
+1004,35-44,Canada,2026-07-04,Standard,1.25,Casual,Active,1,2026-07-01
+1005,35-44,United States,2025-03-02,Basic,1.3,Casual,Active,1,2025-03-01
+1006,55+,India,2026-01-18,Mobile,3.0,Regular,Cancelled,2,2026-01-01
+1007,25-34,United States,2026-01-27,Standard,2.9,Regular,Active,2,2026-01-01
+1008,25-34,India,2026-01-07,Standard,2.5,Regular,Active,2,2026-01-01
+1009,25-34,United States,2026-03-02,Premium,1.0,Casual,Cancelled,1,2026-03-01
+1010,45-54,India,2025-08-01,Basic,1.38,Casual,Cancelled,1,2025-08-01
+1011,35-44,Canada,2026-04-13,Standard,3.5,Regular,Active,2,2026-04-01
+1012,25-34,United States,2025-01-17,Mobile,4.25,Regular,Cancelled,2,2025-01-01
+1013,25-34,India,2025-07-04,Mobile,2.0,Casual,Cancelled,1,2025-07-01
+1014,35-44,United Kingdom,2026-10-05,Basic,2.0,Casual,Active,1,2026-10-01
+1015,45-54,United States,2026-10-21,Basic,1.5,Casual,Active,1,2026-10-01
+1016,25-34,Germany,2026-01-22,Standard,3.12,Regular,Active,2,2026-01-01
+1017,35-44,Mexico,2025-11-03,Mobile,2.2,Casual,Cancelled,1,2025-11-01
+1018,25-34,India,2025-08-08,Premium,1.38,Casual,Cancelled,1,2025-08-01
+1019,25-34,Australia,2026-03-09,Standard,3.0,Regular,Active,2,2026-03-01
+1020,25-34,Brazil,2026-10-11,Mobile,3.0,Regular,Active,2,2026-10-01
+1021,45-54,Canada,2026-10-15,Standard,1.5,Casual,Active,1,2026-10-01
+1022,55+,United States,2026-03-12,Standard,2.25,Casual,Cancelled,1,2026-03-01
+1023,25-34,United States,2025-09-21,Basic,1.0,Casual,Cancelled,1,2025-09-01
+1024,25-34,India,2026-04-28,Basic,1.0,Casual,Active,1,2026-04-01
+1025,25-34,Mexico,2025-04-19,Basic,2.25,Casual,Cancelled,1,2025-04-01
+1026,18-24,United Kingdom,2025-05-05,Standard,1.75,Casual,Active,1,2025-05-01
+1027,25-34,United States,2026-10-02,Basic,1.5,Casual,Active,1,2026-10-01
+1028,18-24,United States,2025-06-09,Standard,4.61,Regular,Active,2,2025-06-01
+1029,25-34,India,2025-08-25,Mobile,5.62,Binge,Active,3,2025-08-01
+1030,18-24,India,2026-05-22,Standard,1.0,Casual,Cancelled,1,2026-05-01
+1031,25-34,United Kingdom,2025-01-23,Standard,2.55,Regular,Active,2,2025-01-01
+1032,45-54,United States,2025-06-25,Basic,2.0,Casual,Cancelled,1,2025-06-01
+1033,25-34,Germany,2025-06-13,Standard,5.39,Regular,Active,2,2025-06-01
+1034,35-44,Canada,2025-11-24,Standard,5.69,Binge,Active,3,2025-11-01
+1035,45-54,United Kingdom,2025-03-20,Basic,3.18,Regular,Cancelled,2,2025-03-01
+1036,35-44,Japan,2026-10-11,Basic,3.5,Regular,Active,2,2026-10-01
+1037,18-24,India,2026-07-06,Basic,2.75,Regular,Active,2,2026-07-01
+1038,25-34,Canada,2025-05-18,Premium,1.54,Casual,Active,1,2025-05-01
+1039,35-44,Brazil,2025-07-17,Standard,3.25,Regular,Active,2,2025-07-01
+1040,25-34,India,2026-05-28,Mobile,1.0,Casual,Cancelled,1,2026-05-01
+1041,18-24,India,2026-01-06,Standard,2.67,Regular,Active,2,2026-01-01
+1042,25-34,India,2026-08-10,Basic,3.5,Regular,Active,2,2026-08-01
+1043,25-34,India,2025-12-03,Standard,1.86,Casual,Cancelled,1,2025-12-01
+1044,25-34,United States,2025-09-24,Standard,2.58,Regular,Cancelled,2,2025-09-01
+1045,35-44,India,2026-08-03,Standard,2.25,Casual,Active,1,2026-08-01
+1046,18-24,Canada,2026-11-06,Standard,1.0,Casual,Active,1,2026-11-01
+1047,25-34,India,2025-08-28,Premium,3.2,Regular,Cancelled,2,2025-08-01
+1048,45-54,India,2026-01-01,Standard,3.55,Regular,Active,2,2026-01-01
+1049,25-34,United States,2026-04-08,Premium,1.0,Casual,Active,1,2026-04-01
+1050,35-44,India,2025-01-13,Standard,2.33,Casual,Cancelled,1,2025-01-01
+1051,25-34,Mexico,2026-01-23,Basic,2.88,Regular,Active,2,2026-01-01
+1052,25-34,United States,2025-10-07,Basic,2.0,Casual,Cancelled,1,2025-10-01
+1053,55+,India,2026-04-11,Basic,6.0,Binge,Active,3,2026-04-01
+1054,25-34,India,2026-05-02,Premium,2.0,Casual,Cancelled,1,2026-05-01
+1055,25-34,United States,2025-05-20,Premium,,No viewing,Cancelled,4,2025-05-01
+1056,45-54,United Kingdom,2025-07-28,Basic,2.0,Casual,Cancelled,1,2025-07-01
+1057,35-44,Germany,2025-09-30,Premium,6.21,Binge,Active,3,2025-09-01
+1058,35-44,United States,2026-06-01,Standard,4.17,Regular,Active,2,2026-06-01
+1059,18-24,United Kingdom,2026-01-08,Basic,1.17,Casual,Cancelled,1,2026-01-01
+1060,18-24,United States,2026-04-24,Standard,2.75,Regular,Active,2,2026-04-01
+1061,35-44,Japan,2026-02-17,Standard,1.8,Casual,Cancelled,1,2026-02-01
+1062,18-24,United Kingdom,2025-01-30,Standard,2.67,Regular,Cancelled,2,2025-01-01
+1063,25-34,India,2026-02-13,Premium,2.83,Regular,Cancelled,2,2026-02-01
+1064,45-54,Brazil,2025-10-08,Mobile,1.62,Casual,Active,1,2025-10-01
+1065,25-34,Japan,2025-08-03,Standard,3.07,Regular,Active,2,2025-08-01
+1066,18-24,United States,2025-07-28,Mobile,4.29,Regular,Active,2,2025-07-01
+1067,18-24,Mexico,2026-01-06,Mobile,3.0,Regular,Cancelled,2,2026-01-01
+1068,25-34,Australia,2025-12-30,Mobile,2.0,Casual,Cancelled,1,2025-12-01
+1069,35-44,India,2026-01-10,Basic,4.82,Regular,Active,2,2026-01-01
+1070,45-54,Germany,2025-12-26,Basic,1.25,Casual,Cancelled,1,2025-12-01
+1071,18-24,United Kingdom,2025-11-11,Basic,3.67,Regular,Cancelled,2,2025-11-01
+1072,18-24,United States,2025-12-15,Standard,3.09,Regular,Active,2,2025-12-01
+1073,25-34,United States,2026-02-09,Basic,1.43,Casual,Active,1,2026-02-01
+1074,25-34,Japan,2025-12-04,Standard,1.5,Casual,Cancelled,1,2025-12-01
+1075,25-34,United Kingdom,2026-09-22,Mobile,1.0,Casual,Active,1,2026-09-01
+1076,55+,United States,2026-09-16,Standard,3.0,Regular,Active,2,2026-09-01
+1077,25-34,India,2025-01-28,Premium,2.86,Regular,Active,2,2025-01-01
+1078,25-34,United States,2025-03-13,Standard,4.05,Regular,Active,2,2025-03-01
+1079,55+,France,2025-06-01,Basic,1.33,Casual,Cancelled,1,2025-06-01
+1080,18-24,Brazil,2025-08-25,Standard,2.62,Regular,Active,2,2025-08-01
+1081,55+,India,2025-07-03,Standard,1.75,Casual,Cancelled,1,2025-07-01
+1082,25-34,Australia,2026-03-17,Standard,,No viewing,Cancelled,4,2026-03-01
+1083,25-34,Japan,2025-10-20,Basic,2.67,Regular,Cancelled,2,2025-10-01
+1084,55+,United States,2026-02-28,Standard,2.0,Casual,Active,1,2026-02-01
+1085,25-34,India,2025-06-06,Basic,2.2,Casual,Cancelled,1,2025-06-01
+1086,25-34,United Kingdom,2025-06-04,Basic,1.86,Casual,Cancelled,1,2025-06-01
+1087,25-34,India,2026-05-28,Standard,2.5,Regular,Active,2,2026-05-01
+1088,35-44,United States,2026-08-03,Mobile,6.0,Binge,Active,3,2026-08-01
+1089,35-44,United Kingdom,2025-06-28,Standard,3.0,Regular,Cancelled,2,2025-06-01
+1090,18-24,France,2026-05-04,Premium,5.43,Regular,Active,2,2026-05-01
+1091,35-44,United States,2026-04-27,Mobile,1.0,Casual,Cancelled,1,2026-04-01
+1092,35-44,Australia,2025-03-18,Mobile,1.0,Casual,Cancelled,1,2025-03-01
+1093,25-34,France,2026-05-25,Standard,1.25,Casual,Active,1,2026-05-01
+1094,18-24,India,2026-08-12,Standard,4.5,Regular,Active,2,2026-08-01
+1095,25-34,India,2025-03-09,Basic,2.67,Regular,Cancelled,2,2025-03-01
+1096,18-24,Brazil,2025-06-02,Standard,4.67,Regular,Active,2,2025-06-01
+1097,18-24,Brazil,2025-07-23,Premium,2.64,Regular,Active,2,2025-07-01
+1098,25-34,United States,2026-07-31,Premium,3.25,Regular,Active,2,2026-07-01
+1099,18-24,Canada,2025-10-17,Mobile,4.5,Regular,Cancelled,2,2025-10-01
+1100,25-34,United Kingdom,2026-11-01,Basic,5.0,Regular,Cancelled,2,2026-11-01
+1101,35-44,Brazil,2026-05-03,Mobile,2.67,Regular,Active,2,2026-05-01
+1102,25-34,Brazil,2025-03-29,Premium,3.44,Regular,Cancelled,2,2025-03-01
+1103,55+,India,2026-06-16,Standard,3.5,Regular,Active,2,2026-06-01
+1104,55+,India,2026-06-01,Basic,2.0,Casual,Active,1,2026-06-01
+1105,35-44,India,2026-08-06,Basic,6.25,Binge,Active,3,2026-08-01
+1106,55+,France,2025-09-09,Basic,5.07,Regular,Active,2,2025-09-01
+1107,45-54,France,2026-03-07,Basic,2.62,Regular,Active,2,2026-03-01
+1108,25-34,Germany,2026-01-24,Basic,1.0,Casual,Cancelled,1,2026-01-01
+1109,35-44,India,2025-05-11,Standard,2.12,Casual,Cancelled,1,2025-05-01
+1110,18-24,United Kingdom,2025-10-25,Basic,6.42,Binge,Cancelled,3,2025-10-01
+1111,35-44,India,2026-03-19,Mobile,5.5,Binge,Active,3,2026-03-01
+1112,25-34,United States,2026-10-13,Standard,3.0,Regular,Active,2,2026-10-01
+1113,18-24,India,2025-07-17,Standard,5.53,Binge,Active,3,2025-07-01
+1114,25-34,Japan,2026-04-30,Mobile,3.0,Regular,Active,2,2026-04-01
+1115,55+,India,2025-06-04,Basic,2.67,Regular,Cancelled,2,2025-06-01
+1116,25-34,Canada,2025-11-18,Standard,1.67,Casual,Cancelled,1,2025-11-01
+1117,18-24,Mexico,2025-12-06,Mobile,,No viewing,Cancelled,4,2025-12-01
+1118,18-24,Canada,2025-05-19,Mobile,2.5,Regular,Active,2,2025-05-01
+1119,25-34,India,2025-12-13,Basic,1.25,Casual,Cancelled,1,2025-12-01
+1120,45-54,France,2026-07-29,Basic,1.67,Casual,Active,1,2026-07-01
+1121,35-44,Canada,2025-10-28,Basic,3.36,Regular,Active,2,2025-10-01
+1122,25-34,United States,2025-06-09,Basic,1.0,Casual,Active,1,2025-06-01
+1123,18-24,Canada,2025-05-15,Standard,2.88,Regular,Active,2,2025-05-01
+1124,18-24,Australia,2026-02-11,Mobile,1.12,Casual,Active,1,2026-02-01
+1125,25-34,United States,2026-11-02,Basic,5.0,Regular,Active,2,2026-11-01
+1126,45-54,United States,2026-01-23,Basic,1.6,Casual,Active,1,2026-01-01
+1127,35-44,United States,2026-05-14,Standard,2.83,Regular,Active,2,2026-05-01
+1128,25-34,India,2025-10-19,Mobile,3.62,Regular,Active,2,2025-10-01
+1129,35-44,Germany,2025-06-03,Mobile,1.33,Casual,Cancelled,1,2025-06-01
+1130,25-34,India,2026-08-31,Basic,2.5,Regular,Active,2,2026-08-01
+1131,35-44,United States,2026-02-18,Basic,1.5,Casual,Active,1,2026-02-01
+1132,25-34,United States,2025-11-27,Standard,1.67,Casual,Cancelled,1,2025-11-01
+1133,35-44,India,2026-11-07,Standard,,No viewing,Active,4,2026-11-01
+1134,25-34,United States,2026-10-14,Basic,1.5,Casual,Active,1,2026-10-01
+1135,55+,United Kingdom,2025-11-21,Basic,2.15,Casual,Active,1,2025-11-01
+1136,25-34,United States,2025-06-02,Mobile,1.0,Casual,Cancelled,1,2025-06-01
+1137,18-24,India,2025-09-13,Basic,1.0,Casual,Cancelled,1,2025-09-01
+1138,25-34,Australia,2026-09-29,Mobile,1.5,Casual,Active,1,2026-09-01
+1139,25-34,Mexico,2026-08-04,Basic,3.25,Regular,Active,2,2026-08-01
+1140,25-34,United States,2026-07-04,Standard,3.2,Regular,Active,2,2026-07-01
+1141,35-44,United States,2025-07-03,Premium,4.29,Regular,Cancelled,2,2025-07-01
+1142,35-44,India,2026-06-25,Mobile,2.83,Regular,Active,2,2026-06-01
+1143,25-34,India,2026-11-02,Basic,3.0,Regular,Active,2,2026-11-01
+1144,35-44,United States,2025-07-12,Basic,1.5,Casual,Cancelled,1,2025-07-01
+1145,35-44,France,2025-05-04,Premium,1.11,Casual,Cancelled,1,2025-05-01
+1146,25-34,Brazil,2026-01-12,Standard,2.7,Regular,Active,2,2026-01-01
+1147,25-34,United States,2026-10-21,Standard,1.0,Casual,Active,1,2026-10-01
+1148,18-24,Mexico,2026-02-04,Standard,5.1,Regular,Active,2,2026-02-01
+1149,25-34,United States,2025-05-13,Mobile,2.09,Casual,Cancelled,1,2025-05-01
+1150,45-54,India,2026-09-23,Basic,4.0,Regular,Active,2,2026-09-01
+1151,45-54,United States,2026-04-21,Standard,1.0,Casual,Active,1,2026-04-01
+1152,35-44,India,2026-05-31,Standard,4.71,Regular,Active,2,2026-05-01
+1153,25-34,Australia,2025-11-29,Premium,2.2,Casual,Active,1,2025-11-01
+1154,35-44,United States,2026-06-06,Mobile,1.0,Casual,Cancelled,1,2026-06-01
+1155,35-44,Canada,2026-03-14,Mobile,5.67,Binge,Active,3,2026-03-01
+1156,25-34,United States,2026-01-08,Standard,2.7,Regular,Active,2,2026-01-01
+1157,45-54,France,2025-12-28,Mobile,2.0,Casual,Cancelled,1,2025-12-01
+1158,18-24,Canada,2026-01-28,Standard,,No viewing,Cancelled,4,2026-01-01
+1159,18-24,United States,2025-10-04,Standard,1.0,Casual,Active,1,2025-10-01
+1160,18-24,India,2026-03-12,Premium,4.78,Regular,Active,2,2026-03-01
+1161,18-24,France,2025-06-18,Mobile,1.0,Casual,Cancelled,1,2025-06-01
+1162,45-54,United States,2026-06-27,Basic,2.0,Casual,Active,1,2026-06-01
+1163,25-34,India,2025-12-15,Basic,2.0,Casual,Cancelled,1,2025-12-01
+1164,25-34,Australia,2025-04-15,Premium,4.85,Regular,Active,2,2025-04-01
+1165,25-34,India,2025-02-11,Premium,2.79,Regular,Active,2,2025-02-01
+1166,25-34,United States,2025-10-20,Standard,1.0,Casual,Cancelled,1,2025-10-01
+1167,25-34,United States,2025-11-24,Standard,6.0,Binge,Active,3,2025-11-01
+1168,18-24,United States,2026-03-05,Mobile,2.56,Regular,Active,2,2026-03-01
+1169,35-44,United States,2025-12-21,Standard,2.1,Casual,Active,1,2025-12-01
+1170,18-24,India,2026-06-20,Mobile,4.0,Regular,Active,2,2026-06-01
+1171,45-54,India,2026-10-18,Mobile,,No viewing,Active,4,2026-10-01
+1172,18-24,India,2025-10-02,Mobile,5.12,Regular,Cancelled,2,2025-10-01
+1173,35-44,India,2025-11-28,Premium,5.33,Regular,Active,2,2025-11-01
+1174,45-54,Mexico,2025-12-24,Premium,1.29,Casual,Active,1,2025-12-01
+1175,18-24,United Kingdom,2026-06-02,Basic,1.5,Casual,Active,1,2026-06-01
+1176,18-24,United States,2026-05-27,Standard,3.25,Regular,Cancelled,2,2026-05-01
+1177,55+,United States,2026-01-05,Standard,1.43,Casual,Active,1,2026-01-01
+1178,25-34,Brazil,2026-06-01,Basic,3.0,Regular,Active,2,2026-06-01
+1179,35-44,India,2026-10-10,Mobile,,No viewing,Cancelled,4,2026-10-01
+1180,18-24,India,2025-07-09,Mobile,4.76,Regular,Active,2,2025-07-01
+1181,25-34,Canada,2026-07-05,Basic,2.4,Casual,Active,1,2026-07-01
+1182,25-34,United States,2026-09-03,Mobile,6.67,Binge,Active,3,2026-09-01
+1183,45-54,Germany,2025-07-22,Standard,1.5,Casual,Cancelled,1,2025-07-01
+1184,25-34,Australia,2026-05-30,Standard,6.17,Binge,Active,3,2026-05-01
+1185,45-54,Japan,2025-12-15,Standard,1.0,Casual,Cancelled,1,2025-12-01
+1186,35-44,India,2025-08-24,Standard,2.69,Regular,Active,2,2025-08-01
+1187,18-24,India,2026-02-21,Basic,2.5,Regular,Active,2,2026-02-01
+1188,25-34,India,2026-04-27,Premium,2.88,Regular,Active,2,2026-04-01
+1189,25-34,Germany,2025-08-27,Mobile,2.8,Regular,Active,2,2025-08-01
+1190,25-34,France,2025-05-04,Standard,1.0,Casual,Cancelled,1,2025-05-01
+1191,35-44,France,2025-01-27,Basic,1.5,Casual,Cancelled,1,2025-01-01
+1192,25-34,India,2025-04-03,Premium,3.14,Regular,Cancelled,2,2025-04-01
+1193,25-34,Japan,2026-10-20,Mobile,1.0,Casual,Active,1,2026-10-01
+1194,35-44,United States,2026-06-01,Basic,3.17,Regular,Active,2,2026-06-01
+1195,35-44,Japan,2026-01-06,Standard,1.57,Casual,Active,1,2026-01-01
+1196,25-34,United States,2025-03-31,Basic,1.17,Casual,Active,1,2025-03-01
+1197,35-44,India,2025-03-25,Premium,2.69,Regular,Cancelled,2,2025-03-01
+1198,25-34,India,2025-03-14,Standard,1.5,Casual,Cancelled,1,2025-03-01
+1199,35-44,Mexico,2025-11-29,Basic,6.67,Binge,Active,3,2025-11-01
+1200,25-34,United States,2026-03-11,Standard,6.0,Binge,Active,3,2026-03-01
+1201,25-34,United States,2025-06-21,Basic,3.12,Regular,Cancelled,2,2025-06-01
+1202,18-24,United States,2025-08-15,Premium,3.0,Regular,Cancelled,2,2025-08-01
+1203,35-44,United States,2025-03-31,Premium,1.4,Casual,Cancelled,1,2025-03-01
+1204,35-44,France,2025-10-06,Basic,2.5,Regular,Active,2,2025-10-01
+1205,25-34,India,2025-03-14,Standard,1.5,Casual,Cancelled,1,2025-03-01
+1206,45-54,India,2025-06-13,Mobile,5.56,Binge,Active,3,2025-06-01
+1207,45-54,Germany,2025-07-30,Premium,4.94,Regular,Active,2,2025-07-01
+1208,18-24,United States,2025-07-13,Basic,1.33,Casual,Cancelled,1,2025-07-01
+1209,35-44,India,2025-03-28,Standard,3.0,Regular,Cancelled,2,2025-03-01
+1210,25-34,India,2026-04-29,Basic,2.14,Casual,Cancelled,1,2026-04-01
+1211,55+,India,2026-11-15,Basic,1.0,Casual,Active,1,2026-11-01
+1212,25-34,India,2025-03-27,Basic,2.0,Casual,Cancelled,1,2025-03-01
+1213,25-34,India,2025-07-09,Premium,3.0,Regular,Cancelled,2,2025-07-01
+1214,25-34,India,2025-11-02,Standard,1.67,Casual,Cancelled,1,2025-11-01
+1215,25-34,Brazil,2025-05-03,Standard,5.06,Regular,Active,2,2025-05-01
+1216,35-44,Japan,2026-09-09,Basic,2.0,Casual,Active,1,2026-09-01
+1217,25-34,Australia,2025-12-02,Standard,2.83,Regular,Active,2,2025-12-01
+1218,25-34,United States,2026-04-29,Standard,6.0,Binge,Active,3,2026-04-01
+1219,25-34,United States,2025-11-02,Mobile,3.0,Regular,Cancelled,2,2025-11-01
+1220,45-54,Mexico,2025-01-25,Standard,4.5,Regular,Cancelled,2,2025-01-01
+1221,45-54,Germany,2025-03-17,Premium,1.33,Casual,Cancelled,1,2025-03-01
+1222,25-34,United States,2026-04-24,Standard,3.5,Regular,Active,2,2026-04-01
+1223,25-34,India,2026-05-09,Premium,1.75,Casual,Cancelled,1,2026-05-01
+1224,18-24,United States,2026-10-02,Premium,10.0,Binge,Cancelled,3,2026-10-01
+1225,45-54,United States,2026-03-20,Basic,3.0,Regular,Cancelled,2,2026-03-01
+1226,35-44,United States,2025-09-21,Basic,1.5,Casual,Cancelled,1,2025-09-01
+1227,35-44,India,2025-06-02,Basic,5.25,Regular,Cancelled,2,2025-06-01
+1228,45-54,Mexico,2025-05-12,Mobile,1.55,Casual,Active,1,2025-05-01
+1229,18-24,United Kingdom,2026-05-20,Standard,5.57,Binge,Active,3,2026-05-01
+1230,35-44,United Kingdom,2026-04-28,Premium,1.0,Casual,Cancelled,1,2026-04-01
+1231,18-24,India,2026-08-15,Basic,1.0,Casual,Active,1,2026-08-01
+1232,18-24,Germany,2025-12-19,Basic,2.73,Regular,Active,2,2025-12-01
+1233,25-34,Brazil,2025-12-03,Standard,2.5,Regular,Cancelled,2,2025-12-01
+1234,25-34,India,2026-04-09,Standard,6.38,Binge,Active,3,2026-04-01
+1235,55+,United Kingdom,2025-07-01,Basic,2.0,Casual,Cancelled,1,2025-07-01
+1236,25-34,Canada,2026-09-02,Mobile,1.33,Casual,Active,1,2026-09-01
+1237,45-54,Japan,2025-07-12,Basic,1.75,Casual,Active,1,2025-07-01
+1238,35-44,India,2026-02-19,Standard,1.25,Casual,Cancelled,1,2026-02-01
+1239,35-44,Australia,2026-03-04,Premium,3.33,Regular,Active,2,2026-03-01
+1240,55+,United States,2026-02-03,Premium,2.0,Casual,Active,1,2026-02-01
+1241,25-34,India,2026-07-02,Standard,3.4,Regular,Active,2,2026-07-01
+1242,25-34,India,2025-08-30,Premium,6.07,Binge,Active,3,2025-08-01
+1243,18-24,India,2026-08-22,Premium,3.75,Regular,Active,2,2026-08-01
+1244,25-34,India,2025-10-26,Basic,3.5,Regular,Active,2,2025-10-01
+1245,45-54,United States,2025-11-12,Basic,1.0,Casual,Cancelled,1,2025-11-01
+1246,25-34,Brazil,2026-02-07,Mobile,6.3,Binge,Active,3,2026-02-01
+1247,25-34,India,2025-03-30,Basic,1.5,Casual,Cancelled,1,2025-03-01
+1248,18-24,Mexico,2025-09-16,Standard,2.36,Casual,Active,1,2025-09-01
+1249,25-34,India,2026-05-30,Premium,1.0,Casual,Cancelled,1,2026-05-01
+1250,35-44,United Kingdom,2025-05-22,Standard,2.0,Casual,Cancelled,1,2025-05-01
+1251,25-34,France,2025-05-26,Standard,1.17,Casual,Cancelled,1,2025-05-01
+1252,35-44,Japan,2026-07-06,Standard,1.67,Casual,Active,1,2026-07-01
+1253,35-44,Canada,2026-05-16,Mobile,6.57,Binge,Active,3,2026-05-01
+1254,45-54,Brazil,2026-05-26,Premium,2.75,Regular,Cancelled,2,2026-05-01
+1255,25-34,India,2026-06-03,Standard,4.0,Regular,Active,2,2026-06-01
+1256,35-44,India,2025-06-15,Mobile,2.56,Regular,Active,2,2025-06-01
+1257,18-24,United States,2025-07-22,Basic,1.33,Casual,Cancelled,1,2025-07-01
+1258,25-34,India,2025-03-15,Standard,1.58,Casual,Active,1,2025-03-01
+1259,35-44,United States,2026-01-13,Mobile,1.86,Casual,Active,1,2026-01-01
+1260,35-44,India,2025-02-23,Basic,2.33,Casual,Active,1,2025-02-01
+1261,18-24,France,2025-03-28,Standard,1.23,Casual,Active,1,2025-03-01
+1262,45-54,Australia,2026-03-25,Mobile,2.67,Regular,Cancelled,2,2026-03-01
+1263,18-24,Japan,2026-09-03,Basic,2.5,Regular,Cancelled,2,2026-09-01
+1264,35-44,Brazil,2026-06-14,Standard,1.0,Casual,Active,1,2026-06-01
+1265,55+,India,2025-11-25,Mobile,1.0,Casual,Cancelled,1,2025-11-01
+1266,25-34,India,2026-10-02,Basic,4.0,Regular,Active,2,2026-10-01
+1267,45-54,Canada,2025-03-07,Standard,1.82,Casual,Active,1,2025-03-01
+1268,35-44,Canada,2026-04-20,Standard,4.5,Regular,Active,2,2026-04-01
+1269,45-54,United States,2026-09-08,Premium,1.5,Casual,Active,1,2026-09-01
+1270,35-44,United States,2025-08-11,Standard,1.8,Casual,Cancelled,1,2025-08-01
+1271,35-44,United States,2026-07-27,Premium,2.4,Casual,Active,1,2026-07-01
+1272,25-34,India,2026-01-16,Mobile,2.89,Regular,Active,2,2026-01-01
+1273,35-44,United States,2026-05-02,Basic,2.5,Regular,Cancelled,2,2026-05-01
+1274,25-34,United States,2026-08-29,Basic,4.0,Regular,Cancelled,2,2026-08-01
+1275,55+,United Kingdom,2025-01-09,Premium,2.0,Casual,Cancelled,1,2025-01-01
+1276,25-34,Mexico,2025-11-08,Mobile,1.2,Casual,Active,1,2025-11-01
+1277,25-34,United States,2025-07-02,Standard,4.88,Regular,Active,2,2025-07-01
+1278,45-54,Brazil,2026-01-18,Mobile,2.29,Casual,Active,1,2026-01-01
+1279,25-34,Germany,2026-03-15,Standard,5.44,Regular,Active,2,2026-03-01
+1280,25-34,India,2026-02-07,Mobile,1.75,Casual,Active,1,2026-02-01
+1281,35-44,Canada,2025-06-16,Premium,1.33,Casual,Cancelled,1,2025-06-01
+1282,18-24,United States,2025-01-29,Standard,5.05,Regular,Active,2,2025-01-01
+1283,18-24,United Kingdom,2025-09-10,Mobile,5.33,Regular,Active,2,2025-09-01
+1284,25-34,India,2026-06-09,Standard,3.0,Regular,Active,2,2026-06-01
+1285,25-34,France,2025-06-27,Basic,3.06,Regular,Active,2,2025-06-01
+1286,25-34,Mexico,2026-03-26,Standard,7.38,Binge,Active,3,2026-03-01
+1287,18-24,India,2025-06-01,Mobile,3.17,Regular,Active,2,2025-06-01
+1288,25-34,India,2025-02-05,Basic,3.4,Regular,Cancelled,2,2025-02-01
+1289,25-34,India,2026-04-17,Standard,1.0,Casual,Active,1,2026-04-01
+1290,18-24,Germany,2026-02-25,Standard,3.22,Regular,Active,2,2026-02-01
+1291,35-44,United Kingdom,2025-02-27,Basic,,No viewing,Cancelled,4,2025-02-01
+1292,35-44,India,2025-01-30,Mobile,2.95,Regular,Active,2,2025-01-01
+1293,18-24,Japan,2026-03-31,Basic,1.33,Casual,Active,1,2026-03-01
+1294,25-34,United States,2025-12-07,Standard,2.0,Casual,Cancelled,1,2025-12-01
+1295,45-54,United States,2026-07-26,Basic,3.0,Regular,Active,2,2026-07-01
+1296,35-44,United States,2025-09-24,Basic,2.86,Regular,Active,2,2025-09-01
+1297,25-34,United States,2025-02-08,Premium,3.0,Regular,Cancelled,2,2025-02-01
+1298,25-34,United States,2026-04-11,Basic,1.5,Casual,Active,1,2026-04-01
+1299,18-24,India,2025-12-18,Basic,3.89,Regular,Active,2,2025-12-01
+1300,45-54,United States,2025-10-01,Standard,1.83,Casual,Cancelled,1,2025-10-01
+1301,55+,France,2026-11-10,Standard,,No viewing,Active,4,2026-11-01
+1302,55+,United States,2026-09-15,Standard,3.33,Regular,Active,2,2026-09-01
+1303,25-34,France,2025-04-20,Standard,1.33,Casual,Cancelled,1,2025-04-01
+1304,25-34,United Kingdom,2026-06-15,Standard,2.17,Casual,Active,1,2026-06-01
+1305,18-24,Germany,2026-07-23,Basic,1.5,Casual,Cancelled,1,2026-07-01
+1306,25-34,India,2025-07-12,Premium,3.0,Regular,Cancelled,2,2025-07-01
+1307,25-34,Germany,2025-03-02,Mobile,3.71,Regular,Active,2,2025-03-01
+1308,35-44,India,2025-04-10,Standard,1.78,Casual,Cancelled,1,2025-04-01
+1309,18-24,India,2025-10-26,Basic,2.38,Casual,Active,1,2025-10-01
+1310,55+,India,2026-11-13,Basic,,No viewing,Active,4,2026-11-01
+1311,18-24,India,2026-04-17,Standard,2.0,Casual,Active,1,2026-04-01
+1312,18-24,France,2026-02-12,Mobile,2.67,Regular,Cancelled,2,2026-02-01
+1313,45-54,Mexico,2026-07-20,Basic,2.0,Casual,Active,1,2026-07-01
+1314,35-44,Germany,2025-11-15,Premium,2.69,Regular,Active,2,2025-11-01
+1315,25-34,India,2025-05-17,Basic,2.37,Casual,Active,1,2025-05-01
+1316,35-44,Australia,2025-05-31,Basic,2.82,Regular,Active,2,2025-05-01
+1317,25-34,Brazil,2026-08-21,Standard,2.0,Casual,Active,1,2026-08-01
+1318,18-24,United States,2025-04-04,Premium,4.69,Regular,Cancelled,2,2025-04-01
+1319,25-34,United States,2025-12-12,Mobile,1.0,Casual,Cancelled,1,2025-12-01
+1320,25-34,Canada,2026-02-06,Premium,2.0,Casual,Cancelled,1,2026-02-01
+1321,35-44,India,2026-09-05,Premium,4.0,Regular,Active,2,2026-09-01
+1322,18-24,United States,2026-10-26,Basic,1.5,Casual,Active,1,2026-10-01
+1323,35-44,Brazil,2026-09-17,Basic,2.0,Casual,Active,1,2026-09-01
+1324,35-44,India,2025-07-24,Mobile,1.14,Casual,Active,1,2025-07-01
+1325,18-24,United States,2026-02-20,Standard,1.17,Casual,Active,1,2026-02-01
+1326,18-24,United States,2025-05-04,Basic,3.33,Regular,Cancelled,2,2025-05-01
+1327,25-34,Brazil,2026-05-13,Premium,2.0,Casual,Active,1,2026-05-01
+1328,45-54,Mexico,2026-07-06,Premium,2.0,Casual,Active,1,2026-07-01
+1329,35-44,Japan,2025-08-05,Basic,3.27,Regular,Cancelled,2,2025-08-01
+1330,35-44,United Kingdom,2026-06-05,Mobile,2.0,Casual,Active,1,2026-06-01
+1331,25-34,United Kingdom,2025-10-26,Mobile,2.38,Casual,Cancelled,1,2025-10-01
+1332,25-34,United Kingdom,2026-07-08,Standard,5.8,Binge,Active,3,2026-07-01
+1333,25-34,United States,2025-06-10,Basic,4.83,Regular,Active,2,2025-06-01
+1334,18-24,India,2026-04-08,Premium,1.33,Casual,Cancelled,1,2026-04-01
+1335,35-44,Canada,2026-10-14,Basic,2.0,Casual,Active,1,2026-10-01
+1336,18-24,Brazil,2026-04-18,Mobile,5.75,Binge,Active,3,2026-04-01
+1337,25-34,United States,2025-12-15,Premium,2.36,Casual,Active,1,2025-12-01
+1338,25-34,Australia,2025-12-09,Standard,1.6,Casual,Active,1,2025-12-01
+1339,25-34,Canada,2025-06-13,Standard,2.0,Casual,Cancelled,1,2025-06-01
+1340,35-44,United States,2026-11-03,Basic,3.0,Regular,Active,2,2026-11-01
+1341,25-34,India,2026-03-04,Premium,3.25,Regular,Active,2,2026-03-01
+1342,55+,India,2025-09-26,Premium,2.5,Regular,Cancelled,2,2025-09-01
+1343,45-54,United States,2025-10-05,Mobile,5.5,Binge,Active,3,2025-10-01
+1344,45-54,United States,2026-07-07,Basic,2.0,Casual,Cancelled,1,2026-07-01
+1345,35-44,India,2026-07-04,Premium,1.0,Casual,Cancelled,1,2026-07-01
+1346,35-44,India,2025-05-23,Basic,1.0,Casual,Cancelled,1,2025-05-01
+1347,35-44,India,2025-03-24,Premium,1.3,Casual,Cancelled,1,2025-03-01
+1348,25-34,Germany,2025-09-28,Basic,,No viewing,Cancelled,4,2025-09-01
+1349,25-34,Germany,2025-07-29,Basic,4.62,Regular,Active,2,2025-07-01
+1350,35-44,United States,2026-02-18,Standard,1.43,Casual,Cancelled,1,2026-02-01
+1351,18-24,India,2026-01-24,Mobile,2.73,Regular,Active,2,2026-01-01
+1352,18-24,India,2026-11-13,Standard,2.0,Casual,Active,1,2026-11-01
+1353,45-54,India,2026-08-12,Mobile,2.0,Casual,Cancelled,1,2026-08-01
+1354,18-24,United States,2025-12-01,Standard,2.27,Casual,Active,1,2025-12-01
+1355,25-34,India,2026-10-18,Basic,1.5,Casual,Active,1,2026-10-01
+1356,35-44,United States,2025-03-19,Standard,1.33,Casual,Cancelled,1,2025-03-01
+1357,18-24,Mexico,2025-07-10,Standard,2.77,Regular,Cancelled,2,2025-07-01
+1358,45-54,United States,2026-05-19,Standard,2.57,Regular,Active,2,2026-05-01
+1359,18-24,Japan,2026-04-23,Basic,3.62,Regular,Active,2,2026-04-01
+1360,45-54,India,2026-01-07,Standard,2.55,Regular,Active,2,2026-01-01
+1361,35-44,India,2025-04-10,Standard,1.33,Casual,Active,1,2025-04-01
+1362,25-34,France,2026-05-26,Basic,2.67,Regular,Active,2,2026-05-01
+1363,18-24,United States,2025-10-07,Premium,2.0,Casual,Cancelled,1,2025-10-01
+1364,25-34,Canada,2026-07-22,Basic,8.0,Binge,Cancelled,3,2026-07-01
+1365,25-34,Mexico,2026-07-17,Basic,2.0,Casual,Active,1,2026-07-01
+1366,25-34,United Kingdom,2026-08-12,Basic,1.0,Casual,Active,1,2026-08-01
+1367,55+,United States,2026-01-09,Basic,5.73,Binge,Active,3,2026-01-01
+1368,25-34,United States,2026-11-14,Premium,2.0,Casual,Active,1,2026-11-01
+1369,45-54,India,2025-11-15,Basic,1.38,Casual,Active,1,2025-11-01
+1370,18-24,India,2026-04-09,Standard,4.62,Regular,Active,2,2026-04-01
+1371,55+,India,2025-02-17,Mobile,2.0,Casual,Cancelled,1,2025-02-01
+1372,25-34,Australia,2025-06-09,Basic,3.29,Regular,Active,2,2025-06-01
+1373,25-34,Canada,2026-06-09,Premium,3.33,Regular,Active,2,2026-06-01
+1374,35-44,India,2025-04-10,Mobile,5.3,Regular,Active,2,2025-04-01
+1375,18-24,India,2026-06-19,Standard,1.75,Casual,Active,1,2026-06-01
+1376,45-54,Canada,2025-12-02,Mobile,3.08,Regular,Active,2,2025-12-01
+1377,25-34,France,2025-07-27,Standard,1.64,Casual,Active,1,2025-07-01
+1378,25-34,India,2025-06-23,Mobile,2.5,Regular,Cancelled,2,2025-06-01
+1379,25-34,United States,2026-01-11,Mobile,3.0,Regular,Cancelled,2,2026-01-01
+1380,35-44,Japan,2026-08-26,Basic,3.67,Regular,Active,2,2026-08-01
+1381,18-24,Australia,2025-05-13,Premium,3.84,Regular,Active,2,2025-05-01
+1382,18-24,France,2026-02-05,Standard,7.0,Binge,Active,3,2026-02-01
+1383,18-24,India,2026-08-21,Standard,2.67,Regular,Active,2,2026-08-01
+1384,25-34,India,2025-04-19,Basic,1.5,Casual,Cancelled,1,2025-04-01
+1385,18-24,United States,2026-08-16,Basic,6.0,Binge,Active,3,2026-08-01
+1386,55+,India,2026-03-16,Standard,1.4,Casual,Active,1,2026-03-01
+1387,25-34,Australia,2026-07-07,Premium,2.2,Casual,Active,1,2026-07-01
+1388,35-44,India,2025-02-18,Standard,2.59,Regular,Active,2,2025-02-01
+1389,25-34,United Kingdom,2026-01-25,Mobile,3.0,Regular,Cancelled,2,2026-01-01
+1390,25-34,France,2026-10-05,Basic,3.0,Regular,Active,2,2026-10-01
+1391,25-34,Mexico,2026-08-16,Premium,3.0,Regular,Active,2,2026-08-01
+1392,25-34,Canada,2026-07-19,Mobile,1.5,Casual,Active,1,2026-07-01
+1393,25-34,France,2025-05-29,Mobile,4.71,Regular,Cancelled,2,2025-05-01
+1394,25-34,India,2025-04-05,Basic,5.0,Regular,Active,2,2025-04-01
+1395,25-34,United States,2026-05-29,Standard,3.0,Regular,Active,2,2026-05-01
+1396,55+,India,2026-02-23,Premium,5.3,Regular,Active,2,2026-02-01
+1397,25-34,Mexico,2025-06-30,Basic,2.73,Regular,Active,2,2025-06-01
+1398,25-34,France,2026-09-10,Standard,1.0,Casual,Active,1,2026-09-01
+1399,18-24,India,2025-11-01,Mobile,5.08,Regular,Active,2,2025-11-01
+1400,25-34,India,2025-09-19,Mobile,2.67,Regular,Active,2,2025-09-01
+1401,35-44,United States,2026-04-18,Standard,3.86,Regular,Active,2,2026-04-01
+1402,18-24,India,2026-03-01,Basic,2.11,Casual,Active,1,2026-03-01
+1403,35-44,Japan,2026-03-22,Basic,1.2,Casual,Cancelled,1,2026-03-01
+1404,25-34,India,2025-02-15,Mobile,1.33,Casual,Cancelled,1,2025-02-01
+1405,18-24,Germany,2025-12-02,Mobile,6.0,Binge,Active,3,2025-12-01
+1406,55+,United Kingdom,2026-02-07,Standard,1.0,Casual,Cancelled,1,2026-02-01
+1407,25-34,United States,2026-03-02,Basic,3.33,Regular,Active,2,2026-03-01
+1408,45-54,India,2025-06-10,Premium,1.33,Casual,Cancelled,1,2025-06-01
+1409,25-34,Mexico,2026-09-01,Basic,4.33,Regular,Active,2,2026-09-01
+1410,55+,United Kingdom,2026-08-30,Standard,1.0,Casual,Active,1,2026-08-01
+1411,25-34,United States,2025-10-27,Standard,2.92,Regular,Active,2,2025-10-01
+1412,25-34,United States,2025-08-03,Standard,2.44,Casual,Active,1,2025-08-01
+1413,35-44,France,2026-03-04,Standard,1.2,Casual,Cancelled,1,2026-03-01
+1414,25-34,Japan,2025-06-07,Basic,,No viewing,Cancelled,4,2025-06-01
+1415,25-34,Japan,2025-04-28,Basic,1.5,Casual,Cancelled,1,2025-04-01
+1416,55+,United Kingdom,2025-12-06,Standard,4.0,Regular,Cancelled,2,2025-12-01
+1417,35-44,Australia,2026-04-16,Basic,3.38,Regular,Active,2,2026-04-01
+1418,35-44,India,2026-09-26,Basic,3.0,Regular,Active,2,2026-09-01
+1419,35-44,Brazil,2026-03-26,Mobile,2.12,Casual,Active,1,2026-03-01
+1420,45-54,United States,2025-08-19,Mobile,1.25,Casual,Cancelled,1,2025-08-01
+1421,45-54,United Kingdom,2026-09-04,Basic,3.0,Regular,Active,2,2026-09-01
+1422,35-44,Mexico,2025-04-08,Standard,4.85,Regular,Active,2,2025-04-01
+1423,25-34,Mexico,2025-01-15,Standard,2.16,Casual,Active,1,2025-01-01
+1424,18-24,United States,2025-12-22,Basic,1.0,Casual,Cancelled,1,2025-12-01
+1425,35-44,United Kingdom,2026-05-22,Standard,1.0,Casual,Active,1,2026-05-01
+1426,45-54,Australia,2026-09-27,Basic,3.0,Regular,Cancelled,2,2026-09-01
+1427,25-34,Mexico,2026-10-14,Basic,2.5,Regular,Active,2,2026-10-01
+1428,18-24,Germany,2025-08-08,Mobile,3.07,Regular,Active,2,2025-08-01
+1429,25-34,India,2025-04-18,Standard,5.53,Binge,Active,3,2025-04-01
+1430,25-34,United States,2026-05-05,Premium,3.5,Regular,Active,2,2026-05-01
+1431,45-54,Australia,2026-05-01,Standard,3.43,Regular,Active,2,2026-05-01
+1432,18-24,Germany,2026-01-03,Standard,2.82,Regular,Active,2,2026-01-01
+1433,35-44,Brazil,2026-02-03,Premium,5.7,Binge,Active,3,2026-02-01
+1434,35-44,Canada,2025-03-28,Premium,1.0,Casual,Cancelled,1,2025-03-01
+1435,55+,United States,2026-08-04,Premium,2.75,Regular,Active,2,2026-08-01
+1436,18-24,United States,2026-03-25,Basic,2.75,Regular,Active,2,2026-03-01
+1437,55+,Germany,2026-01-16,Standard,1.75,Casual,Cancelled,1,2026-01-01
+1438,35-44,India,2026-11-15,Standard,4.0,Regular,Active,2,2026-11-01
+1439,35-44,Canada,2026-11-15,Basic,1.0,Casual,Active,1,2026-11-01
+1440,18-24,Brazil,2026-06-11,Standard,2.0,Casual,Cancelled,1,2026-06-01
+1441,25-34,Japan,2025-03-28,Mobile,1.67,Casual,Cancelled,1,2025-03-01
+1442,35-44,United States,2025-06-06,Premium,4.8,Regular,Cancelled,2,2025-06-01
+1443,25-34,Brazil,2025-07-25,Premium,2.7,Regular,Cancelled,2,2025-07-01
+1444,25-34,India,2025-07-10,Premium,1.25,Casual,Cancelled,1,2025-07-01
+1445,35-44,India,2025-09-18,Basic,5.07,Regular,Active,2,2025-09-01
+1446,35-44,United States,2026-04-05,Basic,5.62,Binge,Active,3,2026-04-01
+1447,18-24,India,2026-07-27,Standard,3.2,Regular,Active,2,2026-07-01
+1448,25-34,France,2025-06-29,Standard,2.38,Casual,Active,1,2025-06-01
+1449,18-24,France,2026-07-02,Basic,5.0,Regular,Active,2,2026-07-01
+1450,55+,India,2025-03-09,Standard,2.33,Casual,Cancelled,1,2025-03-01
+1451,55+,Japan,2026-10-17,Standard,3.0,Regular,Active,2,2026-10-01
+1452,25-34,United States,2025-06-20,Basic,4.59,Regular,Active,2,2025-06-01
+1453,18-24,Brazil,2025-05-19,Basic,3.47,Regular,Cancelled,2,2025-05-01
+1454,18-24,Australia,2026-01-12,Standard,6.67,Binge,Cancelled,3,2026-01-01
+1455,25-34,United Kingdom,2026-11-04,Standard,3.0,Regular,Active,2,2026-11-01
+1456,45-54,India,2025-08-06,Basic,3.13,Regular,Active,2,2025-08-01
+1457,25-34,India,2025-12-10,Basic,2.33,Casual,Cancelled,1,2025-12-01
+1458,18-24,United States,2025-09-28,Basic,2.33,Casual,Cancelled,1,2025-09-01
+1459,18-24,France,2025-12-03,Standard,1.5,Casual,Active,1,2025-12-01
+1460,25-34,United Kingdom,2026-04-26,Basic,3.38,Regular,Active,2,2026-04-01
+1461,45-54,United States,2025-11-15,Basic,2.54,Regular,Active,2,2025-11-01
+1462,35-44,India,2026-01-06,Premium,1.67,Casual,Active,1,2026-01-01
+1463,35-44,France,2025-07-16,Mobile,1.33,Casual,Cancelled,1,2025-07-01
+1464,25-34,United States,2026-11-13,Standard,4.0,Regular,Active,2,2026-11-01
+1465,55+,Brazil,2025-01-02,Premium,1.42,Casual,Active,1,2025-01-01
+1466,25-34,Canada,2026-03-19,Basic,2.0,Casual,Cancelled,1,2026-03-01
+1467,45-54,India,2025-05-20,Standard,1.0,Casual,Cancelled,1,2025-05-01
+1468,45-54,India,2026-09-25,Premium,2.67,Regular,Active,2,2026-09-01
+1469,25-34,United States,2025-04-20,Basic,2.33,Casual,Cancelled,1,2025-04-01
+1470,45-54,United States,2025-08-22,Standard,3.33,Regular,Cancelled,2,2025-08-01
+1471,25-34,Brazil,2026-05-23,Mobile,1.6,Casual,Active,1,2026-05-01
+1472,35-44,Japan,2026-09-23,Premium,3.0,Regular,Active,2,2026-09-01
+1473,18-24,India,2026-01-08,Standard,5.55,Binge,Active,3,2026-01-01
+1474,25-34,United States,2025-11-16,Standard,4.44,Regular,Cancelled,2,2025-11-01
+1475,18-24,India,2026-01-05,Basic,2.6,Regular,Active,2,2026-01-01
+1476,18-24,India,2026-09-24,Basic,5.0,Regular,Active,2,2026-09-01
+1477,18-24,Germany,2025-04-21,Basic,7.17,Binge,Cancelled,3,2025-04-01
+1478,25-34,Germany,2025-02-24,Basic,4.9,Regular,Active,2,2025-02-01
+1479,35-44,Germany,2026-09-18,Standard,3.5,Regular,Active,2,2026-09-01
+1480,25-34,India,2025-11-22,Basic,1.5,Casual,Cancelled,1,2025-11-01
+1481,25-34,United Kingdom,2025-11-18,Standard,2.0,Casual,Cancelled,1,2025-11-01
+1482,55+,United States,2025-07-27,Basic,3.57,Regular,Active,2,2025-07-01
+1483,55+,Mexico,2026-02-02,Mobile,3.44,Regular,Active,2,2026-02-01
+1484,18-24,Canada,2026-05-22,Mobile,3.67,Regular,Cancelled,2,2026-05-01
+1485,25-34,France,2025-06-25,Basic,1.5,Casual,Cancelled,1,2025-06-01
+1486,35-44,India,2026-03-15,Basic,1.0,Casual,Cancelled,1,2026-03-01
+1487,35-44,United States,2025-06-20,Basic,3.0,Regular,Active,2,2025-06-01
+1488,25-34,Germany,2026-09-04,Premium,4.5,Regular,Cancelled,2,2026-09-01
+1489,35-44,United States,2025-09-04,Standard,1.0,Casual,Cancelled,1,2025-09-01
+1490,18-24,United Kingdom,2026-11-09,Standard,,No viewing,Active,4,2026-11-01
+1491,25-34,United States,2026-07-06,Standard,3.0,Regular,Active,2,2026-07-01
+1492,35-44,Mexico,2025-07-29,Standard,3.88,Regular,Active,2,2025-07-01
+1493,35-44,India,2026-11-06,Standard,3.0,Regular,Active,2,2026-11-01
+1494,45-54,France,2025-09-24,Standard,1.8,Casual,Cancelled,1,2025-09-01
+1495,18-24,United States,2026-09-27,Standard,1.5,Casual,Active,1,2026-09-01
+1496,18-24,United States,2025-10-18,Standard,5.57,Binge,Cancelled,3,2025-10-01
+1497,18-24,United States,2026-04-05,Standard,7.75,Binge,Active,3,2026-04-01
+1498,18-24,India,2025-08-16,Mobile,2.71,Regular,Cancelled,2,2025-08-01
+1499,18-24,Mexico,2026-05-25,Standard,1.8,Casual,Active,1,2026-05-01
+1500,25-34,France,2025-05-04,Premium,1.67,Casual,Active,1,2025-05-01
+1501,25-34,Mexico,2026-08-08,Premium,2.5,Regular,Active,2,2026-08-01
+1502,35-44,Mexico,2026-02-24,Basic,1.4,Casual,Active,1,2026-02-01
+1503,25-34,Canada,2026-08-20,Mobile,5.5,Binge,Active,3,2026-08-01
+1504,18-24,United States,2026-07-25,Basic,2.33,Casual,Active,1,2026-07-01
+1505,35-44,Japan,2026-09-12,Standard,9.67,Binge,Active,3,2026-09-01
+1506,18-24,India,2026-04-23,Basic,2.29,Casual,Active,1,2026-04-01
+1507,45-54,Japan,2025-12-10,Mobile,2.0,Casual,Cancelled,1,2025-12-01
+1508,18-24,United States,2025-10-14,Premium,2.54,Regular,Active,2,2025-10-01
+1509,25-34,Canada,2026-01-26,Mobile,4.5,Regular,Cancelled,2,2026-01-01
+1510,45-54,United States,2026-04-01,Premium,1.5,Casual,Cancelled,1,2026-04-01
+1511,35-44,United States,2026-07-28,Premium,3.0,Regular,Cancelled,2,2026-07-01
+1512,35-44,India,2025-03-31,Basic,1.0,Casual,Cancelled,1,2025-03-01
+1513,35-44,United States,2025-02-15,Basic,4.59,Regular,Active,2,2025-02-01
+1514,18-24,United States,2026-06-09,Premium,3.67,Regular,Active,2,2026-06-01
+1515,35-44,India,2025-05-17,Standard,1.5,Casual,Cancelled,1,2025-05-01
+1516,45-54,India,2025-05-19,Premium,3.89,Regular,Active,2,2025-05-01
+1517,55+,United Kingdom,2025-09-01,Premium,1.5,Casual,Cancelled,1,2025-09-01
+1518,25-34,United States,2026-08-28,Basic,1.5,Casual,Active,1,2026-08-01
+1519,25-34,Japan,2026-05-08,Basic,3.29,Regular,Active,2,2026-05-01
+1520,35-44,India,2025-06-29,Standard,2.5,Regular,Active,2,2025-06-01
+1521,25-34,United Kingdom,2026-04-02,Standard,2.5,Regular,Active,2,2026-04-01
+1522,25-34,India,2026-03-11,Mobile,5.89,Binge,Active,3,2026-03-01
+1523,18-24,United States,2026-06-19,Mobile,1.0,Casual,Cancelled,1,2026-06-01
+1524,18-24,United Kingdom,2026-05-04,Standard,4.86,Regular,Active,2,2026-05-01
+1525,25-34,Canada,2025-04-09,Mobile,,No viewing,Cancelled,4,2025-04-01
+1526,18-24,United States,2026-10-19,Standard,,No viewing,Active,4,2026-10-01
+1527,18-24,United States,2026-09-11,Mobile,1.0,Casual,Active,1,2026-09-01
+1528,18-24,India,2025-12-14,Basic,1.25,Casual,Cancelled,1,2025-12-01
+1529,55+,United States,2025-05-26,Premium,1.56,Casual,Cancelled,1,2025-05-01
+1530,18-24,United States,2025-11-25,Premium,4.77,Regular,Active,2,2025-11-01
+1531,18-24,Canada,2026-04-04,Mobile,2.67,Regular,Cancelled,2,2026-04-01
+1532,25-34,United States,2026-07-01,Basic,3.0,Regular,Active,2,2026-07-01
+1533,25-34,Germany,2025-05-26,Basic,1.73,Casual,Active,1,2025-05-01
+1534,55+,United States,2025-08-26,Standard,2.33,Casual,Active,1,2025-08-01
+1535,55+,India,2025-08-23,Standard,1.0,Casual,Cancelled,1,2025-08-01
+1536,25-34,India,2025-12-14,Mobile,3.7,Regular,Cancelled,2,2025-12-01
+1537,25-34,India,2026-06-15,Premium,2.2,Casual,Active,1,2026-06-01
+1538,25-34,United States,2026-03-13,Basic,1.67,Casual,Cancelled,1,2026-03-01
+1539,18-24,Japan,2025-05-03,Standard,6.0,Binge,Cancelled,3,2025-05-01
+1540,25-34,Germany,2025-05-04,Standard,4.89,Regular,Active,2,2025-05-01
+1541,18-24,United States,2025-02-15,Basic,1.43,Casual,Cancelled,1,2025-02-01
+1542,18-24,India,2025-03-18,Mobile,2.83,Regular,Active,2,2025-03-01
+1543,35-44,Australia,2026-02-12,Mobile,6.5,Binge,Active,3,2026-02-01
+1544,18-24,India,2026-10-30,Standard,1.5,Casual,Active,1,2026-10-01
+1545,18-24,United States,2025-02-11,Basic,2.75,Regular,Active,2,2025-02-01
+1546,25-34,Japan,2025-04-26,Basic,2.67,Regular,Cancelled,2,2025-04-01
+1547,25-34,United States,2026-10-12,Basic,9.0,Binge,Active,3,2026-10-01
+1548,18-24,India,2025-03-24,Mobile,2.83,Regular,Cancelled,2,2025-03-01
+1549,18-24,India,2026-09-12,Standard,4.33,Regular,Active,2,2026-09-01
+1550,18-24,United Kingdom,2025-09-28,Basic,1.67,Casual,Cancelled,1,2025-09-01
+1551,25-34,India,2025-08-22,Basic,4.47,Regular,Active,2,2025-08-01
+1552,45-54,Canada,2026-09-01,Mobile,7.33,Binge,Active,3,2026-09-01
+1553,55+,United States,2026-05-25,Standard,1.4,Casual,Cancelled,1,2026-05-01
+1554,25-34,United States,2025-12-02,Basic,5.29,Regular,Cancelled,2,2025-12-01
+1555,25-34,India,2025-06-29,Standard,5.67,Binge,Cancelled,3,2025-06-01
+1556,35-44,Japan,2026-04-16,Basic,5.75,Binge,Active,3,2026-04-01
+1557,35-44,United States,2026-04-07,Mobile,1.4,Casual,Active,1,2026-04-01
+1558,18-24,Brazil,2025-03-31,Basic,1.0,Casual,Cancelled,1,2025-03-01
+1559,18-24,United States,2026-02-10,Standard,7.0,Binge,Active,3,2026-02-01
+1560,25-34,India,2025-11-01,Standard,3.0,Regular,Cancelled,2,2025-11-01
+1561,35-44,United States,2025-03-09,Mobile,,No viewing,Cancelled,4,2025-03-01
+1562,18-24,United States,2026-01-30,Basic,5.27,Regular,Active,2,2026-01-01
+1563,25-34,United States,2025-02-28,Standard,2.67,Regular,Active,2,2025-02-01
+1564,25-34,Japan,2025-05-18,Standard,1.17,Casual,Cancelled,1,2025-05-01
+1565,25-34,France,2025-12-09,Standard,1.5,Casual,Cancelled,1,2025-12-01
+1566,25-34,Germany,2026-04-02,Basic,4.0,Regular,Active,2,2026-04-01
+1567,35-44,United Kingdom,2026-05-27,Standard,1.4,Casual,Active,1,2026-05-01
+1568,25-34,United States,2026-09-13,Mobile,1.67,Casual,Active,1,2026-09-01
+1569,18-24,Canada,2026-08-21,Basic,3.5,Regular,Active,2,2026-08-01
+1570,18-24,India,2026-05-17,Premium,5.29,Regular,Active,2,2026-05-01
+1571,45-54,Japan,2025-06-26,Standard,,No viewing,Cancelled,4,2025-06-01
+1572,25-34,Japan,2025-08-31,Premium,1.4,Casual,Active,1,2025-08-01
+1573,18-24,India,2026-01-27,Mobile,2.8,Regular,Active,2,2026-01-01
+1574,25-34,France,2026-06-12,Basic,2.0,Casual,Cancelled,1,2026-06-01
+1575,45-54,Japan,2026-10-09,Mobile,1.0,Casual,Active,1,2026-10-01
+1576,35-44,United States,2026-09-19,Basic,3.0,Regular,Active,2,2026-09-01
+1577,45-54,France,2026-10-13,Standard,1.0,Casual,Active,1,2026-10-01
+1578,35-44,India,2026-11-11,Standard,2.0,Casual,Active,1,2026-11-01
+1579,25-34,India,2026-10-19,Mobile,3.5,Regular,Active,2,2026-10-01
+1580,25-34,United States,2025-08-03,Standard,3.0,Regular,Cancelled,2,2025-08-01
+1581,18-24,United Kingdom,2025-09-02,Basic,4.93,Regular,Active,2,2025-09-01
+1582,35-44,United States,2025-02-01,Mobile,2.73,Regular,Active,2,2025-02-01
+1583,35-44,France,2025-11-10,Basic,4.77,Regular,Active,2,2025-11-01
+1584,18-24,India,2025-10-07,Mobile,3.25,Regular,Cancelled,2,2025-10-01
+1585,45-54,India,2026-09-29,Basic,1.0,Casual,Cancelled,1,2026-09-01
+1586,25-34,United Kingdom,2025-01-12,Standard,1.33,Casual,Cancelled,1,2025-01-01
+1587,18-24,India,2026-02-27,Standard,1.8,Casual,Cancelled,1,2026-02-01
+1588,25-34,Brazil,2025-03-20,Basic,1.0,Casual,Cancelled,1,2025-03-01
+1589,45-54,United States,2026-02-06,Mobile,1.83,Casual,Active,1,2026-02-01
+1590,55+,Mexico,2025-11-11,Basic,1.0,Casual,Cancelled,1,2025-11-01
+1591,25-34,Canada,2025-07-23,Mobile,2.73,Regular,Active,2,2025-07-01
+1592,55+,India,2026-09-02,Standard,1.5,Casual,Active,1,2026-09-01
+1593,45-54,India,2026-10-10,Mobile,4.0,Regular,Active,2,2026-10-01
+1594,45-54,India,2026-02-21,Premium,1.33,Casual,Active,1,2026-02-01
+1595,45-54,Mexico,2026-07-16,Basic,1.4,Casual,Active,1,2026-07-01
+1596,25-34,Canada,2025-02-23,Standard,3.4,Regular,Active,2,2025-02-01
+1597,35-44,United States,2026-10-02,Standard,3.0,Regular,Active,2,2026-10-01
+1598,35-44,India,2025-01-12,Premium,1.33,Casual,Cancelled,1,2025-01-01
+1599,35-44,Australia,2025-05-21,Basic,1.71,Casual,Cancelled,1,2025-05-01
+1600,18-24,India,2025-07-04,Premium,5.14,Regular,Cancelled,2,2025-07-01
+1601,35-44,Brazil,2026-05-08,Standard,2.29,Casual,Active,1,2026-05-01
+1602,55+,Germany,2025-03-21,Basic,1.0,Casual,Cancelled,1,2025-03-01
+1603,25-34,India,2026-01-05,Mobile,1.0,Casual,Cancelled,1,2026-01-01
+1604,55+,United States,2025-07-05,Standard,1.45,Casual,Active,1,2025-07-01
+1605,25-34,India,2025-01-15,Premium,1.58,Casual,Active,1,2025-01-01
+1606,18-24,United States,2025-10-23,Premium,4.07,Regular,Active,2,2025-10-01
+1607,18-24,Mexico,2025-03-24,Mobile,1.6,Casual,Cancelled,1,2025-03-01
+1608,45-54,Canada,2026-02-01,Standard,1.25,Casual,Active,1,2026-02-01
+1609,35-44,Japan,2025-06-11,Mobile,6.38,Binge,Cancelled,3,2025-06-01
+1610,25-34,United States,2026-05-01,Standard,5.0,Regular,Cancelled,2,2026-05-01
+1611,35-44,India,2026-06-22,Basic,1.67,Casual,Active,1,2026-06-01
+1612,25-34,Brazil,2026-09-10,Basic,2.67,Regular,Active,2,2026-09-01
+1613,25-34,United States,2026-05-19,Standard,2.57,Regular,Active,2,2026-05-01
+1614,45-54,India,2026-10-14,Standard,7.0,Binge,Active,3,2026-10-01
+1615,35-44,United States,2025-10-30,Premium,2.0,Casual,Cancelled,1,2025-10-01
+1616,35-44,United Kingdom,2025-08-11,Basic,2.8,Regular,Cancelled,2,2025-08-01
+1617,35-44,Brazil,2026-08-30,Standard,1.5,Casual,Active,1,2026-08-01
+1618,55+,India,2026-04-23,Mobile,2.71,Regular,Active,2,2026-04-01
+1619,25-34,Australia,2026-03-23,Standard,4.22,Regular,Active,2,2026-03-01
+1620,25-34,United States,2026-05-11,Basic,5.29,Regular,Active,2,2026-05-01
+1621,18-24,India,2026-07-21,Standard,5.6,Binge,Active,3,2026-07-01
+1622,35-44,India,2025-12-07,Premium,3.25,Regular,Active,2,2025-12-01
+1623,35-44,Germany,2025-10-01,Premium,1.43,Casual,Cancelled,1,2025-10-01
+1624,35-44,United States,2026-07-31,Premium,1.33,Casual,Active,1,2026-07-01
+1625,25-34,United States,2025-10-17,Basic,1.25,Casual,Cancelled,1,2025-10-01
+1626,18-24,India,2025-11-24,Basic,3.33,Regular,Active,2,2025-11-01
+1627,35-44,Canada,2025-08-23,Standard,1.33,Casual,Active,1,2025-08-01
+1628,55+,Germany,2026-05-12,Basic,3.17,Regular,Active,2,2026-05-01
+1629,25-34,United States,2025-05-01,Basic,2.05,Casual,Active,1,2025-05-01
+1630,18-24,France,2026-08-08,Basic,6.0,Binge,Active,3,2026-08-01
+1631,25-34,India,2026-05-16,Basic,2.0,Casual,Active,1,2026-05-01
+1632,25-34,India,2026-05-01,Basic,2.83,Regular,Active,2,2026-05-01
+1633,25-34,United Kingdom,2026-01-22,Standard,2.56,Regular,Active,2,2026-01-01
+1634,25-34,Brazil,2026-08-22,Premium,6.0,Binge,Cancelled,3,2026-08-01
+1635,35-44,India,2026-02-05,Mobile,3.2,Regular,Active,2,2026-02-01
+1636,25-34,United Kingdom,2026-11-04,Premium,1.0,Casual,Active,1,2026-11-01
+1637,25-34,United States,2025-11-20,Mobile,1.7,Casual,Active,1,2025-11-01
+1638,18-24,United Kingdom,2026-01-29,Basic,5.7,Binge,Active,3,2026-01-01
+1639,55+,Canada,2025-08-24,Standard,2.17,Casual,Cancelled,1,2025-08-01
+1640,25-34,Mexico,2025-09-02,Basic,4.8,Regular,Active,2,2025-09-01
+1641,25-34,United States,2026-05-23,Mobile,3.43,Regular,Active,2,2026-05-01
+1642,18-24,Canada,2026-08-31,Mobile,3.33,Regular,Active,2,2026-08-01
+1643,35-44,United Kingdom,2026-05-21,Basic,3.0,Regular,Active,2,2026-05-01
+1644,45-54,United States,2025-01-03,Standard,4.61,Regular,Active,2,2025-01-01
+1645,18-24,India,2026-08-21,Basic,5.5,Binge,Active,3,2026-08-01
+1646,18-24,Mexico,2026-05-15,Basic,1.0,Casual,Cancelled,1,2026-05-01
+1647,18-24,India,2026-01-05,Standard,2.5,Regular,Active,2,2026-01-01
+1648,35-44,Germany,2026-01-06,Standard,2.0,Casual,Active,1,2026-01-01
+1649,55+,India,2026-09-07,Basic,3.0,Regular,Active,2,2026-09-01
+1650,25-34,Germany,2025-01-15,Mobile,5.09,Regular,Active,2,2025-01-01
+1651,25-34,India,2025-09-08,Standard,5.27,Regular,Active,2,2025-09-01
+1652,35-44,Mexico,2025-05-03,Basic,1.71,Casual,Cancelled,1,2025-05-01
+1653,35-44,Canada,2026-10-25,Premium,1.5,Casual,Active,1,2026-10-01
+1654,25-34,India,2026-07-26,Standard,3.4,Regular,Active,2,2026-07-01
+1655,18-24,Canada,2026-02-24,Basic,4.67,Regular,Active,2,2026-02-01
+1656,25-34,United Kingdom,2025-04-08,Mobile,2.57,Regular,Cancelled,2,2025-04-01
+1657,45-54,United States,2026-08-01,Basic,1.5,Casual,Active,1,2026-08-01
+1658,35-44,India,2026-05-20,Premium,1.0,Casual,Cancelled,1,2026-05-01
+1659,35-44,Brazil,2026-06-05,Basic,2.33,Casual,Active,1,2026-06-01
+1660,45-54,Brazil,2025-01-05,Premium,1.71,Casual,Cancelled,1,2025-01-01
+1661,25-34,United States,2026-04-16,Premium,5.75,Binge,Active,3,2026-04-01
+1662,25-34,Australia,2025-11-17,Premium,5.15,Regular,Active,2,2025-11-01
+1663,18-24,India,2026-08-23,Standard,1.0,Casual,Active,1,2026-08-01
+1664,45-54,India,2025-09-06,Mobile,1.38,Casual,Active,1,2025-09-01
+1665,35-44,United Kingdom,2026-08-07,Standard,1.0,Casual,Active,1,2026-08-01
+1666,25-34,India,2025-09-22,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+1667,18-24,India,2026-03-20,Standard,4.0,Regular,Active,2,2026-03-01
+1668,35-44,United States,2025-04-27,Mobile,2.5,Regular,Cancelled,2,2025-04-01
+1669,35-44,India,2026-06-30,Standard,2.0,Casual,Cancelled,1,2026-06-01
+1670,35-44,India,2026-02-07,Premium,3.8,Regular,Active,2,2026-02-01
+1671,18-24,Brazil,2026-01-04,Basic,1.0,Casual,Cancelled,1,2026-01-01
+1672,55+,United States,2025-07-27,Mobile,3.06,Regular,Active,2,2025-07-01
+1673,35-44,Japan,2026-10-25,Standard,2.0,Casual,Active,1,2026-10-01
+1674,35-44,United Kingdom,2025-09-18,Basic,1.12,Casual,Cancelled,1,2025-09-01
+1675,35-44,United States,2025-08-31,Basic,1.0,Casual,Cancelled,1,2025-08-01
+1676,45-54,India,2026-07-31,Basic,1.0,Casual,Cancelled,1,2026-07-01
+1677,55+,Germany,2026-04-28,Mobile,1.67,Casual,Active,1,2026-04-01
+1678,35-44,India,2025-03-17,Premium,1.0,Casual,Cancelled,1,2025-03-01
+1679,25-34,India,2025-08-09,Standard,4.88,Regular,Active,2,2025-08-01
+1680,25-34,Japan,2026-03-12,Mobile,2.67,Regular,Cancelled,2,2026-03-01
+1681,45-54,Brazil,2025-10-20,Basic,2.75,Regular,Cancelled,2,2025-10-01
+1682,35-44,United Kingdom,2026-06-01,Premium,2.0,Casual,Cancelled,1,2026-06-01
+1683,18-24,India,2025-03-04,Premium,4.71,Regular,Active,2,2025-03-01
+1684,18-24,India,2025-11-18,Basic,1.83,Casual,Cancelled,1,2025-11-01
+1685,45-54,United States,2026-06-27,Standard,1.5,Casual,Cancelled,1,2026-06-01
+1686,45-54,Brazil,2026-11-14,Basic,2.0,Casual,Active,1,2026-11-01
+1687,55+,United States,2026-06-05,Mobile,2.33,Casual,Active,1,2026-06-01
+1688,25-34,India,2026-06-23,Basic,3.67,Regular,Active,2,2026-06-01
+1689,45-54,India,2025-02-06,Mobile,1.85,Casual,Active,1,2025-02-01
+1690,45-54,United Kingdom,2026-07-31,Premium,2.0,Casual,Cancelled,1,2026-07-01
+1691,25-34,Canada,2025-07-30,Premium,2.25,Casual,Cancelled,1,2025-07-01
+1692,18-24,India,2025-07-17,Standard,2.0,Casual,Cancelled,1,2025-07-01
+1693,55+,India,2025-10-17,Basic,2.8,Regular,Cancelled,2,2025-10-01
+1694,18-24,India,2025-03-02,Mobile,1.5,Casual,Cancelled,1,2025-03-01
+1695,35-44,India,2026-01-29,Premium,6.5,Binge,Cancelled,3,2026-01-01
+1696,35-44,United States,2026-08-15,Premium,1.67,Casual,Active,1,2026-08-01
+1697,35-44,India,2026-06-17,Basic,3.67,Regular,Active,2,2026-06-01
+1698,25-34,Canada,2025-01-25,Standard,,No viewing,Cancelled,4,2025-01-01
+1699,35-44,Germany,2025-02-09,Premium,1.0,Casual,Cancelled,1,2025-02-01
+1700,18-24,Mexico,2025-08-21,Mobile,1.0,Casual,Cancelled,1,2025-08-01
+1701,45-54,France,2025-01-11,Mobile,2.6,Regular,Active,2,2025-01-01
+1702,18-24,India,2026-05-31,Standard,1.0,Casual,Cancelled,1,2026-05-01
+1703,35-44,India,2025-12-29,Basic,,No viewing,Cancelled,4,2025-12-01
+1704,45-54,United States,2025-09-14,Standard,3.0,Regular,Cancelled,2,2025-09-01
+1705,18-24,Brazil,2026-02-21,Basic,2.5,Regular,Active,2,2026-02-01
+1706,25-34,India,2026-05-07,Premium,3.33,Regular,Active,2,2026-05-01
+1707,45-54,United States,2026-07-15,Standard,3.4,Regular,Active,2,2026-07-01
+1708,18-24,India,2025-08-24,Mobile,2.5,Regular,Cancelled,2,2025-08-01
+1709,18-24,India,2026-07-31,Standard,3.25,Regular,Active,2,2026-07-01
+1710,25-34,Brazil,2025-02-18,Standard,2.0,Casual,Cancelled,1,2025-02-01
+1711,55+,Canada,2025-06-10,Mobile,1.29,Casual,Cancelled,1,2025-06-01
+1712,35-44,United States,2026-01-11,Basic,2.0,Casual,Cancelled,1,2026-01-01
+1713,25-34,France,2026-06-26,Mobile,1.25,Casual,Active,1,2026-06-01
+1714,55+,India,2026-01-21,Premium,1.67,Casual,Active,1,2026-01-01
+1715,25-34,India,2026-10-28,Standard,3.0,Regular,Active,2,2026-10-01
+1716,25-34,United States,2026-06-21,Basic,1.5,Casual,Cancelled,1,2026-06-01
+1717,25-34,Canada,2026-09-22,Mobile,3.0,Regular,Active,2,2026-09-01
+1718,25-34,United Kingdom,2026-09-08,Mobile,2.0,Casual,Active,1,2026-09-01
+1719,25-34,India,2026-01-03,Basic,4.33,Regular,Cancelled,2,2026-01-01
+1720,35-44,Mexico,2026-01-06,Mobile,6.45,Binge,Active,3,2026-01-01
+1721,18-24,United States,2025-11-30,Basic,1.67,Casual,Cancelled,1,2025-11-01
+1722,35-44,United States,2026-08-20,Standard,1.33,Casual,Active,1,2026-08-01
+1723,18-24,United Kingdom,2026-09-14,Standard,,No viewing,Cancelled,4,2026-09-01
+1724,25-34,France,2025-12-05,Mobile,2.58,Regular,Active,2,2025-12-01
+1725,18-24,Canada,2025-12-28,Mobile,3.0,Regular,Cancelled,2,2025-12-01
+1726,35-44,Mexico,2026-02-19,Standard,4.3,Regular,Active,2,2026-02-01
+1727,35-44,India,2026-08-01,Basic,1.75,Casual,Active,1,2026-08-01
+1728,25-34,United Kingdom,2025-12-30,Standard,1.71,Casual,Cancelled,1,2025-12-01
+1729,18-24,Japan,2025-07-03,Basic,2.8,Regular,Cancelled,2,2025-07-01
+1730,25-34,United States,2025-03-25,Basic,1.45,Casual,Active,1,2025-03-01
+1731,45-54,United States,2025-08-31,Mobile,3.42,Regular,Active,2,2025-08-01
+1732,25-34,Mexico,2026-08-30,Premium,3.67,Regular,Active,2,2026-08-01
+1733,45-54,India,2025-01-19,Premium,2.33,Casual,Cancelled,1,2025-01-01
+1734,25-34,United States,2025-05-18,Mobile,2.61,Regular,Active,2,2025-05-01
+1735,18-24,Australia,2025-06-23,Basic,2.0,Casual,Cancelled,1,2025-06-01
+1736,35-44,France,2026-06-26,Standard,1.5,Casual,Cancelled,1,2026-06-01
+1737,25-34,Mexico,2026-03-09,Basic,3.25,Regular,Active,2,2026-03-01
+1738,18-24,Australia,2026-04-09,Standard,3.12,Regular,Active,2,2026-04-01
+1739,55+,India,2025-11-01,Mobile,1.0,Casual,Cancelled,1,2025-11-01
+1740,18-24,France,2026-03-15,Mobile,1.17,Casual,Active,1,2026-03-01
+1741,25-34,United States,2026-06-19,Standard,2.6,Regular,Active,2,2026-06-01
+1742,25-34,Canada,2025-02-18,Basic,1.67,Casual,Cancelled,1,2025-02-01
+1743,25-34,United States,2026-03-26,Standard,4.0,Regular,Active,2,2026-03-01
+1744,45-54,Japan,2026-08-15,Mobile,,No viewing,Cancelled,4,2026-08-01
+1745,18-24,United Kingdom,2025-01-24,Mobile,3.5,Regular,Cancelled,2,2025-01-01
+1746,55+,Japan,2026-08-26,Standard,1.0,Casual,Cancelled,1,2026-08-01
+1747,35-44,India,2025-06-29,Standard,,No viewing,Cancelled,4,2025-06-01
+1748,55+,India,2026-02-15,Standard,1.5,Casual,Cancelled,1,2026-02-01
+1749,45-54,United States,2026-02-12,Premium,2.78,Regular,Active,2,2026-02-01
+1750,55+,India,2025-05-24,Standard,2.0,Casual,Cancelled,1,2025-05-01
+1751,35-44,Canada,2025-11-13,Mobile,1.43,Casual,Active,1,2025-11-01
+1752,25-34,India,2026-07-28,Mobile,,No viewing,Cancelled,4,2026-07-01
+1753,25-34,United Kingdom,2026-04-06,Basic,1.33,Casual,Active,1,2026-04-01
+1754,35-44,India,2026-07-10,Premium,3.8,Regular,Active,2,2026-07-01
+1755,25-34,India,2025-11-24,Standard,1.22,Casual,Active,1,2025-11-01
+1756,35-44,United Kingdom,2026-09-15,Standard,,No viewing,Cancelled,4,2026-09-01
+1757,18-24,United States,2026-06-06,Mobile,3.83,Regular,Active,2,2026-06-01
+1758,45-54,India,2025-12-29,Premium,1.55,Casual,Active,1,2025-12-01
+1759,18-24,India,2025-12-02,Premium,6.44,Binge,Cancelled,3,2025-12-01
+1760,55+,India,2026-07-28,Premium,1.67,Casual,Active,1,2026-07-01
+1761,18-24,United Kingdom,2025-03-02,Premium,5.14,Regular,Active,2,2025-03-01
+1762,18-24,India,2026-05-05,Standard,3.17,Regular,Active,2,2026-05-01
+1763,45-54,United States,2026-07-31,Standard,1.0,Casual,Active,1,2026-07-01
+1764,45-54,Canada,2026-06-07,Standard,6.17,Binge,Active,3,2026-06-01
+1765,35-44,United States,2026-08-07,Mobile,1.25,Casual,Active,1,2026-08-01
+1766,55+,United Kingdom,2025-10-07,Standard,5.14,Regular,Active,2,2025-10-01
+1767,25-34,India,2026-05-19,Standard,6.14,Binge,Active,3,2026-05-01
+1768,45-54,France,2026-09-28,Premium,,No viewing,Active,4,2026-09-01
+1769,25-34,United States,2025-12-20,Basic,1.67,Casual,Active,1,2025-12-01
+1770,25-34,India,2026-09-09,Premium,6.33,Binge,Active,3,2026-09-01
+1771,25-34,France,2026-05-20,Standard,1.0,Casual,Cancelled,1,2026-05-01
+1772,18-24,Canada,2025-04-13,Mobile,3.5,Regular,Cancelled,2,2025-04-01
+1773,35-44,United Kingdom,2026-10-26,Standard,2.0,Casual,Active,1,2026-10-01
+1774,35-44,Australia,2025-04-26,Basic,1.29,Casual,Cancelled,1,2025-04-01
+1775,18-24,India,2026-03-12,Basic,1.75,Casual,Cancelled,1,2026-03-01
+1776,55+,Japan,2025-11-05,Standard,2.92,Regular,Active,2,2025-11-01
+1777,25-34,Canada,2025-05-06,Mobile,3.29,Regular,Cancelled,2,2025-05-01
+1778,18-24,United States,2026-02-10,Basic,4.0,Regular,Cancelled,2,2026-02-01
+1779,35-44,India,2026-10-01,Standard,1.0,Casual,Active,1,2026-10-01
+1780,18-24,India,2026-07-30,Basic,2.5,Regular,Cancelled,2,2026-07-01
+1781,18-24,France,2026-10-08,Mobile,2.5,Regular,Active,2,2026-10-01
+1782,35-44,India,2025-03-25,Basic,3.0,Regular,Cancelled,2,2025-03-01
+1783,18-24,India,2026-01-30,Premium,1.0,Casual,Cancelled,1,2026-01-01
+1784,18-24,Canada,2026-08-01,Standard,3.5,Regular,Active,2,2026-08-01
+1785,35-44,Brazil,2026-07-13,Standard,,No viewing,Cancelled,4,2026-07-01
+1786,18-24,India,2025-09-06,Premium,2.0,Casual,Cancelled,1,2025-09-01
+1787,45-54,Japan,2025-09-29,Mobile,2.8,Regular,Cancelled,2,2025-09-01
+1788,45-54,United States,2025-09-05,Mobile,2.0,Casual,Cancelled,1,2025-09-01
+1789,18-24,Japan,2026-09-26,Standard,7.5,Binge,Active,3,2026-09-01
+1790,25-34,India,2025-06-05,Mobile,1.38,Casual,Cancelled,1,2025-06-01
+1791,18-24,India,2025-10-07,Basic,1.5,Casual,Cancelled,1,2025-10-01
+1792,35-44,United Kingdom,2026-05-17,Basic,4.71,Regular,Active,2,2026-05-01
+1793,18-24,India,2026-02-07,Mobile,2.56,Regular,Active,2,2026-02-01
+1794,55+,United States,2026-06-06,Mobile,3.17,Regular,Active,2,2026-06-01
+1795,18-24,India,2026-03-02,Standard,3.56,Regular,Active,2,2026-03-01
+1796,35-44,Germany,2026-02-20,Basic,2.0,Casual,Cancelled,1,2026-02-01
+1797,18-24,Australia,2026-08-31,Standard,1.0,Casual,Cancelled,1,2026-08-01
+1798,18-24,Japan,2026-06-16,Mobile,5.17,Regular,Active,2,2026-06-01
+1799,25-34,Mexico,2025-12-14,Standard,3.0,Regular,Active,2,2025-12-01
+1800,35-44,France,2025-08-11,Mobile,1.0,Casual,Cancelled,1,2025-08-01
+1801,55+,United States,2025-04-08,Basic,1.42,Casual,Active,1,2025-04-01
+1802,18-24,United States,2026-11-14,Basic,1.0,Casual,Active,1,2026-11-01
+1803,18-24,Australia,2026-10-02,Standard,8.0,Binge,Active,3,2026-10-01
+1804,25-34,France,2026-07-18,Standard,2.0,Casual,Active,1,2026-07-01
+1805,25-34,Mexico,2026-08-06,Basic,5.0,Regular,Active,2,2026-08-01
+1806,45-54,Germany,2025-12-22,Mobile,1.5,Casual,Cancelled,1,2025-12-01
+1807,55+,India,2025-06-11,Basic,1.86,Casual,Cancelled,1,2025-06-01
+1808,45-54,France,2026-03-02,Standard,1.6,Casual,Active,1,2026-03-01
+1809,18-24,France,2026-10-01,Premium,5.0,Regular,Active,2,2026-10-01
+1810,25-34,Canada,2026-04-23,Premium,5.0,Regular,Active,2,2026-04-01
+1811,35-44,Japan,2026-05-02,Standard,3.0,Regular,Active,2,2026-05-01
+1812,25-34,United Kingdom,2025-01-31,Basic,1.67,Casual,Active,1,2025-01-01
+1813,35-44,France,2025-03-03,Standard,2.29,Casual,Cancelled,1,2025-03-01
+1814,25-34,India,2025-10-06,Premium,2.0,Casual,Cancelled,1,2025-10-01
+1815,25-34,Australia,2026-07-12,Mobile,1.75,Casual,Active,1,2026-07-01
+1816,45-54,India,2026-05-12,Basic,3.29,Regular,Active,2,2026-05-01
+1817,25-34,United States,2025-02-23,Standard,1.0,Casual,Cancelled,1,2025-02-01
+1818,55+,India,2026-03-27,Mobile,3.11,Regular,Active,2,2026-03-01
+1819,25-34,United States,2025-09-12,Standard,3.12,Regular,Cancelled,2,2025-09-01
+1820,18-24,India,2026-03-16,Mobile,2.0,Casual,Cancelled,1,2026-03-01
+1821,25-34,Mexico,2025-07-10,Premium,1.0,Casual,Cancelled,1,2025-07-01
+1822,18-24,United Kingdom,2026-08-27,Standard,2.0,Casual,Cancelled,1,2026-08-01
+1823,25-34,Australia,2026-04-20,Basic,1.0,Casual,Cancelled,1,2026-04-01
+1824,18-24,India,2026-01-20,Mobile,2.55,Regular,Active,2,2026-01-01
+1825,35-44,India,2025-04-13,Standard,1.0,Casual,Cancelled,1,2025-04-01
+1826,45-54,Germany,2025-09-21,Mobile,,No viewing,Cancelled,4,2025-09-01
+1827,25-34,Brazil,2025-12-29,Mobile,,No viewing,Cancelled,4,2025-12-01
+1828,18-24,United States,2026-10-16,Standard,1.0,Casual,Active,1,2026-10-01
+1829,25-34,Japan,2026-05-23,Basic,1.0,Casual,Active,1,2026-05-01
+1830,45-54,Japan,2026-05-02,Mobile,1.33,Casual,Active,1,2026-05-01
+1831,35-44,United Kingdom,2026-09-14,Standard,2.0,Casual,Active,1,2026-09-01
+1832,18-24,Mexico,2025-03-24,Basic,2.64,Regular,Cancelled,2,2025-03-01
+1833,25-34,Brazil,2025-03-29,Standard,2.43,Casual,Cancelled,1,2025-03-01
+1834,25-34,Canada,2026-08-09,Basic,,No viewing,Cancelled,4,2026-08-01
+1835,25-34,United States,2025-06-22,Mobile,2.21,Casual,Active,1,2025-06-01
+1836,18-24,India,2026-06-15,Mobile,1.4,Casual,Active,1,2026-06-01
+1837,55+,India,2026-05-18,Basic,1.5,Casual,Active,1,2026-05-01
+1838,18-24,Germany,2025-04-04,Basic,4.75,Regular,Active,2,2025-04-01
+1839,18-24,Brazil,2025-12-11,Mobile,2.45,Casual,Active,1,2025-12-01
+1840,18-24,United States,2026-04-21,Basic,2.0,Casual,Active,1,2026-04-01
+1841,35-44,United Kingdom,2026-10-13,Mobile,3.0,Regular,Active,2,2026-10-01
+1842,25-34,India,2026-01-17,Premium,3.2,Regular,Active,2,2026-01-01
+1843,25-34,India,2026-02-17,Basic,1.0,Casual,Cancelled,1,2026-02-01
+1844,25-34,France,2025-05-20,Premium,5.89,Binge,Active,3,2025-05-01
+1845,35-44,United States,2025-12-26,Premium,1.0,Casual,Cancelled,1,2025-12-01
+1846,25-34,India,2026-01-27,Basic,1.0,Casual,Cancelled,1,2026-01-01
+1847,55+,United States,2026-07-09,Mobile,,No viewing,Cancelled,4,2026-07-01
+1848,25-34,United States,2026-03-15,Standard,3.17,Regular,Cancelled,2,2026-03-01
+1849,18-24,Brazil,2026-02-23,Premium,2.3,Casual,Active,1,2026-02-01
+1850,55+,Mexico,2026-03-15,Standard,6.89,Binge,Active,3,2026-03-01
+1851,45-54,United Kingdom,2025-03-24,Premium,5.0,Regular,Cancelled,2,2025-03-01
+1852,25-34,United Kingdom,2026-05-09,Mobile,1.5,Casual,Cancelled,1,2026-05-01
+1853,45-54,United States,2025-12-03,Premium,1.71,Casual,Active,1,2025-12-01
+1854,25-34,United Kingdom,2026-08-26,Premium,1.0,Casual,Cancelled,1,2026-08-01
+1855,25-34,United States,2025-10-08,Mobile,3.75,Regular,Cancelled,2,2025-10-01
+1856,45-54,India,2025-05-13,Standard,1.0,Casual,Cancelled,1,2025-05-01
+1857,35-44,Australia,2026-06-06,Standard,1.6,Casual,Cancelled,1,2026-06-01
+1858,25-34,United States,2025-10-20,Standard,5.08,Regular,Cancelled,2,2025-10-01
+1859,35-44,United States,2026-04-09,Mobile,,No viewing,Cancelled,4,2026-04-01
+1860,25-34,India,2026-10-14,Basic,7.5,Binge,Active,3,2026-10-01
+1861,18-24,Japan,2025-10-28,Standard,4.71,Regular,Active,2,2025-10-01
+1862,55+,India,2026-06-04,Standard,1.25,Casual,Active,1,2026-06-01
+1863,25-34,United States,2026-06-13,Standard,1.33,Casual,Active,1,2026-06-01
+1864,35-44,Japan,2026-06-15,Basic,1.0,Casual,Cancelled,1,2026-06-01
+1865,35-44,United States,2026-08-12,Standard,5.5,Binge,Active,3,2026-08-01
+1866,35-44,France,2026-08-08,Premium,2.0,Casual,Cancelled,1,2026-08-01
+1867,25-34,India,2026-01-21,Premium,5.18,Regular,Active,2,2026-01-01
+1868,55+,Brazil,2026-04-27,Standard,1.0,Casual,Cancelled,1,2026-04-01
+1869,35-44,Mexico,2025-10-09,Mobile,1.8,Casual,Active,1,2025-10-01
+1870,35-44,United States,2026-04-01,Premium,6.75,Binge,Active,3,2026-04-01
+1871,25-34,Canada,2025-10-11,Standard,1.5,Casual,Cancelled,1,2025-10-01
+1872,25-34,United States,2026-07-14,Premium,3.25,Regular,Active,2,2026-07-01
+1873,18-24,Brazil,2025-01-12,Basic,2.5,Regular,Cancelled,2,2025-01-01
+1874,25-34,France,2026-09-21,Basic,1.0,Casual,Cancelled,1,2026-09-01
+1875,18-24,Brazil,2025-07-26,Mobile,1.67,Casual,Active,1,2025-07-01
+1876,35-44,France,2026-08-14,Basic,1.0,Casual,Cancelled,1,2026-08-01
+1877,45-54,United Kingdom,2025-07-26,Basic,2.47,Casual,Active,1,2025-07-01
+1878,25-34,United Kingdom,2025-03-18,Premium,1.8,Casual,Active,1,2025-03-01
+1879,25-34,United States,2026-06-08,Basic,3.5,Regular,Active,2,2026-06-01
+1880,35-44,Brazil,2026-07-05,Standard,1.75,Casual,Active,1,2026-07-01
+1881,18-24,Australia,2026-01-17,Premium,3.4,Regular,Active,2,2026-01-01
+1882,55+,Canada,2026-01-15,Basic,3.67,Regular,Cancelled,2,2026-01-01
+1883,25-34,India,2026-05-05,Basic,3.29,Regular,Active,2,2026-05-01
+1884,18-24,United States,2025-10-25,Mobile,4.64,Regular,Active,2,2025-10-01
+1885,18-24,Brazil,2025-09-19,Standard,1.0,Casual,Cancelled,1,2025-09-01
+1886,55+,France,2026-08-05,Standard,1.0,Casual,Active,1,2026-08-01
+1887,25-34,India,2025-05-31,Standard,4.5,Regular,Cancelled,2,2025-05-01
+1888,35-44,India,2026-03-05,Standard,1.25,Casual,Active,1,2026-03-01
+1889,18-24,United States,2025-02-01,Basic,2.67,Regular,Cancelled,2,2025-02-01
+1890,18-24,India,2026-02-21,Premium,4.4,Regular,Cancelled,2,2026-02-01
+1891,45-54,Mexico,2025-07-07,Standard,2.0,Casual,Cancelled,1,2025-07-01
+1892,18-24,United States,2026-04-18,Standard,4.75,Regular,Active,2,2026-04-01
+1893,18-24,United States,2026-01-11,Premium,1.57,Casual,Active,1,2026-01-01
+1894,25-34,India,2025-12-28,Standard,3.1,Regular,Active,2,2025-12-01
+1895,45-54,United States,2026-02-13,Basic,1.5,Casual,Cancelled,1,2026-02-01
+1896,25-34,Mexico,2026-06-06,Standard,2.6,Regular,Active,2,2026-06-01
+1897,18-24,United States,2025-03-23,Premium,1.62,Casual,Cancelled,1,2025-03-01
+1898,55+,India,2026-10-15,Basic,4.5,Regular,Active,2,2026-10-01
+1899,35-44,India,2026-06-07,Basic,5.33,Regular,Active,2,2026-06-01
+1900,45-54,Mexico,2026-05-22,Mobile,1.0,Casual,Cancelled,1,2026-05-01
+1901,35-44,Mexico,2026-06-23,Mobile,3.2,Regular,Active,2,2026-06-01
+1902,35-44,India,2026-06-04,Standard,4.0,Regular,Active,2,2026-06-01
+1903,25-34,United Kingdom,2026-07-12,Standard,3.8,Regular,Active,2,2026-07-01
+1904,25-34,India,2026-11-10,Standard,3.0,Regular,Active,2,2026-11-01
+1905,35-44,United Kingdom,2025-12-28,Premium,2.18,Casual,Cancelled,1,2025-12-01
+1906,35-44,India,2026-04-02,Standard,2.0,Casual,Cancelled,1,2026-04-01
+1907,55+,Japan,2025-09-22,Standard,1.43,Casual,Active,1,2025-09-01
+1908,35-44,France,2025-04-16,Premium,3.0,Regular,Cancelled,2,2025-04-01
+1909,25-34,India,2026-01-29,Basic,5.18,Regular,Active,2,2026-01-01
+1910,25-34,United States,2025-05-24,Standard,1.6,Casual,Active,1,2025-05-01
+1911,35-44,India,2025-08-21,Mobile,1.0,Casual,Cancelled,1,2025-08-01
+1912,25-34,United States,2025-05-19,Mobile,4.32,Regular,Active,2,2025-05-01
+1913,45-54,India,2026-02-04,Basic,1.33,Casual,Cancelled,1,2026-02-01
+1914,35-44,India,2025-11-01,Mobile,,No viewing,Cancelled,4,2025-11-01
+1915,18-24,Mexico,2025-10-25,Mobile,2.69,Regular,Active,2,2025-10-01
+1916,35-44,India,2026-01-16,Standard,2.89,Regular,Active,2,2026-01-01
+1917,35-44,Japan,2026-08-13,Mobile,1.0,Casual,Active,1,2026-08-01
+1918,55+,India,2026-09-15,Premium,1.33,Casual,Active,1,2026-09-01
+1919,25-34,United States,2026-08-19,Standard,1.33,Casual,Active,1,2026-08-01
+1920,35-44,United States,2026-09-08,Premium,1.0,Casual,Active,1,2026-09-01
+1921,25-34,France,2025-08-12,Mobile,2.5,Regular,Cancelled,2,2025-08-01
+1922,25-34,India,2026-01-25,Basic,1.5,Casual,Active,1,2026-01-01
+1923,18-24,India,2026-06-23,Standard,5.17,Regular,Active,2,2026-06-01
+1924,45-54,Brazil,2025-01-08,Premium,2.91,Regular,Active,2,2025-01-01
+1925,55+,Brazil,2025-06-04,Mobile,2.5,Regular,Cancelled,2,2025-06-01
+1926,25-34,Canada,2025-03-27,Premium,4.43,Regular,Cancelled,2,2025-03-01
+1927,35-44,India,2025-04-10,Standard,3.67,Regular,Cancelled,2,2025-04-01
+1928,18-24,India,2025-08-21,Basic,4.0,Regular,Cancelled,2,2025-08-01
+1929,35-44,Japan,2026-04-14,Mobile,2.67,Regular,Active,2,2026-04-01
+1930,25-34,United Kingdom,2026-04-09,Standard,6.75,Binge,Active,3,2026-04-01
+1931,35-44,United Kingdom,2025-08-10,Premium,2.75,Regular,Cancelled,2,2025-08-01
+1932,18-24,India,2025-09-17,Mobile,1.0,Casual,Cancelled,1,2025-09-01
+1933,35-44,India,2026-09-07,Standard,2.5,Regular,Active,2,2026-09-01
+1934,25-34,France,2026-06-11,Basic,1.0,Casual,Active,1,2026-06-01
+1935,35-44,Brazil,2026-11-04,Standard,1.0,Casual,Active,1,2026-11-01
+1936,35-44,India,2026-07-29,Standard,1.5,Casual,Active,1,2026-07-01
+1937,25-34,France,2025-05-20,Mobile,2.0,Casual,Cancelled,1,2025-05-01
+1938,25-34,United Kingdom,2026-06-04,Basic,2.0,Casual,Active,1,2026-06-01
+1939,45-54,United States,2025-09-07,Standard,1.0,Casual,Cancelled,1,2025-09-01
+1940,35-44,United States,2026-07-24,Basic,2.5,Regular,Active,2,2026-07-01
+1941,18-24,Brazil,2026-09-17,Basic,2.67,Regular,Active,2,2026-09-01
+1942,25-34,United States,2025-06-15,Basic,2.5,Regular,Active,2,2025-06-01
+1943,25-34,United Kingdom,2025-12-13,Standard,2.73,Regular,Active,2,2025-12-01
+1944,35-44,Brazil,2026-09-27,Mobile,4.67,Regular,Active,2,2026-09-01
+1945,35-44,India,2026-10-26,Mobile,2.5,Regular,Active,2,2026-10-01
+1946,18-24,France,2026-09-06,Mobile,4.0,Regular,Active,2,2026-09-01
+1947,35-44,United States,2026-06-21,Standard,1.5,Casual,Cancelled,1,2026-06-01
+1948,35-44,United States,2026-11-13,Standard,3.0,Regular,Active,2,2026-11-01
+1949,35-44,Canada,2025-07-04,Basic,2.38,Casual,Cancelled,1,2025-07-01
+1950,18-24,United Kingdom,2025-12-22,Premium,1.86,Casual,Cancelled,1,2025-12-01
+1951,25-34,United States,2026-03-10,Premium,1.5,Casual,Cancelled,1,2026-03-01
+1952,25-34,Canada,2025-03-26,Standard,2.22,Casual,Cancelled,1,2025-03-01
+1953,18-24,France,2025-11-30,Standard,3.92,Regular,Active,2,2025-11-01
+1954,25-34,Germany,2026-06-28,Standard,3.6,Regular,Active,2,2026-06-01
+1955,18-24,Japan,2026-05-06,Standard,2.43,Casual,Active,1,2026-05-01
+1956,18-24,India,2026-05-26,Premium,5.71,Binge,Active,3,2026-05-01
+1957,35-44,United States,2026-05-19,Mobile,2.17,Casual,Active,1,2026-05-01
+1958,25-34,United Kingdom,2026-02-12,Standard,2.0,Casual,Cancelled,1,2026-02-01
+1959,35-44,India,2026-06-17,Basic,2.0,Casual,Active,1,2026-06-01
+1960,18-24,Germany,2025-03-30,Mobile,3.06,Regular,Active,2,2025-03-01
+1961,35-44,United States,2025-11-22,Standard,1.14,Casual,Active,1,2025-11-01
+1962,25-34,India,2026-07-21,Basic,,No viewing,Cancelled,4,2026-07-01
+1963,45-54,India,2025-04-20,Standard,4.3,Regular,Active,2,2025-04-01
+1964,45-54,India,2025-06-18,Standard,1.12,Casual,Active,1,2025-06-01
+1965,25-34,United States,2025-03-03,Standard,4.48,Regular,Active,2,2025-03-01
+1966,35-44,United Kingdom,2026-06-27,Standard,1.25,Casual,Active,1,2026-06-01
+1967,25-34,United Kingdom,2025-09-13,Standard,2.87,Regular,Active,2,2025-09-01
+1968,35-44,India,2025-03-06,Basic,1.5,Casual,Cancelled,1,2025-03-01
+1969,18-24,India,2026-08-07,Standard,3.0,Regular,Active,2,2026-08-01
+1970,25-34,Japan,2025-05-25,Basic,4.21,Regular,Active,2,2025-05-01
+1971,18-24,India,2026-08-25,Premium,3.75,Regular,Active,2,2026-08-01
+1972,45-54,United States,2026-08-19,Mobile,1.5,Casual,Active,1,2026-08-01
+1973,25-34,United States,2026-04-23,Basic,2.0,Casual,Active,1,2026-04-01
+1974,35-44,United Kingdom,2026-09-08,Basic,3.33,Regular,Active,2,2026-09-01
+1975,25-34,Australia,2026-08-15,Mobile,1.67,Casual,Active,1,2026-08-01
+1976,25-34,United Kingdom,2026-03-21,Basic,3.11,Regular,Active,2,2026-03-01
+1977,18-24,Mexico,2026-08-15,Basic,2.25,Casual,Active,1,2026-08-01
+1978,55+,Australia,2025-07-22,Basic,2.13,Casual,Active,1,2025-07-01
+1979,45-54,India,2026-04-22,Basic,1.2,Casual,Active,1,2026-04-01
+1980,18-24,India,2026-05-30,Premium,2.14,Casual,Active,1,2026-05-01
+1981,35-44,United States,2026-01-04,Mobile,5.18,Regular,Active,2,2026-01-01
+1982,25-34,United States,2026-02-24,Basic,3.0,Regular,Active,2,2026-02-01
+1983,18-24,United Kingdom,2025-03-20,Mobile,2.26,Casual,Active,1,2025-03-01
+1984,25-34,India,2025-04-14,Basic,5.05,Regular,Active,2,2025-04-01
+1985,18-24,India,2025-01-18,Mobile,1.56,Casual,Cancelled,1,2025-01-01
+1986,18-24,United States,2026-09-12,Standard,1.33,Casual,Active,1,2026-09-01
+1987,35-44,Canada,2025-04-14,Standard,3.5,Regular,Cancelled,2,2025-04-01
+1988,25-34,Canada,2026-07-04,Standard,3.0,Regular,Active,2,2026-07-01
+1989,45-54,Mexico,2026-01-28,Standard,5.64,Binge,Active,3,2026-01-01
+1990,35-44,India,2026-09-20,Premium,2.33,Casual,Active,1,2026-09-01
+1991,45-54,United States,2025-05-26,Basic,,No viewing,Cancelled,4,2025-05-01
+1992,35-44,Mexico,2025-04-07,Mobile,1.0,Casual,Cancelled,1,2025-04-01
+1993,45-54,Canada,2025-08-22,Mobile,1.0,Casual,Cancelled,1,2025-08-01
+1994,25-34,United Kingdom,2026-06-01,Standard,5.83,Binge,Active,3,2026-06-01
+1995,25-34,United States,2025-10-22,Mobile,1.33,Casual,Cancelled,1,2025-10-01
+1996,25-34,India,2025-01-31,Standard,3.11,Regular,Active,2,2025-01-01
+1997,45-54,Australia,2026-09-29,Premium,4.0,Regular,Cancelled,2,2026-09-01
+1998,18-24,United Kingdom,2025-07-10,Mobile,1.0,Casual,Cancelled,1,2025-07-01
+1999,35-44,United Kingdom,2025-08-01,Basic,1.4,Casual,Cancelled,1,2025-08-01
+2000,35-44,United States,2026-01-28,Premium,3.11,Regular,Active,2,2026-01-01
+2001,25-34,United States,2025-08-14,Basic,1.6,Casual,Cancelled,1,2025-08-01
+2002,45-54,India,2025-07-07,Mobile,4.12,Regular,Active,2,2025-07-01
+2003,25-34,Brazil,2025-03-30,Standard,4.0,Regular,Cancelled,2,2025-03-01
+2004,18-24,United States,2026-02-26,Standard,1.0,Casual,Cancelled,1,2026-02-01
+2005,35-44,India,2025-06-09,Premium,4.72,Regular,Active,2,2025-06-01
+2006,25-34,United States,2026-08-15,Standard,1.33,Casual,Active,1,2026-08-01
+2007,18-24,France,2026-08-29,Basic,1.0,Casual,Cancelled,1,2026-08-01
+2008,18-24,United States,2025-08-27,Standard,1.2,Casual,Cancelled,1,2025-08-01
+2009,18-24,United States,2025-06-03,Basic,5.53,Binge,Cancelled,3,2025-06-01
+2010,35-44,United Kingdom,2026-08-07,Premium,2.75,Regular,Active,2,2026-08-01
+2011,45-54,Germany,2025-08-28,Basic,1.5,Casual,Active,1,2025-08-01
+2012,25-34,Canada,2026-04-08,Standard,1.0,Casual,Cancelled,1,2026-04-01
+2013,18-24,Japan,2026-06-09,Mobile,3.0,Regular,Active,2,2026-06-01
+2014,25-34,India,2025-06-05,Mobile,2.36,Casual,Cancelled,1,2025-06-01
+2015,45-54,France,2025-07-17,Mobile,,No viewing,Cancelled,4,2025-07-01
+2016,35-44,France,2026-03-18,Standard,3.0,Regular,Cancelled,2,2026-03-01
+2017,25-34,United States,2026-05-22,Mobile,3.6,Regular,Active,2,2026-05-01
+2018,18-24,United Kingdom,2025-06-15,Standard,1.09,Casual,Active,1,2025-06-01
+2019,45-54,India,2025-04-17,Basic,2.75,Regular,Cancelled,2,2025-04-01
+2020,45-54,United States,2026-08-15,Standard,1.25,Casual,Active,1,2026-08-01
+2021,18-24,India,2026-11-01,Basic,4.0,Regular,Active,2,2026-11-01
+2022,45-54,India,2025-03-24,Standard,2.43,Casual,Cancelled,1,2025-03-01
+2023,18-24,Mexico,2025-05-18,Basic,1.0,Casual,Cancelled,1,2025-05-01
+2024,18-24,India,2026-10-29,Premium,2.0,Casual,Active,1,2026-10-01
+2025,35-44,United Kingdom,2026-02-19,Basic,2.6,Regular,Active,2,2026-02-01
+2026,25-34,United States,2025-07-22,Basic,6.18,Binge,Active,3,2025-07-01
+2027,25-34,United States,2025-02-25,Standard,3.68,Regular,Active,2,2025-02-01
+2028,45-54,United States,2026-06-08,Basic,3.8,Regular,Active,2,2026-06-01
+2029,45-54,United States,2026-11-08,Standard,,No viewing,Active,4,2026-11-01
+2030,18-24,United Kingdom,2026-09-06,Standard,4.0,Regular,Active,2,2026-09-01
+2031,35-44,Mexico,2026-04-22,Mobile,3.29,Regular,Active,2,2026-04-01
+2032,45-54,United States,2026-02-18,Basic,2.14,Casual,Active,1,2026-02-01
+2033,35-44,Mexico,2025-11-05,Premium,3.0,Regular,Active,2,2025-11-01
+2034,55+,Canada,2025-05-19,Standard,1.0,Casual,Cancelled,1,2025-05-01
+2035,35-44,United Kingdom,2025-12-14,Basic,1.75,Casual,Cancelled,1,2025-12-01
+2036,18-24,India,2025-11-23,Premium,3.5,Regular,Active,2,2025-11-01
+2037,18-24,India,2026-07-29,Standard,2.5,Regular,Active,2,2026-07-01
+2038,45-54,Japan,2026-11-03,Premium,5.0,Regular,Active,2,2026-11-01
+2039,55+,United Kingdom,2025-09-22,Basic,3.0,Regular,Cancelled,2,2025-09-01
+2040,18-24,United States,2026-10-22,Basic,6.5,Binge,Active,3,2026-10-01
+2041,18-24,Japan,2025-09-22,Standard,2.67,Regular,Active,2,2025-09-01
+2042,35-44,United States,2026-05-28,Premium,3.5,Regular,Active,2,2026-05-01
+2043,18-24,Germany,2026-05-07,Mobile,4.0,Regular,Cancelled,2,2026-05-01
+2044,18-24,United States,2025-01-07,Basic,2.75,Regular,Cancelled,2,2025-01-01
+2045,45-54,France,2026-05-18,Basic,2.83,Regular,Active,2,2026-05-01
+2046,45-54,India,2026-09-10,Mobile,3.0,Regular,Active,2,2026-09-01
+2047,45-54,India,2026-01-25,Mobile,2.5,Regular,Cancelled,2,2026-01-01
+2048,35-44,Canada,2025-07-19,Mobile,3.0,Regular,Cancelled,2,2025-07-01
+2049,25-34,India,2025-10-20,Basic,1.43,Casual,Active,1,2025-10-01
+2050,45-54,France,2025-12-08,Standard,5.17,Regular,Active,2,2025-12-01
+2051,25-34,Canada,2025-12-14,Mobile,1.5,Casual,Active,1,2025-12-01
+2052,25-34,India,2025-07-28,Basic,1.0,Casual,Cancelled,1,2025-07-01
+2053,45-54,India,2025-05-09,Standard,3.33,Regular,Cancelled,2,2025-05-01
+2054,35-44,France,2026-07-27,Premium,1.67,Casual,Active,1,2026-07-01
+2055,45-54,United Kingdom,2025-02-15,Basic,5.64,Binge,Active,3,2025-02-01
+2056,18-24,Australia,2026-08-01,Mobile,4.25,Regular,Cancelled,2,2026-08-01
+2057,55+,India,2025-09-05,Premium,1.22,Casual,Active,1,2025-09-01
+2058,35-44,France,2026-03-10,Premium,1.33,Casual,Active,1,2026-03-01
+2059,35-44,United States,2026-01-01,Basic,1.67,Casual,Active,1,2026-01-01
+2060,55+,Canada,2025-12-11,Standard,1.67,Casual,Cancelled,1,2025-12-01
+2061,25-34,United States,2025-10-30,Premium,1.5,Casual,Cancelled,1,2025-10-01
+2062,35-44,India,2025-12-27,Standard,1.5,Casual,Cancelled,1,2025-12-01
+2063,35-44,Mexico,2025-04-21,Standard,1.5,Casual,Cancelled,1,2025-04-01
+2064,45-54,Mexico,2025-03-27,Premium,1.88,Casual,Cancelled,1,2025-03-01
+2065,45-54,United States,2026-06-14,Standard,1.5,Casual,Active,1,2026-06-01
+2066,35-44,France,2026-05-07,Standard,,No viewing,Cancelled,4,2026-05-01
+2067,18-24,India,2025-12-26,Standard,1.0,Casual,Cancelled,1,2025-12-01
+2068,18-24,India,2026-05-03,Mobile,2.0,Casual,Active,1,2026-05-01
+2069,55+,India,2025-11-04,Mobile,1.58,Casual,Active,1,2025-11-01
+2070,55+,United States,2026-01-26,Premium,2.5,Regular,Cancelled,2,2026-01-01
+2071,55+,India,2025-08-28,Standard,1.18,Casual,Cancelled,1,2025-08-01
+2072,18-24,United States,2026-09-03,Premium,5.67,Binge,Active,3,2026-09-01
+2073,25-34,India,2026-03-08,Standard,1.5,Casual,Cancelled,1,2026-03-01
+2074,35-44,Brazil,2025-10-09,Basic,1.0,Casual,Cancelled,1,2025-10-01
+2075,35-44,Japan,2026-03-11,Standard,4.0,Regular,Active,2,2026-03-01
+2076,18-24,Canada,2025-05-21,Mobile,2.32,Casual,Active,1,2025-05-01
+2077,35-44,India,2025-07-21,Mobile,1.83,Casual,Cancelled,1,2025-07-01
+2078,18-24,Germany,2025-07-04,Basic,5.76,Binge,Active,3,2025-07-01
+2079,25-34,India,2026-11-15,Basic,,No viewing,Active,4,2026-11-01
+2080,25-34,Brazil,2026-07-09,Basic,7.2,Binge,Active,3,2026-07-01
+2081,18-24,United Kingdom,2026-03-21,Mobile,5.78,Binge,Active,3,2026-03-01
+2082,18-24,United States,2025-11-27,Premium,3.5,Regular,Active,2,2025-11-01
+2083,55+,India,2026-04-17,Standard,3.0,Regular,Active,2,2026-04-01
+2084,35-44,Japan,2025-12-24,Standard,,No viewing,Cancelled,4,2025-12-01
+2085,55+,France,2025-04-23,Standard,1.5,Casual,Cancelled,1,2025-04-01
+2086,25-34,Canada,2026-10-20,Basic,2.5,Regular,Active,2,2026-10-01
+2087,25-34,Mexico,2025-06-19,Basic,1.25,Casual,Cancelled,1,2025-06-01
+2088,25-34,France,2026-05-28,Basic,3.0,Regular,Cancelled,2,2026-05-01
+2089,35-44,India,2025-06-27,Mobile,3.43,Regular,Cancelled,2,2025-06-01
+2090,25-34,Brazil,2026-10-16,Premium,4.5,Regular,Active,2,2026-10-01
+2091,35-44,United States,2025-02-20,Standard,3.0,Regular,Cancelled,2,2025-02-01
+2092,45-54,United States,2026-01-10,Premium,3.0,Regular,Cancelled,2,2026-01-01
+2093,45-54,India,2026-10-05,Basic,2.0,Casual,Active,1,2026-10-01
+2094,25-34,Mexico,2026-03-28,Mobile,1.25,Casual,Active,1,2026-03-01
+2095,25-34,Brazil,2026-07-14,Basic,3.8,Regular,Active,2,2026-07-01
+2096,25-34,India,2025-04-25,Mobile,1.0,Casual,Cancelled,1,2025-04-01
+2097,18-24,United States,2026-09-03,Standard,3.0,Regular,Cancelled,2,2026-09-01
+2098,35-44,United States,2025-09-22,Premium,2.0,Casual,Cancelled,1,2025-09-01
+2099,25-34,Brazil,2025-01-25,Standard,1.64,Casual,Cancelled,1,2025-01-01
+2100,35-44,France,2025-11-06,Standard,2.0,Casual,Cancelled,1,2025-11-01
+2101,18-24,United States,2026-06-24,Mobile,6.33,Binge,Active,3,2026-06-01
+2102,55+,United States,2025-06-27,Basic,2.0,Casual,Active,1,2025-06-01
+2103,55+,United Kingdom,2026-03-10,Mobile,3.5,Regular,Active,2,2026-03-01
+2104,25-34,United States,2026-10-26,Standard,2.0,Casual,Active,1,2026-10-01
+2105,45-54,United States,2025-12-18,Basic,1.0,Casual,Active,1,2025-12-01
+2106,25-34,India,2026-03-16,Basic,5.44,Regular,Active,2,2026-03-01
+2107,35-44,India,2025-08-27,Premium,2.86,Regular,Cancelled,2,2025-08-01
+2108,45-54,United States,2025-07-15,Standard,3.5,Regular,Cancelled,2,2025-07-01
+2109,45-54,France,2025-08-02,Mobile,2.53,Regular,Active,2,2025-08-01
+2110,45-54,United States,2025-01-23,Standard,2.29,Casual,Active,1,2025-01-01
+2111,25-34,India,2026-06-07,Basic,6.67,Binge,Active,3,2026-06-01
+2112,45-54,Brazil,2025-06-30,Standard,3.0,Regular,Cancelled,2,2025-06-01
+2113,35-44,France,2025-05-24,Mobile,,No viewing,Cancelled,4,2025-05-01
+2114,18-24,United States,2025-08-31,Basic,2.43,Casual,Cancelled,1,2025-08-01
+2115,18-24,India,2025-04-12,Standard,2.0,Casual,Cancelled,1,2025-04-01
+2116,45-54,Canada,2025-11-04,Standard,3.0,Regular,Active,2,2025-11-01
+2117,35-44,United States,2025-11-27,Premium,1.0,Casual,Cancelled,1,2025-11-01
+2118,25-34,Canada,2026-04-21,Premium,2.4,Casual,Active,1,2026-04-01
+2119,45-54,India,2025-08-09,Standard,5.19,Regular,Active,2,2025-08-01
+2120,35-44,India,2025-06-26,Premium,1.5,Casual,Cancelled,1,2025-06-01
+2121,25-34,United States,2026-06-16,Standard,1.0,Casual,Cancelled,1,2026-06-01
+2122,25-34,Brazil,2025-12-19,Basic,2.91,Regular,Active,2,2025-12-01
+2123,35-44,United States,2025-02-11,Standard,2.79,Regular,Active,2,2025-02-01
+2124,35-44,India,2026-04-09,Standard,3.25,Regular,Cancelled,2,2026-04-01
+2125,35-44,United States,2025-07-23,Mobile,1.5,Casual,Cancelled,1,2025-07-01
+2126,25-34,Brazil,2025-04-04,Premium,5.45,Regular,Active,2,2025-04-01
+2127,35-44,India,2025-10-22,Basic,2.17,Casual,Cancelled,1,2025-10-01
+2128,35-44,Canada,2025-06-13,Premium,2.5,Regular,Cancelled,2,2025-06-01
+2129,45-54,Canada,2025-03-16,Basic,1.67,Casual,Cancelled,1,2025-03-01
+2130,18-24,United States,2025-10-19,Mobile,2.43,Casual,Active,1,2025-10-01
+2131,35-44,Mexico,2025-10-28,Basic,3.25,Regular,Active,2,2025-10-01
+2132,25-34,Australia,2026-05-22,Standard,2.71,Regular,Active,2,2026-05-01
+2133,18-24,United States,2025-09-10,Basic,1.43,Casual,Active,1,2025-09-01
+2134,35-44,India,2025-04-16,Standard,2.95,Regular,Active,2,2025-04-01
+2135,35-44,United States,2025-01-13,Standard,3.0,Regular,Cancelled,2,2025-01-01
+2136,25-34,India,2026-07-27,Standard,1.0,Casual,Cancelled,1,2026-07-01
+2137,45-54,United States,2026-08-14,Premium,,No viewing,Cancelled,4,2026-08-01
+2138,25-34,France,2026-02-16,Premium,1.0,Casual,Cancelled,1,2026-02-01
+2139,18-24,Australia,2025-08-03,Mobile,5.19,Regular,Active,2,2025-08-01
+2140,25-34,United States,2025-07-21,Basic,1.57,Casual,Cancelled,1,2025-07-01
+2141,25-34,United States,2025-06-03,Basic,2.76,Regular,Active,2,2025-06-01
+2142,35-44,India,2026-05-13,Standard,5.17,Regular,Active,2,2026-05-01
+2143,45-54,United States,2026-10-10,Basic,3.0,Regular,Active,2,2026-10-01
+2144,35-44,India,2025-11-30,Mobile,,No viewing,Cancelled,4,2025-11-01
+2145,18-24,France,2026-06-26,Basic,3.2,Regular,Cancelled,2,2026-06-01
+2146,25-34,Australia,2026-03-02,Standard,6.11,Binge,Active,3,2026-03-01
+2147,18-24,India,2026-02-16,Mobile,2.0,Casual,Active,1,2026-02-01
+2148,35-44,Canada,2025-09-22,Basic,2.31,Casual,Active,1,2025-09-01
+2149,25-34,United Kingdom,2025-12-22,Premium,1.6,Casual,Cancelled,1,2025-12-01
+2150,25-34,Germany,2025-11-18,Standard,5.69,Binge,Active,3,2025-11-01
+2151,45-54,United States,2026-07-16,Premium,2.6,Regular,Active,2,2026-07-01
+2152,35-44,India,2026-08-10,Premium,5.5,Binge,Active,3,2026-08-01
+2153,25-34,United Kingdom,2025-08-29,Standard,2.71,Regular,Active,2,2025-08-01
+2154,25-34,India,2025-05-06,Basic,1.36,Casual,Cancelled,1,2025-05-01
+2155,35-44,United Kingdom,2025-08-31,Mobile,2.78,Regular,Cancelled,2,2025-08-01
+2156,25-34,India,2025-08-31,Basic,4.73,Regular,Active,2,2025-08-01
+2157,18-24,Canada,2025-04-17,Basic,1.14,Casual,Cancelled,1,2025-04-01
+2158,45-54,Japan,2026-08-28,Mobile,,No viewing,Cancelled,4,2026-08-01
+2159,25-34,India,2025-07-20,Standard,2.44,Casual,Active,1,2025-07-01
+2160,25-34,United States,2026-08-11,Standard,3.67,Regular,Cancelled,2,2026-08-01
+2161,18-24,Brazil,2026-02-21,Standard,1.0,Casual,Active,1,2026-02-01
+2162,25-34,India,2025-11-24,Mobile,1.38,Casual,Active,1,2025-11-01
+2163,25-34,United Kingdom,2026-07-22,Standard,2.0,Casual,Active,1,2026-07-01
+2164,25-34,Canada,2026-04-08,Premium,3.0,Regular,Active,2,2026-04-01
+2165,35-44,United States,2026-05-22,Premium,1.5,Casual,Active,1,2026-05-01
+2166,25-34,Japan,2026-05-29,Standard,2.67,Regular,Active,2,2026-05-01
+2167,45-54,United States,2026-02-08,Premium,2.1,Casual,Active,1,2026-02-01
+2168,55+,United Kingdom,2026-02-07,Basic,1.38,Casual,Active,1,2026-02-01
+2169,18-24,India,2026-03-28,Standard,2.71,Regular,Active,2,2026-03-01
+2170,18-24,India,2026-01-29,Basic,3.33,Regular,Active,2,2026-01-01
+2171,45-54,India,2026-09-02,Premium,2.0,Casual,Active,1,2026-09-01
+2172,55+,France,2025-03-16,Basic,1.0,Casual,Cancelled,1,2025-03-01
+2173,45-54,Australia,2026-05-11,Mobile,3.43,Regular,Active,2,2026-05-01
+2174,18-24,Germany,2026-01-13,Basic,5.09,Regular,Active,2,2026-01-01
+2175,25-34,India,2026-08-27,Basic,,No viewing,Active,4,2026-08-01
+2176,18-24,United States,2025-05-24,Basic,1.6,Casual,Cancelled,1,2025-05-01
+2177,45-54,Germany,2026-01-12,Standard,1.4,Casual,Cancelled,1,2026-01-01
+2178,35-44,Canada,2026-09-29,Mobile,2.0,Casual,Active,1,2026-09-01
+2179,25-34,India,2026-02-27,Standard,1.0,Casual,Cancelled,1,2026-02-01
+2180,35-44,Australia,2026-02-15,Premium,5.1,Regular,Active,2,2026-02-01
+2181,25-34,India,2026-09-23,Basic,4.0,Regular,Active,2,2026-09-01
+2182,35-44,India,2026-09-07,Premium,3.67,Regular,Active,2,2026-09-01
+2183,18-24,France,2025-12-09,Basic,3.0,Regular,Active,2,2025-12-01
+2184,35-44,United States,2025-07-28,Premium,1.55,Casual,Active,1,2025-07-01
+2185,35-44,United States,2025-09-30,Standard,2.71,Regular,Active,2,2025-09-01
+2186,35-44,United Kingdom,2025-02-11,Premium,2.85,Regular,Active,2,2025-02-01
+2187,25-34,Mexico,2025-02-03,Standard,5.0,Regular,Active,2,2025-02-01
+2188,45-54,India,2026-04-08,Premium,1.33,Casual,Active,1,2026-04-01
+2189,35-44,Brazil,2025-04-19,Premium,1.29,Casual,Active,1,2025-04-01
+2190,18-24,United States,2025-03-02,Standard,1.44,Casual,Cancelled,1,2025-03-01
+2191,18-24,India,2026-07-30,Basic,1.0,Casual,Active,1,2026-07-01
+2192,35-44,United States,2025-11-11,Premium,5.46,Regular,Active,2,2025-11-01
+2193,25-34,United States,2026-08-01,Standard,2.75,Regular,Active,2,2026-08-01
+2194,18-24,India,2025-10-07,Standard,4.38,Regular,Active,2,2025-10-01
+2195,18-24,United States,2026-01-12,Standard,6.09,Binge,Active,3,2026-01-01
+2196,18-24,United Kingdom,2026-10-26,Standard,1.0,Casual,Active,1,2026-10-01
+2197,25-34,United Kingdom,2026-03-04,Premium,3.89,Regular,Active,2,2026-03-01
+2198,35-44,Brazil,2026-10-19,Basic,1.5,Casual,Cancelled,1,2026-10-01
+2199,18-24,Japan,2026-07-17,Standard,2.0,Casual,Active,1,2026-07-01
+2200,35-44,United States,2026-01-19,Basic,3.0,Regular,Active,2,2026-01-01
+2201,25-34,United States,2025-06-11,Basic,3.22,Regular,Active,2,2025-06-01
+2202,25-34,United States,2026-10-29,Premium,9.0,Binge,Active,3,2026-10-01
+2203,25-34,United Kingdom,2025-10-10,Premium,1.75,Casual,Cancelled,1,2025-10-01
+2204,45-54,India,2026-06-23,Basic,5.83,Binge,Active,3,2026-06-01
+2205,55+,United States,2025-05-04,Basic,4.37,Regular,Active,2,2025-05-01
+2206,25-34,India,2026-04-10,Mobile,6.75,Binge,Active,3,2026-04-01
+2207,18-24,United States,2025-07-28,Standard,1.0,Casual,Cancelled,1,2025-07-01
+2208,25-34,Mexico,2026-11-05,Mobile,,No viewing,Active,4,2026-11-01
+2209,18-24,United Kingdom,2025-10-31,Basic,2.6,Regular,Cancelled,2,2025-10-01
+2210,45-54,United States,2026-09-03,Standard,2.0,Casual,Active,1,2026-09-01
+2211,18-24,United Kingdom,2026-06-19,Standard,1.67,Casual,Active,1,2026-06-01
+2212,55+,Canada,2025-02-05,Premium,2.95,Regular,Cancelled,2,2025-02-01
+2213,35-44,United States,2026-03-27,Mobile,2.5,Regular,Cancelled,2,2026-03-01
+2214,25-34,United States,2025-05-07,Mobile,3.0,Regular,Cancelled,2,2025-05-01
+2215,45-54,Brazil,2026-01-14,Basic,5.0,Regular,Active,2,2026-01-01
+2216,18-24,India,2026-07-05,Standard,3.4,Regular,Active,2,2026-07-01
+2217,45-54,United States,2026-07-02,Standard,7.0,Binge,Active,3,2026-07-01
+2218,18-24,United States,2026-11-10,Basic,5.0,Regular,Active,2,2026-11-01
+2219,45-54,Brazil,2026-07-01,Standard,1.67,Casual,Active,1,2026-07-01
+2220,25-34,Mexico,2026-03-27,Standard,1.5,Casual,Active,1,2026-03-01
+2221,18-24,Germany,2025-04-06,Basic,1.88,Casual,Cancelled,1,2025-04-01
+2222,45-54,United States,2025-03-01,Mobile,1.7,Casual,Cancelled,1,2025-03-01
+2223,18-24,India,2026-05-05,Premium,6.14,Binge,Active,3,2026-05-01
+2224,18-24,United Kingdom,2025-03-13,Mobile,4.0,Regular,Active,2,2025-03-01
+2225,45-54,Japan,2025-09-07,Basic,,No viewing,Cancelled,4,2025-09-01
+2226,25-34,France,2025-03-29,Standard,2.0,Casual,Cancelled,1,2025-03-01
+2227,45-54,Japan,2025-10-18,Basic,2.14,Casual,Active,1,2025-10-01
+2228,35-44,India,2026-10-08,Standard,5.5,Binge,Active,3,2026-10-01
+2229,35-44,Brazil,2025-04-27,Basic,1.64,Casual,Cancelled,1,2025-04-01
+2230,25-34,Australia,2026-05-26,Basic,2.2,Casual,Active,1,2026-05-01
+2231,18-24,Canada,2026-08-29,Basic,1.33,Casual,Active,1,2026-08-01
+2232,55+,Canada,2026-05-08,Basic,1.0,Casual,Cancelled,1,2026-05-01
+2233,18-24,United States,2026-05-16,Premium,1.8,Casual,Active,1,2026-05-01
+2234,25-34,United Kingdom,2025-10-17,Basic,2.57,Regular,Active,2,2025-10-01
+2235,25-34,India,2025-03-20,Standard,1.5,Casual,Cancelled,1,2025-03-01
+2236,25-34,India,2025-02-23,Premium,2.7,Regular,Active,2,2025-02-01
+2237,35-44,Japan,2026-02-16,Basic,4.0,Regular,Cancelled,2,2026-02-01
+2238,45-54,France,2025-08-03,Mobile,1.0,Casual,Cancelled,1,2025-08-01
+2239,45-54,Japan,2026-11-15,Standard,4.0,Regular,Active,2,2026-11-01
+2240,45-54,United States,2026-10-15,Standard,,No viewing,Active,4,2026-10-01
+2241,25-34,India,2025-03-29,Standard,4.75,Regular,Active,2,2025-03-01
+2242,25-34,India,2026-02-21,Premium,2.44,Casual,Active,1,2026-02-01
+2243,18-24,Japan,2026-01-28,Mobile,2.1,Casual,Active,1,2026-01-01
+2244,35-44,Canada,2025-03-10,Premium,1.4,Casual,Cancelled,1,2025-03-01
+2245,25-34,Mexico,2026-10-13,Basic,2.5,Regular,Active,2,2026-10-01
+2246,35-44,United States,2025-08-28,Premium,2.43,Casual,Active,1,2025-08-01
+2247,18-24,United Kingdom,2025-04-02,Standard,2.75,Regular,Active,2,2025-04-01
+2248,45-54,Germany,2025-01-08,Basic,1.4,Casual,Cancelled,1,2025-01-01
+2249,45-54,India,2025-09-10,Basic,1.58,Casual,Cancelled,1,2025-09-01
+2250,45-54,Mexico,2025-03-01,Standard,1.33,Casual,Cancelled,1,2025-03-01
+2251,18-24,United Kingdom,2026-06-10,Premium,1.4,Casual,Active,1,2026-06-01
+2252,55+,India,2025-07-27,Premium,1.69,Casual,Active,1,2025-07-01
+2253,25-34,India,2026-03-03,Basic,6.14,Binge,Cancelled,3,2026-03-01
+2254,25-34,Australia,2026-07-08,Mobile,1.25,Casual,Active,1,2026-07-01
+2255,25-34,Canada,2025-06-13,Basic,1.42,Casual,Active,1,2025-06-01
+2256,25-34,Germany,2026-02-05,Basic,1.5,Casual,Active,1,2026-02-01
+2257,35-44,Germany,2026-07-09,Standard,1.5,Casual,Cancelled,1,2026-07-01
+2258,25-34,United States,2026-11-14,Standard,5.0,Regular,Active,2,2026-11-01
+2259,25-34,Germany,2026-09-11,Basic,4.0,Regular,Active,2,2026-09-01
+2260,35-44,France,2025-12-12,Mobile,5.58,Binge,Active,3,2025-12-01
+2261,45-54,India,2026-10-07,Basic,5.5,Binge,Active,3,2026-10-01
+2262,35-44,Germany,2026-04-17,Premium,2.62,Regular,Active,2,2026-04-01
+2263,35-44,United States,2025-04-08,Standard,6.07,Binge,Cancelled,3,2025-04-01
+2264,18-24,United States,2025-04-18,Premium,2.56,Regular,Active,2,2025-04-01
+2265,45-54,United States,2025-11-12,Basic,5.54,Binge,Active,3,2025-11-01
+2266,18-24,Australia,2026-06-17,Standard,1.5,Casual,Active,1,2026-06-01
+2267,25-34,India,2025-12-14,Standard,6.08,Binge,Active,3,2025-12-01
+2268,18-24,United States,2025-03-11,Standard,1.33,Casual,Cancelled,1,2025-03-01
+2269,35-44,Canada,2026-06-23,Standard,2.0,Casual,Cancelled,1,2026-06-01
+2270,25-34,India,2026-07-15,Premium,6.4,Binge,Active,3,2026-07-01
+2271,35-44,Germany,2026-06-29,Basic,1.67,Casual,Cancelled,1,2026-06-01
+2272,25-34,France,2026-06-19,Premium,,No viewing,Cancelled,4,2026-06-01
+2273,25-34,India,2026-11-03,Standard,,No viewing,Active,4,2026-11-01
+2274,25-34,India,2026-03-27,Standard,1.67,Casual,Active,1,2026-03-01
+2275,18-24,Mexico,2026-01-20,Premium,1.67,Casual,Cancelled,1,2026-01-01
+2276,25-34,India,2025-03-03,Mobile,2.65,Regular,Active,2,2025-03-01
+2277,35-44,India,2025-01-10,Standard,3.0,Regular,Cancelled,2,2025-01-01
+2278,25-34,Mexico,2026-04-13,Basic,5.38,Regular,Active,2,2026-04-01
+2279,18-24,Australia,2026-06-08,Standard,2.0,Casual,Active,1,2026-06-01
+2280,35-44,Canada,2025-09-23,Standard,3.38,Regular,Active,2,2025-09-01
+2281,25-34,United Kingdom,2026-05-29,Standard,1.0,Casual,Cancelled,1,2026-05-01
+2282,18-24,France,2025-04-13,Basic,4.21,Regular,Active,2,2025-04-01
+2283,18-24,Canada,2026-03-12,Mobile,5.11,Regular,Active,2,2026-03-01
+2284,25-34,Canada,2025-02-13,Basic,5.09,Regular,Active,2,2025-02-01
+2285,25-34,Japan,2025-07-05,Standard,1.33,Casual,Cancelled,1,2025-07-01
+2286,35-44,Canada,2025-05-12,Standard,2.81,Regular,Active,2,2025-05-01
+2287,25-34,United States,2025-02-06,Premium,5.09,Regular,Cancelled,2,2025-02-01
+2288,45-54,United States,2026-04-02,Mobile,2.4,Casual,Cancelled,1,2026-04-01
+2289,25-34,United States,2026-10-25,Mobile,,No viewing,Active,4,2026-10-01
+2290,35-44,United States,2026-03-01,Mobile,2.14,Casual,Cancelled,1,2026-03-01
+2291,45-54,United States,2025-01-24,Premium,2.27,Casual,Cancelled,1,2025-01-01
+2292,25-34,United States,2026-01-12,Basic,1.33,Casual,Active,1,2026-01-01
+2293,18-24,Germany,2025-02-16,Mobile,2.81,Regular,Active,2,2025-02-01
+2294,25-34,United States,2025-12-02,Standard,6.67,Binge,Active,3,2025-12-01
+2295,55+,India,2026-02-21,Standard,2.0,Casual,Active,1,2026-02-01
+2296,55+,India,2025-08-06,Standard,1.2,Casual,Cancelled,1,2025-08-01
+2297,25-34,India,2026-03-23,Basic,2.88,Regular,Active,2,2026-03-01
+2298,35-44,Germany,2025-02-17,Standard,2.91,Regular,Cancelled,2,2025-02-01
+2299,25-34,United States,2026-10-01,Basic,3.0,Regular,Active,2,2026-10-01
+2300,18-24,India,2025-04-20,Basic,2.5,Regular,Cancelled,2,2025-04-01
+2301,35-44,Japan,2025-05-07,Mobile,1.17,Casual,Cancelled,1,2025-05-01
+2302,25-34,India,2025-03-30,Standard,4.75,Regular,Active,2,2025-03-01
+2303,25-34,India,2026-03-28,Basic,3.25,Regular,Active,2,2026-03-01
+2304,45-54,Japan,2026-06-23,Mobile,2.6,Regular,Active,2,2026-06-01
+2305,25-34,United Kingdom,2026-07-10,Premium,2.4,Casual,Active,1,2026-07-01
+2306,35-44,Germany,2026-07-17,Basic,,No viewing,Cancelled,4,2026-07-01
+2307,25-34,Japan,2025-07-24,Basic,2.27,Casual,Cancelled,1,2025-07-01
+2308,18-24,France,2025-02-06,Mobile,1.2,Casual,Cancelled,1,2025-02-01
+2309,25-34,India,2026-01-06,Standard,3.62,Regular,Cancelled,2,2026-01-01
+2310,55+,Germany,2026-09-18,Basic,1.0,Casual,Active,1,2026-09-01
+2311,25-34,Brazil,2026-08-29,Standard,2.67,Regular,Active,2,2026-08-01
+2312,18-24,India,2025-09-20,Basic,2.53,Regular,Active,2,2025-09-01
+2313,35-44,France,2026-07-09,Mobile,2.5,Regular,Cancelled,2,2026-07-01
+2314,55+,United States,2025-11-26,Standard,2.0,Casual,Cancelled,1,2025-11-01
+2315,45-54,Australia,2025-07-22,Mobile,1.29,Casual,Cancelled,1,2025-07-01
+2316,35-44,United Kingdom,2025-02-15,Premium,1.0,Casual,Cancelled,1,2025-02-01
+2317,25-34,United States,2025-04-30,Basic,2.84,Regular,Active,2,2025-04-01
+2318,35-44,India,2026-01-13,Basic,4.82,Regular,Active,2,2026-01-01
+2319,45-54,France,2026-09-20,Premium,7.0,Binge,Active,3,2026-09-01
+2320,45-54,United Kingdom,2025-06-04,Basic,6.75,Binge,Cancelled,3,2025-06-01
+2321,45-54,India,2026-03-09,Premium,,No viewing,Cancelled,4,2026-03-01
+2322,25-34,India,2026-05-29,Basic,1.0,Casual,Cancelled,1,2026-05-01
+2323,18-24,Germany,2025-10-28,Standard,3.08,Regular,Active,2,2025-10-01
+2324,35-44,India,2025-02-15,Standard,2.9,Regular,Active,2,2025-02-01
+2325,18-24,United Kingdom,2025-06-11,Standard,2.88,Regular,Active,2,2025-06-01
+2326,18-24,Canada,2025-12-27,Mobile,4.33,Regular,Active,2,2025-12-01
+2327,25-34,India,2026-07-01,Standard,4.0,Regular,Cancelled,2,2026-07-01
+2328,35-44,United Kingdom,2026-09-09,Basic,1.67,Casual,Active,1,2026-09-01
+2329,45-54,India,2025-10-10,Mobile,3.6,Regular,Cancelled,2,2025-10-01
+2330,45-54,France,2025-07-29,Standard,1.15,Casual,Active,1,2025-07-01
+2331,45-54,Australia,2026-08-21,Basic,1.33,Casual,Active,1,2026-08-01
+2332,35-44,India,2025-12-18,Basic,3.0,Regular,Cancelled,2,2025-12-01
+2333,35-44,United States,2025-12-18,Basic,1.12,Casual,Active,1,2025-12-01
+2334,18-24,United States,2026-04-10,Standard,3.0,Regular,Cancelled,2,2026-04-01
+2335,35-44,Mexico,2025-03-18,Standard,3.15,Regular,Active,2,2025-03-01
+2336,18-24,United States,2025-05-03,Mobile,2.67,Regular,Cancelled,2,2025-05-01
+2337,18-24,United Kingdom,2025-07-27,Premium,1.7,Casual,Active,1,2025-07-01
+2338,18-24,France,2026-09-16,Premium,1.5,Casual,Active,1,2026-09-01
+2339,45-54,India,2025-10-13,Premium,2.75,Regular,Active,2,2025-10-01
+2340,35-44,United Kingdom,2025-04-10,Basic,1.0,Casual,Cancelled,1,2025-04-01
+2341,55+,India,2026-05-26,Basic,1.2,Casual,Active,1,2026-05-01
+2342,55+,United Kingdom,2025-09-30,Standard,1.0,Casual,Cancelled,1,2025-09-01
+2343,45-54,United States,2026-01-20,Premium,1.0,Casual,Cancelled,1,2026-01-01
+2344,18-24,Mexico,2025-05-28,Mobile,2.65,Regular,Active,2,2025-05-01
+2345,45-54,United States,2025-10-17,Standard,1.78,Casual,Active,1,2025-10-01
+2346,45-54,India,2026-06-22,Standard,1.75,Casual,Active,1,2026-06-01
+2347,45-54,Japan,2026-02-21,Standard,1.6,Casual,Active,1,2026-02-01
+2348,18-24,Japan,2025-11-24,Basic,2.67,Regular,Cancelled,2,2025-11-01
+2349,18-24,Canada,2025-06-30,Premium,1.25,Casual,Cancelled,1,2025-06-01
+2350,55+,Brazil,2026-05-30,Basic,1.5,Casual,Active,1,2026-05-01
+2351,18-24,India,2026-03-16,Standard,3.33,Regular,Cancelled,2,2026-03-01
+2352,25-34,Canada,2026-02-20,Standard,1.67,Casual,Active,1,2026-02-01
+2353,25-34,India,2025-11-16,Premium,3.0,Regular,Active,2,2025-11-01
+2354,18-24,India,2025-09-04,Basic,3.14,Regular,Active,2,2025-09-01
+2355,18-24,France,2025-05-20,Standard,2.8,Regular,Cancelled,2,2025-05-01
+2356,55+,Brazil,2025-05-01,Premium,2.0,Casual,Cancelled,1,2025-05-01
+2357,45-54,India,2025-01-14,Standard,1.95,Casual,Active,1,2025-01-01
+2358,55+,India,2025-07-11,Standard,1.5,Casual,Cancelled,1,2025-07-01
+2359,25-34,France,2026-04-29,Mobile,,No viewing,Cancelled,4,2026-04-01
+2360,25-34,India,2026-09-12,Basic,3.0,Regular,Active,2,2026-09-01
+2361,25-34,India,2026-01-24,Mobile,2.0,Casual,Cancelled,1,2026-01-01
+2362,25-34,India,2026-09-30,Premium,,No viewing,Active,4,2026-09-01
+2363,18-24,India,2026-04-27,Basic,3.62,Regular,Active,2,2026-04-01
+2364,45-54,United States,2025-11-13,Mobile,2.56,Regular,Cancelled,2,2025-11-01
+2365,55+,Mexico,2026-10-23,Standard,1.0,Casual,Cancelled,1,2026-10-01
+2366,25-34,United States,2025-10-06,Standard,4.85,Regular,Active,2,2025-10-01
+2367,25-34,United States,2025-11-06,Basic,2.09,Casual,Cancelled,1,2025-11-01
+2368,25-34,Brazil,2025-05-21,Basic,2.39,Casual,Active,1,2025-05-01
+2369,18-24,United Kingdom,2025-12-20,Standard,4.42,Regular,Active,2,2025-12-01
+2370,25-34,Brazil,2026-06-24,Standard,5.33,Regular,Active,2,2026-06-01
+2371,25-34,Canada,2025-07-13,Standard,3.6,Regular,Cancelled,2,2025-07-01
+2372,25-34,United Kingdom,2025-06-03,Premium,2.83,Regular,Cancelled,2,2025-06-01
+2373,25-34,Canada,2025-09-26,Premium,1.64,Casual,Active,1,2025-09-01
+2374,45-54,Germany,2025-10-04,Standard,1.4,Casual,Active,1,2025-10-01
+2375,25-34,Brazil,2026-10-30,Basic,4.5,Regular,Active,2,2026-10-01
+2376,18-24,Germany,2026-07-04,Basic,2.75,Regular,Active,2,2026-07-01
+2377,18-24,India,2025-12-23,Basic,5.33,Regular,Active,2,2025-12-01
+2378,18-24,Canada,2025-06-12,Basic,1.43,Casual,Cancelled,1,2025-06-01
+2379,35-44,Brazil,2026-08-12,Standard,1.0,Casual,Active,1,2026-08-01
+2380,45-54,India,2026-09-14,Premium,,No viewing,Active,4,2026-09-01
+2381,45-54,Australia,2026-06-15,Standard,1.4,Casual,Cancelled,1,2026-06-01
+2382,35-44,United States,2025-08-07,Basic,1.0,Casual,Cancelled,1,2025-08-01
+2383,25-34,India,2025-10-27,Mobile,1.0,Casual,Cancelled,1,2025-10-01
+2384,18-24,Australia,2026-08-01,Standard,5.5,Binge,Active,3,2026-08-01
+2385,25-34,India,2025-05-03,Basic,2.92,Regular,Cancelled,2,2025-05-01
+2386,25-34,United States,2026-02-24,Standard,3.8,Regular,Active,2,2026-02-01
+2387,45-54,United States,2026-01-27,Mobile,1.33,Casual,Cancelled,1,2026-01-01
+2388,25-34,Australia,2026-06-05,Standard,2.33,Casual,Active,1,2026-06-01
+2389,25-34,United States,2025-04-15,Premium,2.18,Casual,Active,1,2025-04-01
+2390,25-34,Canada,2026-06-17,Basic,1.0,Casual,Cancelled,1,2026-06-01
+2391,18-24,Germany,2025-11-09,Mobile,3.15,Regular,Active,2,2025-11-01
+2392,55+,United Kingdom,2025-07-19,Mobile,7.0,Binge,Cancelled,3,2025-07-01
+2393,18-24,France,2025-04-17,Standard,1.75,Casual,Cancelled,1,2025-04-01
+2394,18-24,Germany,2026-09-22,Basic,6.0,Binge,Active,3,2026-09-01
+2395,18-24,United States,2026-05-31,Premium,1.67,Casual,Active,1,2026-05-01
+2396,45-54,Mexico,2025-08-04,Basic,1.5,Casual,Cancelled,1,2025-08-01
+2397,25-34,United States,2026-09-08,Premium,1.33,Casual,Active,1,2026-09-01
+2398,35-44,India,2025-05-13,Basic,4.42,Regular,Active,2,2025-05-01
+2399,25-34,India,2025-12-09,Premium,3.17,Regular,Active,2,2025-12-01
+2400,18-24,United Kingdom,2025-08-10,Basic,4.75,Regular,Active,2,2025-08-01
+2401,45-54,India,2026-02-05,Basic,1.33,Casual,Cancelled,1,2026-02-01
+2402,18-24,United Kingdom,2026-02-08,Standard,5.3,Regular,Active,2,2026-02-01
+2403,18-24,United States,2025-04-08,Standard,2.67,Regular,Cancelled,2,2025-04-01
+2404,35-44,United States,2025-03-18,Standard,2.75,Regular,Cancelled,2,2025-03-01
+2405,18-24,India,2025-06-19,Basic,4.94,Regular,Active,2,2025-06-01
+2406,18-24,Japan,2025-12-12,Standard,4.75,Regular,Active,2,2025-12-01
+2407,45-54,United States,2026-09-07,Mobile,3.0,Regular,Active,2,2026-09-01
+2408,25-34,India,2025-04-04,Premium,1.83,Casual,Cancelled,1,2025-04-01
+2409,25-34,United States,2025-10-06,Basic,4.86,Regular,Active,2,2025-10-01
+2410,25-34,United States,2025-04-19,Standard,1.71,Casual,Cancelled,1,2025-04-01
+2411,35-44,United Kingdom,2026-10-19,Basic,6.5,Binge,Active,3,2026-10-01
+2412,18-24,United States,2026-02-04,Basic,3.2,Regular,Active,2,2026-02-01
+2413,18-24,India,2025-10-08,Standard,1.0,Casual,Cancelled,1,2025-10-01
+2414,35-44,Australia,2025-10-10,Basic,1.5,Casual,Cancelled,1,2025-10-01
+2415,35-44,United States,2025-01-14,Mobile,1.0,Casual,Cancelled,1,2025-01-01
+2416,55+,India,2026-02-24,Basic,1.5,Casual,Cancelled,1,2026-02-01
+2417,25-34,Germany,2026-01-20,Basic,5.09,Regular,Active,2,2026-01-01
+2418,18-24,Canada,2025-04-11,Standard,2.0,Casual,Cancelled,1,2025-04-01
+2419,25-34,Canada,2026-06-03,Mobile,,No viewing,Cancelled,4,2026-06-01
+2420,35-44,United States,2026-04-02,Mobile,4.0,Regular,Active,2,2026-04-01
+2421,18-24,United States,2026-04-02,Basic,2.0,Casual,Cancelled,1,2026-04-01
+2422,35-44,United States,2025-03-11,Standard,5.24,Regular,Active,2,2025-03-01
+2423,18-24,India,2025-02-09,Premium,2.67,Regular,Active,2,2025-02-01
+2424,45-54,India,2025-10-20,Basic,5.91,Binge,Cancelled,3,2025-10-01
+2425,45-54,Mexico,2026-08-14,Standard,1.0,Casual,Active,1,2026-08-01
+2426,25-34,Canada,2026-06-08,Basic,2.83,Regular,Active,2,2026-06-01
+2427,55+,United States,2025-10-28,Basic,2.71,Regular,Active,2,2025-10-01
+2428,55+,India,2026-10-26,Basic,1.0,Casual,Active,1,2026-10-01
+2429,18-24,Brazil,2026-09-24,Mobile,2.0,Casual,Cancelled,1,2026-09-01
+2430,25-34,India,2026-04-12,Standard,3.0,Regular,Active,2,2026-04-01
+2431,35-44,India,2025-12-10,Basic,1.67,Casual,Cancelled,1,2025-12-01
+2432,18-24,India,2026-09-02,Basic,2.0,Casual,Active,1,2026-09-01
+2433,25-34,Brazil,2026-08-23,Basic,1.5,Casual,Active,1,2026-08-01
+2434,25-34,Canada,2025-12-14,Standard,3.0,Regular,Active,2,2025-12-01
+2435,55+,India,2026-05-31,Mobile,1.0,Casual,Cancelled,1,2026-05-01
+2436,25-34,India,2025-10-01,Basic,3.33,Regular,Cancelled,2,2025-10-01
+2437,35-44,United Kingdom,2026-09-07,Premium,6.0,Binge,Active,3,2026-09-01
+2438,25-34,United Kingdom,2025-10-06,Basic,2.36,Casual,Active,1,2025-10-01
+2439,18-24,Canada,2026-03-17,Basic,3.0,Regular,Active,2,2026-03-01
+2440,45-54,India,2025-10-21,Mobile,,No viewing,Cancelled,4,2025-10-01
+2441,18-24,Brazil,2026-11-12,Standard,,No viewing,Active,4,2026-11-01
+2442,18-24,France,2026-09-18,Mobile,5.5,Binge,Active,3,2026-09-01
+2443,25-34,United Kingdom,2026-02-02,Standard,1.6,Casual,Active,1,2026-02-01
+2444,35-44,India,2026-07-23,Basic,1.67,Casual,Active,1,2026-07-01
+2445,25-34,Canada,2025-12-19,Basic,1.0,Casual,Active,1,2025-12-01
+2446,18-24,United States,2025-11-14,Basic,3.5,Regular,Cancelled,2,2025-11-01
+2447,25-34,India,2025-11-03,Mobile,1.75,Casual,Active,1,2025-11-01
+2448,25-34,United States,2026-05-20,Mobile,2.33,Casual,Cancelled,1,2026-05-01
+2449,18-24,France,2026-06-07,Basic,7.33,Binge,Active,3,2026-06-01
+2450,25-34,United States,2026-03-24,Mobile,1.0,Casual,Cancelled,1,2026-03-01
+2451,18-24,Australia,2025-11-01,Basic,2.17,Casual,Active,1,2025-11-01
+2452,25-34,United States,2026-10-25,Basic,3.0,Regular,Active,2,2026-10-01
+2453,35-44,United States,2026-03-08,Basic,3.75,Regular,Active,2,2026-03-01
+2454,35-44,India,2025-01-24,Standard,1.5,Casual,Cancelled,1,2025-01-01
+2455,25-34,United Kingdom,2025-06-15,Basic,1.5,Casual,Cancelled,1,2025-06-01
+2456,25-34,India,2025-08-02,Basic,5.06,Regular,Active,2,2025-08-01
+2457,25-34,United States,2025-10-26,Standard,2.4,Casual,Cancelled,1,2025-10-01
+2458,55+,India,2026-06-10,Basic,1.67,Casual,Active,1,2026-06-01
+2459,18-24,United States,2025-01-23,Basic,1.0,Casual,Cancelled,1,2025-01-01
+2460,18-24,United States,2025-09-03,Standard,2.0,Casual,Cancelled,1,2025-09-01
+2461,25-34,India,2026-04-24,Basic,1.0,Casual,Cancelled,1,2026-04-01
+2462,18-24,India,2026-02-19,Mobile,2.38,Casual,Active,1,2026-02-01
+2463,18-24,Mexico,2025-08-20,Premium,3.08,Regular,Cancelled,2,2025-08-01
+2464,18-24,India,2025-12-08,Standard,2.88,Regular,Cancelled,2,2025-12-01
+2465,35-44,United States,2026-09-15,Standard,1.67,Casual,Active,1,2026-09-01
+2466,35-44,United States,2026-07-16,Premium,2.0,Casual,Active,1,2026-07-01
+2467,35-44,United States,2026-05-31,Standard,6.83,Binge,Active,3,2026-05-01
+2468,45-54,Canada,2026-10-02,Standard,2.5,Regular,Active,2,2026-10-01
+2469,25-34,India,2025-10-09,Premium,3.29,Regular,Active,2,2025-10-01
+2470,55+,United States,2026-09-10,Standard,3.67,Regular,Active,2,2026-09-01
+2471,35-44,Canada,2025-01-28,Mobile,2.7,Regular,Active,2,2025-01-01
+2472,45-54,United States,2026-07-03,Premium,2.0,Casual,Active,1,2026-07-01
+2473,35-44,France,2025-05-06,Premium,5.37,Regular,Active,2,2025-05-01
+2474,25-34,Mexico,2025-04-11,Standard,4.83,Regular,Active,2,2025-04-01
+2475,25-34,India,2026-09-08,Basic,1.0,Casual,Active,1,2026-09-01
+2476,25-34,United States,2025-12-30,Standard,2.78,Regular,Active,2,2025-12-01
+2477,18-24,India,2025-11-18,Mobile,6.15,Binge,Active,3,2025-11-01
+2478,25-34,India,2026-08-01,Premium,5.5,Binge,Active,3,2026-08-01
+2479,18-24,United States,2025-06-15,Premium,2.38,Casual,Cancelled,1,2025-06-01
+2480,18-24,United Kingdom,2025-11-13,Standard,1.0,Casual,Cancelled,1,2025-11-01
+2481,55+,United States,2025-08-25,Basic,2.94,Regular,Active,2,2025-08-01
+2482,35-44,India,2026-05-05,Standard,2.0,Casual,Active,1,2026-05-01
+2483,35-44,India,2025-06-22,Basic,2.94,Regular,Active,2,2025-06-01
+2484,25-34,Mexico,2026-02-28,Premium,3.25,Regular,Active,2,2026-02-01
+2485,35-44,France,2026-08-28,Basic,1.67,Casual,Active,1,2026-08-01
+2486,45-54,India,2025-06-02,Mobile,1.0,Casual,Cancelled,1,2025-06-01
+2487,35-44,Canada,2026-04-27,Premium,2.43,Casual,Active,1,2026-04-01
+2488,35-44,United States,2026-03-29,Basic,2.75,Regular,Cancelled,2,2026-03-01
+2489,25-34,Canada,2025-09-10,Standard,1.33,Casual,Cancelled,1,2025-09-01
+2490,25-34,United Kingdom,2026-01-21,Mobile,1.75,Casual,Cancelled,1,2026-01-01
+2491,35-44,Australia,2026-04-06,Basic,1.0,Casual,Cancelled,1,2026-04-01
+2492,55+,India,2026-09-14,Basic,2.67,Regular,Active,2,2026-09-01
+2493,25-34,United States,2026-07-28,Premium,2.75,Regular,Active,2,2026-07-01
+2494,25-34,Mexico,2026-07-14,Mobile,4.0,Regular,Cancelled,2,2026-07-01
+2495,25-34,India,2025-02-26,Basic,2.32,Casual,Active,1,2025-02-01
+2496,25-34,India,2025-11-15,Mobile,4.77,Regular,Active,2,2025-11-01
+2497,55+,Brazil,2025-04-21,Standard,2.71,Regular,Cancelled,2,2025-04-01
+2498,35-44,Germany,2026-01-06,Premium,1.0,Casual,Cancelled,1,2026-01-01
+2499,25-34,Canada,2026-05-28,Standard,1.0,Casual,Cancelled,1,2026-05-01
+2500,25-34,Germany,2025-12-27,Mobile,1.56,Casual,Active,1,2025-12-01

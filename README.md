@@ -63,22 +63,47 @@ Python (pandas, NumPy, Matplotlib, Seaborn), MySQL 8 and MySQL Workbench, Power 
 
 ```
 data/
-  raw/          original Kaggle file (not committed)
+  raw/          original Kaggle file 
   processed/    7 clean tables used by MySQL and the notebooks
   synthetic/    simulated tables as generated, plus SYNTHETIC_DATA_NOTICE.txt
   powerbi/      star-schema CSVs used by Power BI and Tableau
 notebooks/      01_data_generation ... 05_retention_analysis
+powerbi/        Power BI report (.pbix)
 python/         prepare_content.py, data_generator.py, data_cleaning.py, analysis.py,
                 load_to_mysql.py, export_powerbi.py, final_summary.py, plot_style.py
 sql/            01_database_schema ... 06_subscription_analysis
-powerbi/        Power BI report (.pbix)
 reports/        data_quality_report.txt, key_numbers.md
-screenshots/    dashboard images
 requirements.txt
 README.md
 ```
 
-## 6. Data model
+## 6. Dashboards
+
+### Power BI (4 pages)
+
+Star-schema model, DAX measures for viewers, watch hours, completion, binge rate, repeat-viewer rate, monthly active viewers, active and cancelled subscribers, MRR and cancellation rate. Slicers for date, genre, content type, viewer country, release year, device, viewer segment and subscription plan; cross-filtering and drill-through to a title detail page.
+
+| Page | Contents |
+|---|---|
+| 1. Executive overview | Titles, viewers, watch hours, rating, completion; monthly active viewers, hours over time, top titles, genres, Movies vs TV, viewer countries |
+| 2. Content performance | Top titles, genre popularity, ratings by genre, content-type comparison, release-period and maturity-rating analysis |
+| 3. Viewer engagement | Watch duration, completion, binge rate, hour-of-day activity, segments, devices, frequency |
+| 4. Audience and subscriptions | Active and cancelled subscribers, MRR, plan mix, new vs cancelled, cancellation rate, retention curve, cohort heatmap |
+
+![Power BI page 1](powerbi/Overview.png)
+![Power BI page 2](powerbi/Content_Performance.png)
+![Power BI page 3](powerbi/Viewer_engagement.png)
+![Power BI page 4](powerbi/Audience and Subscription.png)
+
+### Tableau Public (2 dashboards)
+
+- [Content & Genre Intelligence](https://public.tableau.com/views/ContentandGenreIntelligence/ContentGenre): genre popularity, top titles (parameter-controlled), Movies vs TV, genre ratings, release-period trend, production-country map, maturity-group filter
+- [Viewer Retention Intelligence](https://public.tableau.com/views/ViewerretentionIntelligence/ViewerRetention): monthly active viewers, cohort heatmap, viewing frequency, segments, binge behaviour, repeat viewers
+
+![Tableau dashboard 1](tableau/Content&Genre.png)
+![Tableau dashboard 2](tableau/Viewer Retention.png)
+
+## 7. Data model
 
 **Relational model (MySQL).** Seven tables. `content.genre_id` holds each title's primary genre. `content_genres` is a bridge table because a title can belong to several genres.
 
@@ -91,22 +116,6 @@ README.md
 | Standalone | `cohort_retention` (used for the retention heatmap) |
 
 **Join inflation.** Counting watch time through the many-to-many `content_genres` table inflated the total 2.2 times (152,300 hours instead of 68,549). That is why every genre analysis uses each title's primary genre only. SQL query Q21 demonstrates this.
-
-## 7. Data dictionary
-
-**content** (real): `content_id` (PK), `source_show_id`, `title`, `content_type` (Movie / TV Show), `genre_id` (FK), `release_year`, `country` (first listed), `maturity_rating`, `duration_minutes` (movies), `seasons` (TV shows)
-
-**genres** (real): `genre_id` (PK), `genre_name`
-
-**content_genres** (real): `content_id`, `genre_id`, `is_primary`
-
-**viewers** (simulated): `viewer_id` (PK), `age_group`, `country`, `registration_date`, `subscription_plan` (latest plan)
-
-**subscriptions** (simulated): `subscription_id` (PK), `viewer_id` (FK), `plan_type`, `monthly_price`, `subscription_start_date`, `subscription_end_date` (empty = still subscribed), `subscription_status` (Active / Cancelled / Switched)
-
-**viewing_activity** (simulated): `viewing_id` (PK), `viewer_id` (FK), `content_id` (FK), `watch_date`, `watch_hour`, `watch_duration_minutes`, `content_duration_minutes`, `completion_percentage`, `device_type`, `session_id`
-
-**ratings** (simulated): `rating_id` (PK), `viewer_id` (FK), `content_id` (FK), `rating` (1 to 5), `rating_date`
 
 ## 8. Metric definitions
 
@@ -149,30 +158,6 @@ The same definitions are used in SQL, Python, Power BI and Tableau.
 7. **Export a star schema** (`export_powerbi.py`) with built-in checks.
 8. **Build dashboards** in Power BI (4 pages) and Tableau Public (2 dashboards).
 
-### SQL files
-
-| File | Contents |
-|---|---|
-| `01_database_schema.sql` | Database and 7 tables with keys and constraints |
-| `02_data_validation.sql` | Row counts and 13 integrity and business-rule checks |
-| `03_content_analysis.sql` | Q1 to Q5 (beginner), Q15 to Q22 (genres, ratings, release year, unwatched titles, join-inflation demo) |
-| `04_viewer_analysis.sql` | Q6 to Q14: watch time, completion, hours of day, devices, top titles, binge sessions |
-| `05_retention_analysis.sql` | Q23 to Q29: monthly active viewers, segments, cohort retention view, repeat and inactive viewers, ranking functions |
-| `06_subscription_analysis.sql` | Q30 to Q37: active and cancelled subscribers, MRR, cancellation rate, plan mix, revenue by segment, country and age |
-
-### Reconciliation across tools
-
-| Metric | Value | Checked in |
-|---|---|---|
-| Viewing records | 98,201 | SQL, Python, Power BI |
-| Viewers who watched | 2,405 | SQL, Python, Power BI, Tableau |
-| Sessions | 53,364 | SQL, Python, Power BI |
-| Watch hours | 68,549 | SQL, Python, Power BI, Tableau |
-| Completion rate | 63.8% | SQL, Python, Power BI |
-| Binge session rate | 36.6% | SQL, Python, Power BI, Tableau |
-| Repeat viewers | 2,148 (89.3%) | SQL, Python, Power BI, Tableau |
-| Segments (Casual / Regular / Binge) | 1,171 / 1,052 / 182 | SQL, Python, Power BI, Tableau |
-| Active / cancelled subscribers, MRR | 1,524 / 976 / $16,463.76 | Python, Power BI |
 
 ## 11. Dashboards
 
@@ -292,6 +277,3 @@ These are the actions an analyst would propose **if the same pattern appeared in
 
 All random choices use seed 42, so the data and every number above reproduce exactly.
 
-## 16. Author
-
-[YOUR NAME] | [LinkedIn] | [Email]

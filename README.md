@@ -2,8 +2,6 @@
 
 An end-to-end business intelligence project for a fictional streaming platform. It covers content performance, viewer behaviour, retention and subscription revenue, using **Python, MySQL, Power BI and Tableau**.
 
-> **Data notice.** Only the title catalogue is real (a random sample of the public Netflix catalogue on Kaggle). Every viewer, viewing, rating and subscription record is **simulated** by `python/data_generator.py` with a fixed random seed (42). Nothing in this repository is real Netflix or real-platform usage data, and no viewing, rating or revenue pattern below should be read as a finding about real audiences. Prices are assumed values in USD.
-
 ---
 
 ## 1. Business problem

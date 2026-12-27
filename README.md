@@ -159,33 +159,7 @@ The same definitions are used in SQL, Python, Power BI and Tableau.
 8. **Build dashboards** in Power BI (4 pages) and Tableau Public (2 dashboards).
 
 
-## 11. Dashboards
-
-### Power BI (4 pages)
-
-Star-schema model, DAX measures for viewers, watch hours, completion, binge rate, repeat-viewer rate, monthly active viewers, active and cancelled subscribers, MRR and cancellation rate. Slicers for date, genre, content type, viewer country, release year, device, viewer segment and subscription plan; cross-filtering and drill-through to a title detail page.
-
-| Page | Contents |
-|---|---|
-| 1. Executive overview | Titles, viewers, watch hours, rating, completion; monthly active viewers, hours over time, top titles, genres, Movies vs TV, viewer countries |
-| 2. Content performance | Top titles, genre popularity, ratings by genre, content-type comparison, release-period and maturity-rating analysis |
-| 3. Viewer engagement | Watch duration, completion, binge rate, hour-of-day activity, segments, devices, frequency |
-| 4. Audience and subscriptions | Active and cancelled subscribers, MRR, plan mix, new vs cancelled, cancellation rate, retention curve, cohort heatmap |
-
-![Power BI page 1](powerbi/Overview.png)
-![Power BI page 2](powerbi/Content_Performance.png)
-![Power BI page 3](powerbi/Viewer_engagement.png)
-![Power BI page 4](powerbi/Audience and Subscription.png)
-
-### Tableau Public (2 dashboards)
-
-- [Content & Genre Intelligence](https://public.tableau.com/views/ContentandGenreIntelligence/ContentGenre): genre popularity, top titles (parameter-controlled), Movies vs TV, genre ratings, release-period trend, production-country map, maturity-group filter
-- [Viewer Retention Intelligence](https://public.tableau.com/views/ViewerretentionIntelligence/ViewerRetention): monthly active viewers, cohort heatmap, viewing frequency, segments, binge behaviour, repeat viewers
-
-![Tableau dashboard 1](tableau/Content&Genre.png)
-![Tableau dashboard 2](tableau/Viewer Retention.png)
-
-## 12. Key findings
+## 11. Key findings
 
 Each finding is tagged. **[REAL]** comes from the public catalogue sample. **[SIMULATED]** comes from the generated viewer data, so it shows how the simulation behaves and what questions this analysis can answer, not what real audiences do.
 
@@ -235,19 +209,7 @@ Each finding is tagged. **[REAL]** comes from the public catalogue sample. **[SI
 - **[SIMULATED]** By viewer segment, Regular viewers bring 49.7% of MRR, Casual 38.8% and Binge 9.7%. Subscribers who never watched contribute 1.8%.
 - **[SIMULATED]** India (30.4%), the United States (25.7%) and the United Kingdom (9.0%) lead MRR by country. This mirrors the sign-up weights set in the generator.
 
-## 13. Recommendations (hypothetical)
-
-These are the actions an analyst would propose **if the same pattern appeared in real data**. They are hypotheses to test, with no impact claimed.
-
-1. **Focus on retention in months 2 to 6.** Retention is highest after month 1, then declines. Test onboarding and re-engagement messages at that stage, and watch the cohort heatmap for improvement.
-2. **Move Casual viewers toward series.** Half of Casual viewers cancelled, versus 17.6% of Binge viewers, and TV shows drive higher completion. Test recommending a first series to Casual viewers and compare cancellation.
-3. **Revisit catalogue mix.** Movies are about two-thirds of the real catalogue sample, yet TV shows take most simulated watch time. If a real platform showed this, investment in series would be worth testing.
-4. **Time releases for the evening.** Sessions peak around 20:00 to 22:00. A real platform could schedule releases and notifications just before the peak.
-5. **Grow revenue per subscriber through plan upgrades.** Premium earns 31.4% of MRR from 18.8% of subscribers. Test offers that move Mobile and Basic subscribers up a plan.
-6. **Do not rank genres by rating.** Differences are small and noisy. Collect more ratings per genre before acting on them.
-7. **Replace the simulation with real logs.** The next step in a real setting is to run the same pipeline, metrics and dashboards on actual viewing and subscription data.
-
-## 14. Limitations
+## 12. Limitations
 
 - Viewer-side data is simulated, so findings describe the simulation's design.
 - Genre and release-year effects were partly designed (genre weights, recency boost), and quality differences were set per title.
@@ -257,23 +219,4 @@ These are the actions an analyst would propose **if the same pattern appeared in
 - Genre analysis uses the primary genre only.
 - Cohort retention uses "any viewing in the month" as active, a simple definition.
 - The Power BI file reads CSVs from a local folder. After downloading it, update the path in **Home > Transform data > Data source settings**.
-
-## 15. How to reproduce
-
-1. Install Python 3.11+, MySQL 8 with Workbench, Power BI Desktop and Tableau Public.
-2. Create a virtual environment and run `pip install -r requirements.txt`.
-3. Download `netflix_titles.csv` from Kaggle and place it in `data/raw/`.
-4. Run, from the project root:
-   ```
-   python python\prepare_content.py
-   python python\data_generator.py
-   python python\data_cleaning.py
-   ```
-5. In MySQL Workbench, run `sql/01_database_schema.sql` to create the database `OTT_management`, then run `python python\load_to_mysql.py` and enter your MySQL password.
-6. Run the SQL files `02` to `06` in order.
-7. Run `python python\export_powerbi.py` to create the star-schema files in `data/powerbi/`.
-8. Run `python python\final_summary.py` to regenerate `reports/key_numbers.md`.
-9. Open the Power BI report and point its data source to `data/powerbi/`, or connect Tableau to the same CSV files.
-
-All random choices use seed 42, so the data and every number above reproduce exactly.
 
